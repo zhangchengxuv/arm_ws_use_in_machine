@@ -1,0 +1,142 @@
+[0.019s] Invoking command in '/home/demo/use/Arm_ws/build/arm_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/demo/use/Arm_ws/build/arm_control -- -j4 -l4
+[0.103s] [35m[1mScanning dependencies of target arm_encoder[0m
+[0.165s] [  6%] [32mBuilding CXX object CMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o[0m
+[0.166s] [ 18%] Built target arm_kinematic
+[0.179s] [ 31%] Built target test_1
+[0.179s] [ 43%] Built target arm_constyle3
+[0.256s] [ 56%] Built target arm_adc
+[0.321s] [ 68%] Built target arm_constyle
+[0.321s] [ 81%] Built target arm_joint
+[0.342s] [ 93%] Built target arm_constyle2
+[2.167s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10[m[K:
+[2.167s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:17:6:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kunsigned char joint_stop [4][m[K’
+[2.168s]    17 | BYTE [01;31m[Kjoint_stop[m[K[4] = {0x0e, 0x80, 0x80, 0x80};
+[2.168s]       |      [01;31m[K^~~~~~~~~~[m[K
+[2.168s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4[m[K:
+[2.168s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:13:6:[m[K [01;36m[Knote: [m[K‘[01m[Kunsigned char joint_stop [4][m[K’ previously defined here
+[2.168s]    13 | BYTE [01;36m[Kjoint_stop[m[K[4] = {0x0e, 0x80, 0x80, 0x80};
+[2.168s]       |      [01;36m[K^~~~~~~~~~[m[K
+[2.168s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10[m[K:
+[2.168s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:18:6:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kunsigned char joint_move [4][m[K’
+[2.168s]    18 | BYTE [01;31m[Kjoint_move[m[K[4] = {0x0e, 0x80, 0x80, 0x80};
+[2.168s]       |      [01;31m[K^~~~~~~~~~[m[K
+[2.168s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4[m[K:
+[2.168s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:14:6:[m[K [01;36m[Knote: [m[K‘[01m[Kunsigned char joint_move [4][m[K’ previously defined here
+[2.168s]    14 | BYTE [01;36m[Kjoint_move[m[K[4] = {0x0e, 0x80, 0x80, 0x80};
+[2.168s]       |      [01;36m[K^~~~~~~~~~[m[K
+[2.169s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10[m[K:
+[2.169s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:20:6:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kunsigned char joint1_f [4][m[K’
+[2.169s]    20 | BYTE [01;31m[Kjoint1_f[m[K[4] = {0x8e, 0x80, 0x80, 0x80};
+[2.169s]       |      [01;31m[K^~~~~~~~[m[K
+[2.169s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4[m[K:
+[2.169s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:16:6:[m[K [01;36m[Knote: [m[K‘[01m[Kunsigned char joint1_f [4][m[K’ previously defined here
+[2.169s]    16 | BYTE [01;36m[Kjoint1_f[m[K[4] = {0x8e, 0x80, 0x80, 0x80};
+[2.169s]       |      [01;36m[K^~~~~~~~[m[K
+[2.169s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10[m[K:
+[2.169s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:21:6:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kunsigned char joint1_r [4][m[K’
+[2.169s]    21 | BYTE [01;31m[Kjoint1_r[m[K[4] = {0x4e, 0x80, 0x80, 0x80};
+[2.169s]       |      [01;31m[K^~~~~~~~[m[K
+[2.169s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4[m[K:
+[2.169s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:17:6:[m[K [01;36m[Knote: [m[K‘[01m[Kunsigned char joint1_r [4][m[K’ previously defined here
+[2.169s]    17 | BYTE [01;36m[Kjoint1_r[m[K[4] = {0x4e, 0x80, 0x80, 0x80};
+[2.170s]       |      [01;36m[K^~~~~~~~[m[K
+[2.170s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10[m[K:
+[2.170s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:22:6:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kunsigned char joint_move1 [4][m[K’
+[2.170s]    22 | BYTE [01;31m[Kjoint_move1[m[K[4] = {0x0e, 0x80, 0x80, 0x80};
+[2.170s]       |      [01;31m[K^~~~~~~~~~~[m[K
+[2.170s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4[m[K:
+[2.170s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:18:6:[m[K [01;36m[Knote: [m[K‘[01m[Kunsigned char joint_move1 [4][m[K’ previously defined here
+[2.170s]    18 | BYTE [01;36m[Kjoint_move1[m[K[4] = {0x0e, 0x80, 0x80, 0x80};
+[2.170s]       |      [01;36m[K^~~~~~~~~~~[m[K
+[2.170s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10[m[K:
+[2.170s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:27:6:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kunsigned char joint2_f [4][m[K’
+[2.170s]    27 | BYTE [01;31m[Kjoint2_f[m[K[4] = {0x0e, 0x81, 0x80, 0x80};
+[2.170s]       |      [01;31m[K^~~~~~~~[m[K
+[2.170s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4[m[K:
+[2.170s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:23:6:[m[K [01;36m[Knote: [m[K‘[01m[Kunsigned char joint2_f [4][m[K’ previously defined here
+[2.171s]    23 | BYTE [01;36m[Kjoint2_f[m[K[4] = {0x0e, 0x81, 0x80, 0x80};
+[2.171s]       |      [01;36m[K^~~~~~~~[m[K
+[2.171s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10[m[K:
+[2.171s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:28:6:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kunsigned char joint2_r [4][m[K’
+[2.171s]    28 | BYTE [01;31m[Kjoint2_r[m[K[4] = {0x0e, 0x55, 0x80, 0x80};
+[2.171s]       |      [01;31m[K^~~~~~~~[m[K
+[2.171s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4[m[K:
+[2.171s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:24:6:[m[K [01;36m[Knote: [m[K‘[01m[Kunsigned char joint2_r [4][m[K’ previously defined here
+[2.171s]    24 | BYTE [01;36m[Kjoint2_r[m[K[4] = {0x0e, 0x55, 0x80, 0x80};
+[2.171s]       |      [01;36m[K^~~~~~~~[m[K
+[2.171s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10[m[K:
+[2.171s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:29:6:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kunsigned char joint_move2 [4][m[K’
+[2.171s]    29 | BYTE [01;31m[Kjoint_move2[m[K[4] = {0x0e, 0x80, 0x80, 0x80};
+[2.171s]       |      [01;31m[K^~~~~~~~~~~[m[K
+[2.171s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4[m[K:
+[2.171s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:25:6:[m[K [01;36m[Knote: [m[K‘[01m[Kunsigned char joint_move2 [4][m[K’ previously defined here
+[2.172s]    25 | BYTE [01;36m[Kjoint_move2[m[K[4] = {0x0e, 0x80, 0x80, 0x80};
+[2.172s]       |      [01;36m[K^~~~~~~~~~~[m[K
+[2.172s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10[m[K:
+[2.172s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:32:6:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kunsigned char joint3_f [4][m[K’
+[2.172s]    32 | BYTE [01;31m[Kjoint3_f[m[K[4] = {0x0e, 0x80, 0x81, 0x80};
+[2.172s]       |      [01;31m[K^~~~~~~~[m[K
+[2.172s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4[m[K:
+[2.172s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:28:6:[m[K [01;36m[Knote: [m[K‘[01m[Kunsigned char joint3_f [4][m[K’ previously defined here
+[2.172s]    28 | BYTE [01;36m[Kjoint3_f[m[K[4] = {0x0e, 0x80, 0x81, 0x80};
+[2.172s]       |      [01;36m[K^~~~~~~~[m[K
+[2.172s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10[m[K:
+[2.172s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:33:6:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kunsigned char joint3_r [4][m[K’
+[2.172s]    33 | BYTE [01;31m[Kjoint3_r[m[K[4] = {0x0e, 0x80, 0x7f, 0x80};
+[2.172s]       |      [01;31m[K^~~~~~~~[m[K
+[2.172s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4[m[K:
+[2.173s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:29:6:[m[K [01;36m[Knote: [m[K‘[01m[Kunsigned char joint3_r [4][m[K’ previously defined here
+[2.173s]    29 | BYTE [01;36m[Kjoint3_r[m[K[4] = {0x0e, 0x80, 0x7f, 0x80};
+[2.173s]       |      [01;36m[K^~~~~~~~[m[K
+[2.173s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10[m[K:
+[2.173s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:34:6:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kunsigned char joint_move3 [4][m[K’
+[2.173s]    34 | BYTE [01;31m[Kjoint_move3[m[K[4] = {0x0e, 0x80, 0x80, 0x80};
+[2.173s]       |      [01;31m[K^~~~~~~~~~~[m[K
+[2.173s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4[m[K:
+[2.173s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:30:6:[m[K [01;36m[Knote: [m[K‘[01m[Kunsigned char joint_move3 [4][m[K’ previously defined here
+[2.173s]    30 | BYTE [01;36m[Kjoint_move3[m[K[4] = {0x0e, 0x80, 0x80, 0x80};
+[2.173s]       |      [01;36m[K^~~~~~~~~~~[m[K
+[2.173s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10[m[K:
+[2.173s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:36:6:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kunsigned char joint4_f [4][m[K’
+[2.173s]    36 | BYTE [01;31m[Kjoint4_f[m[K[4] = {0x0e, 0x80, 0x80, 0x81};
+[2.174s]       |      [01;31m[K^~~~~~~~[m[K
+[2.174s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4[m[K:
+[2.174s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:32:6:[m[K [01;36m[Knote: [m[K‘[01m[Kunsigned char joint4_f [4][m[K’ previously defined here
+[2.174s]    32 | BYTE [01;36m[Kjoint4_f[m[K[4] = {0x0e, 0x80, 0x80, 0x81};
+[2.174s]       |      [01;36m[K^~~~~~~~[m[K
+[2.174s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10[m[K:
+[2.174s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:37:6:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kunsigned char joint4_r [4][m[K’
+[2.174s]    37 | BYTE [01;31m[Kjoint4_r[m[K[4] = {0x0e, 0x80, 0x80, 0x7f};
+[2.174s]       |      [01;31m[K^~~~~~~~[m[K
+[2.174s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4[m[K:
+[2.174s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:33:6:[m[K [01;36m[Knote: [m[K‘[01m[Kunsigned char joint4_r [4][m[K’ previously defined here
+[2.174s]    33 | BYTE [01;36m[Kjoint4_r[m[K[4] = {0x0e, 0x80, 0x80, 0x7f};
+[2.174s]       |      [01;36m[K^~~~~~~~[m[K
+[2.174s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10[m[K:
+[2.174s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:39:9:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kuint8_t receiveData [4][m[K’
+[2.175s]    39 | uint8_t [01;31m[KreceiveData[m[K[4];
+[2.175s]       |         [01;31m[K^~~~~~~~~~~[m[K
+[2.175s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4[m[K:
+[2.175s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:43:9:[m[K [01;36m[Knote: [m[K‘[01m[Kuint8_t receiveData [4][m[K’ previously declared here
+[2.175s]    43 | uint8_t [01;36m[KreceiveData[m[K[4];
+[2.175s]       |         [01;36m[K^~~~~~~~~~~[m[K
+[2.175s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10[m[K:
+[2.175s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:40:9:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kuint8_t realData [2][m[K’
+[2.175s]    40 | uint8_t [01;31m[KrealData[m[K[2];
+[2.175s]       |         [01;31m[K^~~~~~~~[m[K
+[2.175s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4[m[K:
+[2.175s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:44:9:[m[K [01;36m[Knote: [m[K‘[01m[Kuint8_t realData [2][m[K’ previously declared here
+[2.175s]    44 | uint8_t [01;36m[KrealData[m[K[2];
+[2.175s]       |         [01;36m[K^~~~~~~~[m[K
+[2.176s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10[m[K:
+[2.176s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:41:5:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kint action_flag[m[K’
+[2.176s]    41 | int [01;31m[Kaction_flag[m[K;
+[2.176s]       |     [01;31m[K^~~~~~~~~~~[m[K
+[2.176s] In file included from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4[m[K:
+[2.176s] [01m[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:56:5:[m[K [01;36m[Knote: [m[K‘[01m[Kint action_flag[m[K’ previously declared here
+[2.176s]    56 | int [01;36m[Kaction_flag[m[K;
+[2.176s]       |     [01;36m[K^~~~~~~~~~~[m[K
+[3.169s] make[2]: *** [CMakeFiles/arm_encoder.dir/build.make:63：CMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o] 错误 1
+[3.170s] make[1]: *** [CMakeFiles/Makefile2:92：CMakeFiles/arm_encoder.dir/all] 错误 2
+[3.170s] make: *** [Makefile:141：all] 错误 2
+[3.173s] Invoked command in '/home/demo/use/Arm_ws/build/arm_control' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/demo/use/Arm_ws/build/arm_control -- -j4 -l4

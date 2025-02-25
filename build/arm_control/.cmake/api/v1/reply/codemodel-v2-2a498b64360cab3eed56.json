@@ -1,0 +1,141 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.8"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "arm_control",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_adc::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_adc-f22054dcac8b20cbc83d.json",
+					"name" : "arm_adc",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_constyle::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_constyle-571fa4f8595f4f510fbd.json",
+					"name" : "arm_constyle",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_constyle2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_constyle2-490a918550196fdfb4e0.json",
+					"name" : "arm_constyle2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_constyle3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_constyle3-43e3b631102bb7961b6c.json",
+					"name" : "arm_constyle3",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_control_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_control_uninstall-c0eec8fc81dbce6b82d9.json",
+					"name" : "arm_control_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_encoder::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_encoder-74eba3dba72d2b728e2f.json",
+					"name" : "arm_encoder",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_joint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_joint-7329d6761bf23a9928ad.json",
+					"name" : "arm_joint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_kinematic::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_kinematic-3975ad9d091b7341c4d0.json",
+					"name" : "arm_kinematic",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_1-0bd2e51fe17d490149bf.json",
+					"name" : "test_1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-f7bf48e66b4be9d0967d.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/demo/use/Arm_ws/build/arm_control",
+		"source" : "/home/demo/use/Arm_ws/src/arm_control"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 0
+	}
+}

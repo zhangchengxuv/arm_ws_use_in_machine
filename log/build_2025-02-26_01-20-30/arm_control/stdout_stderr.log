@@ -1,0 +1,109 @@
+[35m[1mScanning dependencies of target arm_encoder[0m
+[  6%] [32mBuilding CXX object CMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o[0m
+[ 12%] [32m[1mLinking CXX executable arm_encoder[0m
+[ 12%] Built target arm_encoder
+[ 18%] [32mBuilding CXX object CMakeFiles/arm_kinematic.dir/src/arm_kinematic.cpp.o[0m
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:[m[K In constructor ‘[01m[KArm_ik::Arm_ik()[m[K’:
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:118:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kx_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  118 |         float [01;35m[Kx_data[m[K = 0.0;
+      |               [01;35m[K^~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:119:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ky_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  119 |         float [01;35m[Ky_data[m[K = 0.0;
+      |               [01;35m[K^~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:120:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kz_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  120 |         float [01;35m[Kz_data[m[K = 0.0;
+      |               [01;35m[K^~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:121:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj1_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  121 |         float [01;35m[Kj1_data[m[K = 0.0;
+      |               [01;35m[K^~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:122:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj2_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  122 |         float [01;35m[Kj2_data[m[K = 0.0;
+      |               [01;35m[K^~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:123:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj3_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  123 |         float [01;35m[Kj3_data[m[K = 0.0;
+      |               [01;35m[K^~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:[m[K In member function ‘[01m[Kvoid Arm_ik::calculate_FK()[m[K’:
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:214:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint1_j[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  214 |         auto [01;35m[Kjoint1_j[m[K = std_msgs::msg::Float64();
+      |              [01;35m[K^~~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:215:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint2_j[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  215 |         auto [01;35m[Kjoint2_j[m[K = std_msgs::msg::Float64();
+      |              [01;35m[K^~~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:216:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint3_j[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  216 |         auto [01;35m[Kjoint3_j[m[K = std_msgs::msg::Float64();
+      |              [01;35m[K^~~~~~~~[m[K
+[ 25%] [32m[1mLinking CXX executable arm_kinematic[0m
+[ 25%] Built target arm_kinematic
+[35m[1mScanning dependencies of target arm_adc[0m
+[ 31%] [32mBuilding CXX object CMakeFiles/arm_adc.dir/src/arm_adc.cpp.o[0m
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_adc.cpp:[m[K In member function ‘[01m[Kvoid Arm_Adc::on_timer()[m[K’:
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_adc.cpp:60:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KdecimalValue[m[K’ [[01;35m[K-Wunused-variable[m[K]
+   60 |         int [01;35m[KdecimalValue[m[K = data_l1[0] * 256 + data_l1[1]; // 将高位和低位组合成十进制值
+      |             [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_adc.cpp:74:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KdecimalValue_2[m[K’ [[01;35m[K-Wunused-variable[m[K]
+   74 |         int [01;35m[KdecimalValue_2[m[K = data_l2[0] * 256 + data_l2[1]; // 将高位和低位组合成十进制值
+      |             [01;35m[K^~~~~~~~~~~~~~[m[K
+[ 37%] [32m[1mLinking CXX executable arm_adc[0m
+[ 37%] Built target arm_adc
+[35m[1mScanning dependencies of target arm_constyle[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/arm_constyle.dir/src/arm_constyle.cpp.o[0m
+[ 50%] [32m[1mLinking CXX executable arm_constyle[0m
+[ 50%] Built target arm_constyle
+[35m[1mScanning dependencies of target arm_joint[0m
+[ 56%] [32mBuilding CXX object CMakeFiles/arm_joint.dir/src/arm_joint.cpp.o[0m
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_joint.cpp:[m[K In member function ‘[01m[Kvoid Arm_Control::control_joint1cb(std_msgs::msg::Int32_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_joint.cpp:137:21:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K-Wunused-value[m[K]
+  137 |         [01;35m[Kflag_joint1 == 0[m[K;
+      |         [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_joint.cpp:[m[K In member function ‘[01m[Kvoid Arm_Control::control_joint2cb(std_msgs::msg::Float64_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_joint.cpp:199:21:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K-Wunused-value[m[K]
+  199 |         [01;35m[Kflag_joint2 == 0[m[K;
+      |         [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_joint.cpp:[m[K In member function ‘[01m[Kvoid Arm_Control::control_joint3cb(std_msgs::msg::Float64_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_joint.cpp:256:21:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K-Wunused-value[m[K]
+  256 |         [01;35m[Kflag_joint3 == 0[m[K;
+      |         [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[ 62%] [32m[1mLinking CXX executable arm_joint[0m
+[ 62%] Built target arm_joint
+[35m[1mScanning dependencies of target arm_constyle2[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/arm_constyle2.dir/src/arm_constyle2.cpp.o[0m
+[ 75%] [32m[1mLinking CXX executable arm_constyle2[0m
+[ 75%] Built target arm_constyle2
+[ 81%] [32mBuilding CXX object CMakeFiles/test_1.dir/src/test_1.cpp.o[0m
+[ 87%] [32m[1mLinking CXX executable test_1[0m
+[ 87%] Built target test_1
+[ 93%] [32mBuilding CXX object CMakeFiles/arm_constyle3.dir/src/arm_constyle3.cpp.o[0m
+[100%] [32m[1mLinking CXX executable arm_constyle3[0m
+[100%] Built target arm_constyle3
+-- Install configuration: ""
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_joint
+-- Set runtime path of "/home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_joint" to ""
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_adc
+-- Set runtime path of "/home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_adc" to ""
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_encoder
+-- Set runtime path of "/home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_encoder" to ""
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/test_1
+-- Set runtime path of "/home/demo/use/Arm_ws/install/arm_control/lib/arm_control/test_1" to ""
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_kinematic
+-- Set runtime path of "/home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_kinematic" to ""
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle
+-- Set runtime path of "/home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle" to ""
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle2
+-- Set runtime path of "/home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle2" to ""
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle3
+-- Set runtime path of "/home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle3" to ""
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/package_run_dependencies/arm_control
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/parent_prefix_path/arm_control
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/ament_prefix_path.sh
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/ament_prefix_path.dsv
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/path.sh
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/path.dsv
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.bash
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.sh
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.zsh
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.dsv
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.dsv
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/packages/arm_control
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/cmake/arm_controlConfig.cmake
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/cmake/arm_controlConfig-version.cmake
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.xml

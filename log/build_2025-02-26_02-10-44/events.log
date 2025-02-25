@@ -1,0 +1,99 @@
+[0.000000] (-) TimerEvent: {}
+[0.000521] (arm_control) JobQueued: {'identifier': 'arm_control', 'dependencies': OrderedDict()}
+[0.000570] (arm_control) JobStarted: {'identifier': 'arm_control'}
+[0.015317] (arm_control) JobProgress: {'identifier': 'arm_control', 'progress': 'cmake'}
+[0.016659] (arm_control) JobProgress: {'identifier': 'arm_control', 'progress': 'build'}
+[0.018500] (arm_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/demo/use/Arm_ws/build/arm_control', '--', '-j4', '-l4'], 'cwd': '/home/demo/use/Arm_ws/build/arm_control', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'demo'), ('LC_TIME', 'zh_CN.UTF-8'), ('SSH_AGENT_PID', '1006'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/x86_64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/demo'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.96.3'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '833'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4103'), ('MANDATORY_PATH', '/usr/share/gconf/ubuntu.mandatory.path'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/demo/use/Arm_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'demo'), ('JOURNAL_STREAM', '8:29384'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('DEFAULTS_PATH', '/usr/share/gconf/ubuntu.default.path'), ('USERNAME', 'demo'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/demo-N0DKA-PC:@/tmp/.ICE-unix/1063,unix/demo-N0DKA-PC:/tmp/.ICE-unix/1063'), ('INVOCATION_ID', 'c76ad3e760b641719a9d697d03f4c439'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5442dbabad.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/demo/use/Arm_ws/install/arm_control:/opt/ros/foxy'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/demo/use/Arm_ws/build/arm_control'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/demo/use/Arm_ws/install/arm_control:/opt/ros/foxy')]), 'shell': False}
+[0.101007] (-) TimerEvent: {}
+[0.103800] (arm_control) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target arm_encoder\x1b[0m\n'}
+[0.152429] (arm_control) StdoutLine: {'line': b'[ 12%] Built target test_1\n'}
+[0.164569] (arm_control) StdoutLine: {'line': b'[ 25%] Built target arm_kinematic\n'}
+[0.167525] (arm_control) StdoutLine: {'line': b'[ 37%] Built target arm_constyle3\n'}
+[0.169522] (arm_control) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o\x1b[0m\n'}
+[0.201054] (-) TimerEvent: {}
+[0.293312] (arm_control) StdoutLine: {'line': b'[ 56%] Built target arm_constyle\n'}
+[0.296110] (arm_control) StdoutLine: {'line': b'[ 68%] Built target arm_adc\n'}
+[0.301263] (-) TimerEvent: {}
+[0.328845] (arm_control) StdoutLine: {'line': b'[ 81%] Built target arm_joint\n'}
+[0.388464] (arm_control) StdoutLine: {'line': b'[ 93%] Built target arm_constyle2\n'}
+[0.401320] (-) TimerEvent: {}
+[0.502690] (-) TimerEvent: {}
+[0.603079] (-) TimerEvent: {}
+[0.703357] (-) TimerEvent: {}
+[0.803677] (-) TimerEvent: {}
+[0.903949] (-) TimerEvent: {}
+[1.004232] (-) TimerEvent: {}
+[1.104518] (-) TimerEvent: {}
+[1.204832] (-) TimerEvent: {}
+[1.305141] (-) TimerEvent: {}
+[1.405451] (-) TimerEvent: {}
+[1.505766] (-) TimerEvent: {}
+[1.606092] (-) TimerEvent: {}
+[1.707050] (-) TimerEvent: {}
+[1.807782] (-) TimerEvent: {}
+[1.908845] (-) TimerEvent: {}
+[2.009366] (-) TimerEvent: {}
+[2.109749] (-) TimerEvent: {}
+[2.203528] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KArmEncoder::ArmEncoder(int)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.203762] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:14:53:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kclass \xe2\x80\x98\x1b[01m\x1b[KArmEncoder\x1b[m\x1b[K\xe2\x80\x99 does not have any field named \xe2\x80\x98\x1b[01m\x1b[Kcan_sock_\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.203848] (arm_control) StderrLine: {'line': b'   14 |     ArmEncoder(int can_sock) : Node("arm_encoder"), \x1b[01;31m\x1b[Kcan_sock_\x1b[m\x1b[K(can_sock) {\n'}
+[2.203921] (arm_control) StderrLine: {'line': b'      |                                                     \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[2.205747] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:16:27:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcan_sock_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kcan_sock\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[2.205894] (arm_control) StderrLine: {'line': b'   16 |         int flags = fcntl(\x1b[01;31m\x1b[Kcan_sock_\x1b[m\x1b[K, F_GETFL, 0);\n'}
+[2.205982] (arm_control) StderrLine: {'line': b'      |                           \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[2.206053] (arm_control) StderrLine: {'line': b'      |                           \x1b[32m\x1b[Kcan_sock\x1b[m\x1b[K\n'}
+[2.209083] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:24:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kjoint1_pub_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[Kjoint1_r\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[2.209325] (arm_control) StderrLine: {'line': b'   24 |         \x1b[01;31m\x1b[Kjoint1_pub_\x1b[m\x1b[K = create_publisher<std_msgs::msg::Int32>("joint1_p", 10);\n'}
+[2.209414] (arm_control) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.209494] (arm_control) StderrLine: {'line': b'      |         \x1b[32m\x1b[Kjoint1_r\x1b[m\x1b[K\n'}
+[2.209840] (-) TimerEvent: {}
+[2.212453] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:24:40:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kstd_msgs\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[2.213058] (arm_control) StderrLine: {'line': b'   24 |         joint1_pub_ = create_publisher<\x1b[01;31m\x1b[Kstd_msgs\x1b[m\x1b[K::msg::Int32>("joint1_p", 10);\n'}
+[2.213176] (arm_control) StderrLine: {'line': b'      |                                        \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.213256] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:24:23:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kparse error in template argument list\n'}
+[2.213337] (arm_control) StderrLine: {'line': b'   24 |         joint1_pub_ = \x1b[01;31m\x1b[Kcreate_publisher<std_msgs::msg::Int32>\x1b[m\x1b[K("joint1_p", 10);\n'}
+[2.213411] (arm_control) StderrLine: {'line': b'      |                       \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.213483] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:24:76:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[KArmEncoder::create_publisher<<expression error> >(const char [9], int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.213558] (arm_control) StderrLine: {'line': b'   24 |         joint1_pub_ = create_publisher<std_msgs::msg::Int32>("joint1_p", 10\x1b[01;31m\x1b[K)\x1b[m\x1b[K;\n'}
+[2.213630] (arm_control) StderrLine: {'line': b'      |                                                                            \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[2.213702] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/foxy/include/rclcpp/executors/single_threaded_executor.hpp:28\x1b[m\x1b[K,\n'}
+[2.213773] (arm_control) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/foxy/include/rclcpp/executors.hpp:22\x1b[m\x1b[K,\n'}
+[2.213843] (arm_control) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/foxy/include/rclcpp/rclcpp.hpp:146\x1b[m\x1b[K,\n'}
+[2.213914] (arm_control) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:3\x1b[m\x1b[K:\n'}
+[2.213984] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/foxy/include/rclcpp/node.hpp:184:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.214076] (arm_control) StderrLine: {'line': b'  184 |   \x1b[01;36m\x1b[Kcreate_publisher\x1b[m\x1b[K(\n'}
+[2.214145] (arm_control) StderrLine: {'line': b'      |   \x1b[01;36m\x1b[K^~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.214229] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/foxy/include/rclcpp/node.hpp:184:3:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  template argument deduction/substitution failed:\n'}
+[2.214299] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:24:76:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Ktemplate argument 1 is invalid\n'}
+[2.214368] (arm_control) StderrLine: {'line': b'   24 |         joint1_pub_ = create_publisher<std_msgs::msg::Int32>("joint1_p", 10\x1b[01;31m\x1b[K)\x1b[m\x1b[K;\n'}
+[2.214437] (arm_control) StderrLine: {'line': b'      |                                                                            \x1b[01;31m\x1b[K^\x1b[m\x1b[K\n'}
+[2.215827] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:27:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kreceiver_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[KreceiveData\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[2.215967] (arm_control) StderrLine: {'line': b'   27 |         \x1b[01;31m\x1b[Kreceiver_\x1b[m\x1b[K = std::thread(&ArmEncoder::receive_loop, this);\n'}
+[2.216061] (arm_control) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[2.216133] (arm_control) StderrLine: {'line': b'      |         \x1b[32m\x1b[KreceiveData\x1b[m\x1b[K\n'}
+[2.219328] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:\x1b[m\x1b[K In destructor \xe2\x80\x98\x1b[01m\x1b[Kvirtual ArmEncoder::~ArmEncoder()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.219511] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:32:12:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kreceiver_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98\x1b[01m\x1b[KreceiveData\x1b[m\x1b[K\xe2\x80\x99?\n'}
+[2.219594] (arm_control) StderrLine: {'line': b'   32 |         if(\x1b[01;31m\x1b[Kreceiver_\x1b[m\x1b[K.joinable()) {\n'}
+[2.219666] (arm_control) StderrLine: {'line': b'      |            \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[2.219737] (arm_control) StderrLine: {'line': b'      |            \x1b[32m\x1b[KreceiveData\x1b[m\x1b[K\n'}
+[2.221989] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:35:15:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcan_sock_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[2.222358] (arm_control) StderrLine: {'line': b'   35 |         close(\x1b[01;31m\x1b[Kcan_sock_\x1b[m\x1b[K);\n'}
+[2.222467] (arm_control) StderrLine: {'line': b'      |               \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[2.228613] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ArmEncoder::receive_loop()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.228831] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:43:31:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcan_sock_\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[2.228928] (arm_control) StderrLine: {'line': b'   43 |             int nbytes = read(\x1b[01;31m\x1b[Kcan_sock_\x1b[m\x1b[K, &frame, sizeof(frame));\n'}
+[2.229014] (arm_control) StderrLine: {'line': b'      |                               \x1b[01;31m\x1b[K^~~~~~~~~\x1b[m\x1b[K\n'}
+[2.234673] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:62:17:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kprocess_frame\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[2.234869] (arm_control) StderrLine: {'line': b'   62 |                 \x1b[01;31m\x1b[Kprocess_frame\x1b[m\x1b[K(frame);\n'}
+[2.234969] (arm_control) StderrLine: {'line': b'      |                 \x1b[01;31m\x1b[K^~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.309992] (-) TimerEvent: {}
+[2.410293] (-) TimerEvent: {}
+[2.510770] (-) TimerEvent: {}
+[2.611073] (-) TimerEvent: {}
+[2.711416] (-) TimerEvent: {}
+[2.732456] (arm_control) StderrLine: {'line': b'make[2]: *** [CMakeFiles/arm_encoder.dir/build.make:63\xef\xbc\x9aCMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[2.732735] (arm_control) StderrLine: {'line': b'make[1]: *** [CMakeFiles/Makefile2:92\xef\xbc\x9aCMakeFiles/arm_encoder.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[2.733092] (arm_control) StderrLine: {'line': b'make: *** [Makefile:141\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[2.735998] (arm_control) CommandEnded: {'returncode': 2}
+[2.754127] (arm_control) JobEnded: {'identifier': 'arm_control', 'rc': 2}
+[2.765752] (-) EventReactorShutdown: {}

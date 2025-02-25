@@ -1,0 +1,53 @@
+[0.058s] Invoking command in '/home/demo/use/Arm_ws/build/arm_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/demo/use/Arm_ws/build/arm_control -- -j4 -l4
+[0.247s] [35m[1mScanning dependencies of target arm_encoder[0m
+[0.328s] [ 12%] Built target arm_constyle3
+[0.411s] [ 25%] Built target arm_kinematic
+[0.417s] [ 37%] Built target test_1
+[0.427s] [ 43%] [32mBuilding CXX object CMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o[0m
+[0.492s] [ 56%] Built target arm_adc
+[0.595s] [ 68%] Built target arm_constyle
+[0.605s] [ 81%] Built target arm_joint
+[0.652s] [ 93%] Built target arm_constyle2
+[3.779s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:86:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs[m[K’ was not declared in this scope
+[3.779s]    86 |     rclcpp::Publisher<[01;31m[Kstd_msgs[m[K::msg::Int32>::SharedPtr joint1_pub;
+[3.779s]       |                       [01;31m[K^~~~~~~~[m[K
+[3.779s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:86:43:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.779s]    86 |     rclcpp::Publisher<std_msgs::msg::Int32[01;31m[K>[m[K::SharedPtr joint1_pub;
+[3.779s]       |                                           [01;31m[K^[m[K
+[3.780s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:86:46:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+[3.780s]    86 |     rclcpp::Publisher<std_msgs::msg::Int32>::[01;31m[KSharedPtr[m[K joint1_pub;
+[3.780s]       |                                              [01;31m[K^~~~~~~~~[m[K
+[3.780s]       |                                                       [32m[K;[m[K
+[3.781s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:86:56:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint1_pub[m[K’ does not name a type; did you mean ‘[01m[Kjoint1_r[m[K’?
+[3.781s]    86 |     rclcpp::Publisher<std_msgs::msg::Int32>::SharedPtr [01;31m[Kjoint1_pub[m[K;
+[3.781s]       |                                                        [01;31m[K^~~~~~~~~~[m[K
+[3.782s]       |                                                        [32m[Kjoint1_r[m[K
+[3.792s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:[m[K In constructor ‘[01m[KArm_Encoder::Arm_Encoder(int)[m[K’:
+[3.793s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:33:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint1_pub[m[K’ was not declared in this scope; did you mean ‘[01m[Kjoint1_r[m[K’?
+[3.793s]    33 |         [01;31m[Kjoint1_pub[m[K = this->create_publisher<std_msgs::msg::Int32>("joint1_p", 5);
+[3.793s]       |         [01;31m[K^~~~~~~~~~[m[K
+[3.793s]       |         [32m[Kjoint1_r[m[K
+[3.800s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:33:45:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs[m[K’ was not declared in this scope
+[3.802s]    33 |         joint1_pub = this->create_publisher<[01;31m[Kstd_msgs[m[K::msg::Int32>("joint1_p", 5);
+[3.803s]       |                                             [01;31m[K^~~~~~~~[m[K
+[3.803s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:33:28:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+[3.803s]    33 |         joint1_pub = this->[01;31m[Kcreate_publisher<std_msgs::msg::Int32>[m[K("joint1_p", 5);
+[3.803s]       |                            [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.803s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:33:80:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KArm_Encoder::create_publisher<<expression error> >(const char [9], int)[m[K’
+[3.803s]    33 |         joint1_pub = this->create_publisher<std_msgs::msg::Int32>("joint1_p", 5[01;31m[K)[m[K;
+[3.803s]       |                                                                                [01;31m[K^[m[K
+[3.803s] In file included from [01m[K/opt/ros/foxy/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[3.803s]                  from [01m[K/opt/ros/foxy/include/rclcpp/executors.hpp:22[m[K,
+[3.803s]                  from [01m[K/opt/ros/foxy/include/rclcpp/rclcpp.hpp:146[m[K,
+[3.807s]                  from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:2[m[K:
+[3.807s] [01m[K/opt/ros/foxy/include/rclcpp/node.hpp:184:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+[3.808s]   184 |   [01;36m[Kcreate_publisher[m[K(
+[3.808s]       |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[3.808s] [01m[K/opt/ros/foxy/include/rclcpp/node.hpp:184:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[3.808s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:33:80:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[3.808s]    33 |         joint1_pub = this->create_publisher<std_msgs::msg::Int32>("joint1_p", 5[01;31m[K)[m[K;
+[3.808s]       |                                                                                [01;31m[K^[m[K
+[4.766s] make[2]: *** [CMakeFiles/arm_encoder.dir/build.make:63：CMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o] 错误 1
+[4.767s] make[1]: *** [CMakeFiles/Makefile2:92：CMakeFiles/arm_encoder.dir/all] 错误 2
+[4.768s] make: *** [Makefile:141：all] 错误 2
+[4.791s] Invoked command in '/home/demo/use/Arm_ws/build/arm_control' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/demo/use/Arm_ws/build/arm_control -- -j4 -l4

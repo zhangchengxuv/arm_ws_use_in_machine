@@ -1,0 +1,58 @@
+[0.041s] Invoking command in '/home/demo/use/Arm_ws/build/arm_control': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/demo/use/Arm_ws/build/arm_control -- -j4 -l4
+[0.193s] [35m[1mScanning dependencies of target arm_constyle3[0m
+[0.208s] [35m[1mScanning dependencies of target test_1[0m
+[0.256s] [35m[1mScanning dependencies of target arm_kinematic[0m
+[0.318s] [  6%] [32mBuilding CXX object CMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o[0m
+[0.452s] [ 12%] [32mBuilding CXX object CMakeFiles/test_1.dir/src/test_1.cpp.o[0m
+[0.473s] [ 18%] [32mBuilding CXX object CMakeFiles/arm_constyle3.dir/src/arm_constyle3.cpp.o[0m
+[0.496s] [ 25%] [32mBuilding CXX object CMakeFiles/arm_kinematic.dir/src/arm_kinematic.cpp.o[0m
+[5.413s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:[m[K In constructor ‘[01m[KArm_Encoder::Arm_Encoder()[m[K’:
+[5.413s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:30:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kusleep[m[K’ was not declared in this scope
+[5.414s]    30 |         [01;31m[Kusleep[m[K(100000); // 延时100ms。
+[5.414s]       |         [01;31m[K^~~~~~[m[K
+[5.463s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:[m[K In static member function ‘[01m[Kstatic void* Arm_Encoder::receive_func(void*)[m[K’:
+[5.463s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:57:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kusleep[m[K’ was not declared in this scope
+[5.463s]    57 |             [01;31m[Kusleep[m[K(100000); // 延时0.1s。
+[5.463s]       |             [01;31m[K^~~~~~[m[K
+[8.268s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:[m[K In constructor ‘[01m[KArm_ik::Arm_ik()[m[K’:
+[8.269s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:118:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kx_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[8.269s]   118 |         float [01;35m[Kx_data[m[K = 0.0;
+[8.269s]       |               [01;35m[K^~~~~~[m[K
+[8.269s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:119:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ky_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[8.269s]   119 |         float [01;35m[Ky_data[m[K = 0.0;
+[8.273s]       |               [01;35m[K^~~~~~[m[K
+[8.274s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:120:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kz_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[8.274s]   120 |         float [01;35m[Kz_data[m[K = 0.0;
+[8.274s]       |               [01;35m[K^~~~~~[m[K
+[8.274s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:121:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj1_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[8.274s]   121 |         float [01;35m[Kj1_data[m[K = 0.0;
+[8.274s]       |               [01;35m[K^~~~~~~[m[K
+[8.274s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:122:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj2_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[8.274s]   122 |         float [01;35m[Kj2_data[m[K = 0.0;
+[8.274s]       |               [01;35m[K^~~~~~~[m[K
+[8.274s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:123:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj3_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[8.275s]   123 |         float [01;35m[Kj3_data[m[K = 0.0;
+[8.275s]       |               [01;35m[K^~~~~~~[m[K
+[8.285s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:[m[K In member function ‘[01m[Kvoid Arm_ik::calculate_FK()[m[K’:
+[8.286s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:214:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint1_j[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+[8.287s]   214 |         auto [01;35m[Kjoint1_j[m[K = std_msgs::msg::Float64();
+[8.287s]       |              [01;35m[K^~~~~~~~[m[K
+[8.288s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:215:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint2_j[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+[8.289s]   215 |         auto [01;35m[Kjoint2_j[m[K = std_msgs::msg::Float64();
+[8.289s]       |              [01;35m[K^~~~~~~~[m[K
+[8.290s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:216:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint3_j[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+[8.290s]   216 |         auto [01;35m[Kjoint3_j[m[K = std_msgs::msg::Float64();
+[8.291s]       |              [01;35m[K^~~~~~~~[m[K
+[9.092s] make[2]: *** [CMakeFiles/arm_encoder.dir/build.make:63：CMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o] 错误 1
+[9.093s] make[1]: *** [CMakeFiles/Makefile2:92：CMakeFiles/arm_encoder.dir/all] 错误 2
+[9.100s] make[1]: *** 正在等待未完成的任务....
+[15.774s] make[2]: *** [CMakeFiles/arm_kinematic.dir/build.make:63: CMakeFiles/arm_kinematic.dir/src/arm_kinematic.cpp.o] 中断
+[15.774s] make[2]: *** wait: 没有子进程。 停止。
+[15.783s] make[2]: *** 正在等待未完成的任务....
+[15.783s] make[2]: *** wait: 没有子进程。 停止。
+[15.783s] make[2]: *** [CMakeFiles/test_1.dir/build.make:63: CMakeFiles/test_1.dir/src/test_1.cpp.o] 中断
+[15.787s] make[1]: *** [CMakeFiles/Makefile2:119：CMakeFiles/arm_constyle3.dir/all] 错误 2
+[15.787s] make[1]: *** [CMakeFiles/Makefile2:146: CMakeFiles/test_1.dir/all] 中断
+[15.788s] make[1]: *** [CMakeFiles/Makefile2:173: CMakeFiles/arm_kinematic.dir/all] 中断
+[15.788s] make: *** [Makefile:141: all] 中断
+[15.877s] Invoked command in '/home/demo/use/Arm_ws/build/arm_control' returned '-2': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/demo/use/Arm_ws/build/arm_control -- -j4 -l4

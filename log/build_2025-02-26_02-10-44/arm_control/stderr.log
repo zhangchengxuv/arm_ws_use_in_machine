@@ -1,0 +1,54 @@
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:[m[K In constructor ‘[01m[KArmEncoder::ArmEncoder(int)[m[K’:
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:14:53:[m[K [01;31m[Kerror: [m[Kclass ‘[01m[KArmEncoder[m[K’ does not have any field named ‘[01m[Kcan_sock_[m[K’
+   14 |     ArmEncoder(int can_sock) : Node("arm_encoder"), [01;31m[Kcan_sock_[m[K(can_sock) {
+      |                                                     [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:16:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kcan_sock_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcan_sock[m[K’?
+   16 |         int flags = fcntl([01;31m[Kcan_sock_[m[K, F_GETFL, 0);
+      |                           [01;31m[K^~~~~~~~~[m[K
+      |                           [32m[Kcan_sock[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:24:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoint1_pub_[m[K’ was not declared in this scope; did you mean ‘[01m[Kjoint1_r[m[K’?
+   24 |         [01;31m[Kjoint1_pub_[m[K = create_publisher<std_msgs::msg::Int32>("joint1_p", 10);
+      |         [01;31m[K^~~~~~~~~~~[m[K
+      |         [32m[Kjoint1_r[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:24:40:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd_msgs[m[K’ was not declared in this scope
+   24 |         joint1_pub_ = create_publisher<[01;31m[Kstd_msgs[m[K::msg::Int32>("joint1_p", 10);
+      |                                        [01;31m[K^~~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:24:23:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+   24 |         joint1_pub_ = [01;31m[Kcreate_publisher<std_msgs::msg::Int32>[m[K("joint1_p", 10);
+      |                       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:24:76:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KArmEncoder::create_publisher<<expression error> >(const char [9], int)[m[K’
+   24 |         joint1_pub_ = create_publisher<std_msgs::msg::Int32>("joint1_p", 10[01;31m[K)[m[K;
+      |                                                                            [01;31m[K^[m[K
+In file included from [01m[K/opt/ros/foxy/include/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/foxy/include/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/foxy/include/rclcpp/rclcpp.hpp:146[m[K,
+                 from [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:3[m[K:
+[01m[K/opt/ros/foxy/include/rclcpp/node.hpp:184:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+  184 |   [01;36m[Kcreate_publisher[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/foxy/include/rclcpp/node.hpp:184:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:24:76:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   24 |         joint1_pub_ = create_publisher<std_msgs::msg::Int32>("joint1_p", 10[01;31m[K)[m[K;
+      |                                                                            [01;31m[K^[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:27:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kreceiver_[m[K’ was not declared in this scope; did you mean ‘[01m[KreceiveData[m[K’?
+   27 |         [01;31m[Kreceiver_[m[K = std::thread(&ArmEncoder::receive_loop, this);
+      |         [01;31m[K^~~~~~~~~[m[K
+      |         [32m[KreceiveData[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:[m[K In destructor ‘[01m[Kvirtual ArmEncoder::~ArmEncoder()[m[K’:
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:32:12:[m[K [01;31m[Kerror: [m[K‘[01m[Kreceiver_[m[K’ was not declared in this scope; did you mean ‘[01m[KreceiveData[m[K’?
+   32 |         if([01;31m[Kreceiver_[m[K.joinable()) {
+      |            [01;31m[K^~~~~~~~~[m[K
+      |            [32m[KreceiveData[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:35:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kcan_sock_[m[K’ was not declared in this scope
+   35 |         close([01;31m[Kcan_sock_[m[K);
+      |               [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:[m[K In member function ‘[01m[Kvoid ArmEncoder::receive_loop()[m[K’:
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:43:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kcan_sock_[m[K’ was not declared in this scope
+   43 |             int nbytes = read([01;31m[Kcan_sock_[m[K, &frame, sizeof(frame));
+      |                               [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:62:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kprocess_frame[m[K’ was not declared in this scope
+   62 |                 [01;31m[Kprocess_frame[m[K(frame);
+      |                 [01;31m[K^~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/arm_encoder.dir/build.make:63：CMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:92：CMakeFiles/arm_encoder.dir/all] 错误 2
+make: *** [Makefile:141：all] 错误 2

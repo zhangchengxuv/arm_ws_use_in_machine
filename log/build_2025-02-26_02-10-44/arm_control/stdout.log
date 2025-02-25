@@ -1,0 +1,9 @@
+[35m[1mScanning dependencies of target arm_encoder[0m
+[ 12%] Built target test_1
+[ 25%] Built target arm_kinematic
+[ 37%] Built target arm_constyle3
+[ 43%] [32mBuilding CXX object CMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o[0m
+[ 56%] Built target arm_constyle
+[ 68%] Built target arm_adc
+[ 81%] Built target arm_joint
+[ 93%] Built target arm_constyle2

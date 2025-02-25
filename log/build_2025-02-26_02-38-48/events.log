@@ -1,0 +1,204 @@
+[0.000000] (-) TimerEvent: {}
+[0.000308] (arm_control) JobQueued: {'identifier': 'arm_control', 'dependencies': OrderedDict()}
+[0.000356] (arm_control) JobStarted: {'identifier': 'arm_control'}
+[0.017019] (arm_control) JobProgress: {'identifier': 'arm_control', 'progress': 'cmake'}
+[0.019576] (arm_control) JobProgress: {'identifier': 'arm_control', 'progress': 'build'}
+[0.022353] (arm_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/demo/use/Arm_ws/build/arm_control', '--', '-j4', '-l4'], 'cwd': '/home/demo/use/Arm_ws/build/arm_control', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'demo'), ('LC_TIME', 'zh_CN.UTF-8'), ('SSH_AGENT_PID', '1006'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/x86_64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/demo'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.96.3'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '833'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4103'), ('MANDATORY_PATH', '/usr/share/gconf/ubuntu.mandatory.path'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/demo/use/Arm_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'demo'), ('JOURNAL_STREAM', '8:29384'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('DEFAULTS_PATH', '/usr/share/gconf/ubuntu.default.path'), ('USERNAME', 'demo'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/demo-N0DKA-PC:@/tmp/.ICE-unix/1063,unix/demo-N0DKA-PC:/tmp/.ICE-unix/1063'), ('INVOCATION_ID', 'c76ad3e760b641719a9d697d03f4c439'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5442dbabad.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/demo/use/Arm_ws/install/arm_control:/opt/ros/foxy'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/demo/use/Arm_ws/build/arm_control'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/demo/use/Arm_ws/install/arm_control:/opt/ros/foxy')]), 'shell': False}
+[0.099052] (-) TimerEvent: {}
+[0.111893] (arm_control) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target arm_encoder\x1b[0m\n'}
+[0.159644] (arm_control) StdoutLine: {'line': b'[ 12%] Built target test_1\n'}
+[0.167283] (arm_control) StdoutLine: {'line': b'[ 25%] Built target arm_constyle3\n'}
+[0.181992] (arm_control) StdoutLine: {'line': b'[ 37%] Built target arm_kinematic\n'}
+[0.201793] (-) TimerEvent: {}
+[0.233709] (arm_control) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o\x1b[0m\n'}
+[0.267700] (arm_control) StdoutLine: {'line': b'[ 56%] Built target arm_adc\n'}
+[0.305383] (-) TimerEvent: {}
+[0.306889] (arm_control) StdoutLine: {'line': b'[ 68%] Built target arm_constyle\n'}
+[0.328929] (arm_control) StdoutLine: {'line': b'[ 81%] Built target arm_joint\n'}
+[0.381743] (arm_control) StdoutLine: {'line': b'[ 93%] Built target arm_constyle2\n'}
+[0.405489] (-) TimerEvent: {}
+[0.506579] (-) TimerEvent: {}
+[0.606984] (-) TimerEvent: {}
+[0.707570] (-) TimerEvent: {}
+[0.808396] (-) TimerEvent: {}
+[0.908982] (-) TimerEvent: {}
+[1.009414] (-) TimerEvent: {}
+[1.109830] (-) TimerEvent: {}
+[1.210187] (-) TimerEvent: {}
+[1.310568] (-) TimerEvent: {}
+[1.410976] (-) TimerEvent: {}
+[1.511411] (-) TimerEvent: {}
+[1.611763] (-) TimerEvent: {}
+[1.712127] (-) TimerEvent: {}
+[1.812587] (-) TimerEvent: {}
+[1.912920] (-) TimerEvent: {}
+[2.013236] (-) TimerEvent: {}
+[2.113586] (-) TimerEvent: {}
+[2.213941] (-) TimerEvent: {}
+[2.314575] (-) TimerEvent: {}
+[2.333212] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10\x1b[m\x1b[K:\n'}
+[2.334271] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:17:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredefinition of \xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint_stop [4]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.334383] (arm_control) StderrLine: {'line': b'   17 | BYTE \x1b[01;31m\x1b[Kjoint_stop\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x80, 0x80};\n'}
+[2.334471] (arm_control) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.334555] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4\x1b[m\x1b[K:\n'}
+[2.334638] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:13:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint_stop [4]\x1b[m\x1b[K\xe2\x80\x99 previously defined here\n'}
+[2.334721] (arm_control) StderrLine: {'line': b'   13 | BYTE \x1b[01;36m\x1b[Kjoint_stop\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x80, 0x80};\n'}
+[2.334812] (arm_control) StderrLine: {'line': b'      |      \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.334891] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10\x1b[m\x1b[K:\n'}
+[2.334969] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:18:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredefinition of \xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint_move [4]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.335050] (arm_control) StderrLine: {'line': b'   18 | BYTE \x1b[01;31m\x1b[Kjoint_move\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x80, 0x80};\n'}
+[2.335129] (arm_control) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.335207] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4\x1b[m\x1b[K:\n'}
+[2.335286] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:14:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint_move [4]\x1b[m\x1b[K\xe2\x80\x99 previously defined here\n'}
+[2.335381] (arm_control) StderrLine: {'line': b'   14 | BYTE \x1b[01;36m\x1b[Kjoint_move\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x80, 0x80};\n'}
+[2.335456] (arm_control) StderrLine: {'line': b'      |      \x1b[01;36m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.335534] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10\x1b[m\x1b[K:\n'}
+[2.335609] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:20:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredefinition of \xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint1_f [4]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.335689] (arm_control) StderrLine: {'line': b'   20 | BYTE \x1b[01;31m\x1b[Kjoint1_f\x1b[m\x1b[K[4] = {0x8e, 0x80, 0x80, 0x80};\n'}
+[2.335763] (arm_control) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.335837] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4\x1b[m\x1b[K:\n'}
+[2.335912] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:16:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint1_f [4]\x1b[m\x1b[K\xe2\x80\x99 previously defined here\n'}
+[2.335989] (arm_control) StderrLine: {'line': b'   16 | BYTE \x1b[01;36m\x1b[Kjoint1_f\x1b[m\x1b[K[4] = {0x8e, 0x80, 0x80, 0x80};\n'}
+[2.336064] (arm_control) StderrLine: {'line': b'      |      \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.336139] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10\x1b[m\x1b[K:\n'}
+[2.336214] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:21:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredefinition of \xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint1_r [4]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.336293] (arm_control) StderrLine: {'line': b'   21 | BYTE \x1b[01;31m\x1b[Kjoint1_r\x1b[m\x1b[K[4] = {0x4e, 0x80, 0x80, 0x80};\n'}
+[2.336368] (arm_control) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.336443] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4\x1b[m\x1b[K:\n'}
+[2.336517] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:17:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint1_r [4]\x1b[m\x1b[K\xe2\x80\x99 previously defined here\n'}
+[2.336593] (arm_control) StderrLine: {'line': b'   17 | BYTE \x1b[01;36m\x1b[Kjoint1_r\x1b[m\x1b[K[4] = {0x4e, 0x80, 0x80, 0x80};\n'}
+[2.336675] (arm_control) StderrLine: {'line': b'      |      \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.336750] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10\x1b[m\x1b[K:\n'}
+[2.336832] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:22:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredefinition of \xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint_move1 [4]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.336910] (arm_control) StderrLine: {'line': b'   22 | BYTE \x1b[01;31m\x1b[Kjoint_move1\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x80, 0x80};\n'}
+[2.336986] (arm_control) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.337062] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4\x1b[m\x1b[K:\n'}
+[2.337140] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:18:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint_move1 [4]\x1b[m\x1b[K\xe2\x80\x99 previously defined here\n'}
+[2.337224] (arm_control) StderrLine: {'line': b'   18 | BYTE \x1b[01;36m\x1b[Kjoint_move1\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x80, 0x80};\n'}
+[2.337301] (arm_control) StderrLine: {'line': b'      |      \x1b[01;36m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.337457] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10\x1b[m\x1b[K:\n'}
+[2.337537] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:27:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredefinition of \xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint2_f [4]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.337625] (arm_control) StderrLine: {'line': b'   27 | BYTE \x1b[01;31m\x1b[Kjoint2_f\x1b[m\x1b[K[4] = {0x0e, 0x81, 0x80, 0x80};\n'}
+[2.337704] (arm_control) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.337790] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4\x1b[m\x1b[K:\n'}
+[2.337870] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:23:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint2_f [4]\x1b[m\x1b[K\xe2\x80\x99 previously defined here\n'}
+[2.337952] (arm_control) StderrLine: {'line': b'   23 | BYTE \x1b[01;36m\x1b[Kjoint2_f\x1b[m\x1b[K[4] = {0x0e, 0x81, 0x80, 0x80};\n'}
+[2.338033] (arm_control) StderrLine: {'line': b'      |      \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.338112] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10\x1b[m\x1b[K:\n'}
+[2.338191] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:28:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredefinition of \xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint2_r [4]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.338275] (arm_control) StderrLine: {'line': b'   28 | BYTE \x1b[01;31m\x1b[Kjoint2_r\x1b[m\x1b[K[4] = {0x0e, 0x55, 0x80, 0x80};\n'}
+[2.338355] (arm_control) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.338445] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4\x1b[m\x1b[K:\n'}
+[2.338524] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:24:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint2_r [4]\x1b[m\x1b[K\xe2\x80\x99 previously defined here\n'}
+[2.339985] (arm_control) StderrLine: {'line': b'   24 | BYTE \x1b[01;36m\x1b[Kjoint2_r\x1b[m\x1b[K[4] = {0x0e, 0x55, 0x80, 0x80};\n'}
+[2.340152] (arm_control) StderrLine: {'line': b'      |      \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.340256] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10\x1b[m\x1b[K:\n'}
+[2.340406] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:29:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredefinition of \xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint_move2 [4]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.340498] (arm_control) StderrLine: {'line': b'   29 | BYTE \x1b[01;31m\x1b[Kjoint_move2\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x80, 0x80};\n'}
+[2.340582] (arm_control) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.340663] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4\x1b[m\x1b[K:\n'}
+[2.340747] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:25:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint_move2 [4]\x1b[m\x1b[K\xe2\x80\x99 previously defined here\n'}
+[2.340831] (arm_control) StderrLine: {'line': b'   25 | BYTE \x1b[01;36m\x1b[Kjoint_move2\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x80, 0x80};\n'}
+[2.340930] (arm_control) StderrLine: {'line': b'      |      \x1b[01;36m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.341070] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10\x1b[m\x1b[K:\n'}
+[2.341237] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:32:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredefinition of \xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint3_f [4]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.341447] (arm_control) StderrLine: {'line': b'   32 | BYTE \x1b[01;31m\x1b[Kjoint3_f\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x81, 0x80};\n'}
+[2.341612] (arm_control) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.341771] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4\x1b[m\x1b[K:\n'}
+[2.341985] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:28:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint3_f [4]\x1b[m\x1b[K\xe2\x80\x99 previously defined here\n'}
+[2.342698] (arm_control) StderrLine: {'line': b'   28 | BYTE \x1b[01;36m\x1b[Kjoint3_f\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x81, 0x80};\n'}
+[2.342821] (arm_control) StderrLine: {'line': b'      |      \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.342907] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10\x1b[m\x1b[K:\n'}
+[2.342992] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:33:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredefinition of \xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint3_r [4]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.343078] (arm_control) StderrLine: {'line': b'   33 | BYTE \x1b[01;31m\x1b[Kjoint3_r\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x7f, 0x80};\n'}
+[2.343159] (arm_control) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.343239] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4\x1b[m\x1b[K:\n'}
+[2.343318] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:29:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint3_r [4]\x1b[m\x1b[K\xe2\x80\x99 previously defined here\n'}
+[2.343414] (arm_control) StderrLine: {'line': b'   29 | BYTE \x1b[01;36m\x1b[Kjoint3_r\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x7f, 0x80};\n'}
+[2.343495] (arm_control) StderrLine: {'line': b'      |      \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.343577] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10\x1b[m\x1b[K:\n'}
+[2.343672] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:34:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredefinition of \xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint_move3 [4]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.343756] (arm_control) StderrLine: {'line': b'   34 | BYTE \x1b[01;31m\x1b[Kjoint_move3\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x80, 0x80};\n'}
+[2.343839] (arm_control) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.343920] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4\x1b[m\x1b[K:\n'}
+[2.344009] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:30:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint_move3 [4]\x1b[m\x1b[K\xe2\x80\x99 previously defined here\n'}
+[2.344093] (arm_control) StderrLine: {'line': b'   30 | BYTE \x1b[01;36m\x1b[Kjoint_move3\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x80, 0x80};\n'}
+[2.344175] (arm_control) StderrLine: {'line': b'      |      \x1b[01;36m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.344255] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10\x1b[m\x1b[K:\n'}
+[2.344344] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:36:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredefinition of \xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint4_f [4]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.344427] (arm_control) StderrLine: {'line': b'   36 | BYTE \x1b[01;31m\x1b[Kjoint4_f\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x80, 0x81};\n'}
+[2.344577] (arm_control) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.344678] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4\x1b[m\x1b[K:\n'}
+[2.344758] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:32:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint4_f [4]\x1b[m\x1b[K\xe2\x80\x99 previously defined here\n'}
+[2.344837] (arm_control) StderrLine: {'line': b'   32 | BYTE \x1b[01;36m\x1b[Kjoint4_f\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x80, 0x81};\n'}
+[2.344916] (arm_control) StderrLine: {'line': b'      |      \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.344995] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10\x1b[m\x1b[K:\n'}
+[2.345079] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:37:6:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredefinition of \xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint4_r [4]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.345160] (arm_control) StderrLine: {'line': b'   37 | BYTE \x1b[01;31m\x1b[Kjoint4_r\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x80, 0x7f};\n'}
+[2.345304] (arm_control) StderrLine: {'line': b'      |      \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.345480] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4\x1b[m\x1b[K:\n'}
+[2.345564] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:33:6:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kunsigned char joint4_r [4]\x1b[m\x1b[K\xe2\x80\x99 previously defined here\n'}
+[2.345656] (arm_control) StderrLine: {'line': b'   33 | BYTE \x1b[01;36m\x1b[Kjoint4_r\x1b[m\x1b[K[4] = {0x0e, 0x80, 0x80, 0x7f};\n'}
+[2.345734] (arm_control) StderrLine: {'line': b'      |      \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.345811] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10\x1b[m\x1b[K:\n'}
+[2.345891] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:39:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredefinition of \xe2\x80\x98\x1b[01m\x1b[Kuint8_t receiveData [4]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.345971] (arm_control) StderrLine: {'line': b'   39 | uint8_t \x1b[01;31m\x1b[KreceiveData\x1b[m\x1b[K[4];\n'}
+[2.346050] (arm_control) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.346129] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4\x1b[m\x1b[K:\n'}
+[2.346208] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:43:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kuint8_t receiveData [4]\x1b[m\x1b[K\xe2\x80\x99 previously declared here\n'}
+[2.346296] (arm_control) StderrLine: {'line': b'   43 | uint8_t \x1b[01;36m\x1b[KreceiveData\x1b[m\x1b[K[4];\n'}
+[2.346395] (arm_control) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.346524] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10\x1b[m\x1b[K:\n'}
+[2.346680] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:40:9:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredefinition of \xe2\x80\x98\x1b[01m\x1b[Kuint8_t realData [2]\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.346818] (arm_control) StderrLine: {'line': b'   40 | uint8_t \x1b[01;31m\x1b[KrealData\x1b[m\x1b[K[2];\n'}
+[2.346944] (arm_control) StderrLine: {'line': b'      |         \x1b[01;31m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.347074] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4\x1b[m\x1b[K:\n'}
+[2.347192] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:44:9:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kuint8_t realData [2]\x1b[m\x1b[K\xe2\x80\x99 previously declared here\n'}
+[2.347275] (arm_control) StderrLine: {'line': b'   44 | uint8_t \x1b[01;36m\x1b[KrealData\x1b[m\x1b[K[2];\n'}
+[2.347353] (arm_control) StderrLine: {'line': b'      |         \x1b[01;36m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[2.347432] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:10\x1b[m\x1b[K:\n'}
+[2.347511] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/cansend.h:41:5:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredefinition of \xe2\x80\x98\x1b[01m\x1b[Kint action_flag\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.347592] (arm_control) StderrLine: {'line': b'   41 | int \x1b[01;31m\x1b[Kaction_flag\x1b[m\x1b[K;\n'}
+[2.347670] (arm_control) StderrLine: {'line': b'      |     \x1b[01;31m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.347748] (arm_control) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:4\x1b[m\x1b[K:\n'}
+[2.347839] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/include/arm_control/canconfig.h:56:5:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kint action_flag\x1b[m\x1b[K\xe2\x80\x99 previously declared here\n'}
+[2.347927] (arm_control) StderrLine: {'line': b'   56 | int \x1b[01;36m\x1b[Kaction_flag\x1b[m\x1b[K;\n'}
+[2.348012] (arm_control) StderrLine: {'line': b'      |     \x1b[01;36m\x1b[K^~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.360273] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:\x1b[m\x1b[K In static member function \xe2\x80\x98\x1b[01m\x1b[Kstatic void* Arm_Encoder::receive_func(void*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.360482] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:97:21:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcan1\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[2.360579] (arm_control) StderrLine: {'line': b'   97 |         ReceiveData(\x1b[01;31m\x1b[Kcan1\x1b[m\x1b[K);\n'}
+[2.360666] (arm_control) StderrLine: {'line': b'      |                     \x1b[01;31m\x1b[K^~~~\x1b[m\x1b[K\n'}
+[2.360749] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:90:22:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kencoder\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-variable\x1b[m\x1b[K]\n'}
+[2.360832] (arm_control) StderrLine: {'line': b'   90 |         Arm_Encoder *\x1b[01;35m\x1b[Kencoder\x1b[m\x1b[K = static_cast<Arm_Encoder *>(param);\n'}
+[2.360911] (arm_control) StderrLine: {'line': b'      |                      \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[2.360992] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:91:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kreclen\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-variable\x1b[m\x1b[K]\n'}
+[2.361073] (arm_control) StderrLine: {'line': b'   91 |         int \x1b[01;35m\x1b[Kreclen\x1b[m\x1b[K = 0;\n'}
+[2.361152] (arm_control) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[2.361233] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:92:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kind\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-variable\x1b[m\x1b[K]\n'}
+[2.361321] (arm_control) StderrLine: {'line': b'   92 |         int \x1b[01;35m\x1b[Kind\x1b[m\x1b[K = 1;\n'}
+[2.361405] (arm_control) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^~~\x1b[m\x1b[K\n'}
+[2.361486] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:93:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Ki\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-variable\x1b[m\x1b[K]\n'}
+[2.361565] (arm_control) StderrLine: {'line': b'   93 |         int \x1b[01;35m\x1b[Ki\x1b[m\x1b[K, j;\n'}
+[2.361643] (arm_control) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[2.361719] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:93:16:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kj\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-variable\x1b[m\x1b[K]\n'}
+[2.361798] (arm_control) StderrLine: {'line': b'   93 |         int i, \x1b[01;35m\x1b[Kj\x1b[m\x1b[K;\n'}
+[2.361876] (arm_control) StderrLine: {'line': b'      |                \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[2.361953] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_encoder.cpp:94:15:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kangle_joint1\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-variable\x1b[m\x1b[K]\n'}
+[2.362033] (arm_control) StderrLine: {'line': b'   94 |         float \x1b[01;35m\x1b[Kangle_joint1\x1b[m\x1b[K;\n'}
+[2.362112] (arm_control) StderrLine: {'line': b'      |               \x1b[01;35m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.414613] (-) TimerEvent: {}
+[2.514898] (-) TimerEvent: {}
+[2.615206] (-) TimerEvent: {}
+[2.716018] (-) TimerEvent: {}
+[2.816383] (-) TimerEvent: {}
+[2.916717] (-) TimerEvent: {}
+[3.017094] (-) TimerEvent: {}
+[3.117632] (-) TimerEvent: {}
+[3.218506] (-) TimerEvent: {}
+[3.318882] (-) TimerEvent: {}
+[3.373614] (arm_control) StderrLine: {'line': b'make[2]: *** [CMakeFiles/arm_encoder.dir/build.make:63\xef\xbc\x9aCMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[3.373917] (arm_control) StderrLine: {'line': b'make[1]: *** [CMakeFiles/Makefile2:92\xef\xbc\x9aCMakeFiles/arm_encoder.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[3.374240] (arm_control) StderrLine: {'line': b'make: *** [Makefile:141\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[3.377413] (arm_control) CommandEnded: {'returncode': 2}
+[3.394654] (arm_control) JobEnded: {'identifier': 'arm_control', 'rc': 2}
+[3.396161] (-) EventReactorShutdown: {}

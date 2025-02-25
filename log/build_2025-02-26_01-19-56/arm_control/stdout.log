@@ -1,0 +1,7 @@
+[35m[1mScanning dependencies of target arm_constyle3[0m
+[35m[1mScanning dependencies of target test_1[0m
+[35m[1mScanning dependencies of target arm_kinematic[0m
+[  6%] [32mBuilding CXX object CMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o[0m
+[ 12%] [32mBuilding CXX object CMakeFiles/test_1.dir/src/test_1.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/arm_constyle3.dir/src/arm_constyle3.cpp.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/arm_kinematic.dir/src/arm_kinematic.cpp.o[0m
