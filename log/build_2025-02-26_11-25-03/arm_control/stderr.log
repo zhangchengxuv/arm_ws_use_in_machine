@@ -1,0 +1,19 @@
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_adc.cpp:[m[K In member function ‘[01m[Kvoid Arm_Adc::on_timer()[m[K’:
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_adc.cpp:60:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KdecimalValue[m[K’ [[01;35m[K-Wunused-variable[m[K]
+   60 |         int [01;35m[KdecimalValue[m[K = data_l1[0] * 256 + data_l1[1]; // 将高位和低位组合成十进制值
+      |             [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_adc.cpp:74:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KdecimalValue_2[m[K’ [[01;35m[K-Wunused-variable[m[K]
+   74 |         int [01;35m[KdecimalValue_2[m[K = data_l2[0] * 256 + data_l2[1]; // 将高位和低位组合成十进制值
+      |             [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_joint.cpp:[m[K In member function ‘[01m[Kvoid Arm_Control::control_joint1cb(std_msgs::msg::Int32_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_joint.cpp:137:21:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K-Wunused-value[m[K]
+  137 |         [01;35m[Kflag_joint1 == 0[m[K;
+      |         [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_joint.cpp:[m[K In member function ‘[01m[Kvoid Arm_Control::control_joint2cb(std_msgs::msg::Float64_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_joint.cpp:199:21:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K-Wunused-value[m[K]
+  199 |         [01;35m[Kflag_joint2 == 0[m[K;
+      |         [01;35m[K~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_joint.cpp:[m[K In member function ‘[01m[Kvoid Arm_Control::control_joint3cb(std_msgs::msg::Float64_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_joint.cpp:256:21:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K-Wunused-value[m[K]
+  256 |         [01;35m[Kflag_joint3 == 0[m[K;
+      |         [01;35m[K~~~~~~~~~~~~^~~~[m[K

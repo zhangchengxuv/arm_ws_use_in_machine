@@ -1,0 +1,47 @@
+[0.052s] Invoking command in '/home/demo/use/Arm_ws/build/arm_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/demo/use/Arm_ws/build/arm_control -- -j4 -l4
+[0.323s] [ 12%] Built target arm_encoder
+[0.420s] [ 25%] Built target arm_kinematic
+[0.427s] [35m[1mScanning dependencies of target arm_adc[0m
+[0.438s] [ 37%] Built target arm_constyle3
+[0.441s] [ 50%] Built target test_1
+[0.637s] [ 56%] [32mBuilding CXX object CMakeFiles/arm_adc.dir/src/arm_adc.cpp.o[0m
+[0.697s] [ 68%] Built target arm_constyle
+[0.710s] [ 81%] Built target arm_constyle2
+[0.736s] [ 93%] Built target arm_joint
+[4.576s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_adc.cpp:[m[K In member function ‘[01m[Kvoid Arm_Adc::on_timer()[m[K’:
+[4.578s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_adc.cpp:60:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KdecimalValue[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[4.579s]    60 |         int [01;35m[KdecimalValue[m[K = data_l1[0] * 256 + data_l1[1]; // 将高位和低位组合成十进制值
+[4.580s]       |             [01;35m[K^~~~~~~~~~~~[m[K
+[4.580s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_adc.cpp:74:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KdecimalValue_2[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[4.580s]    74 |         int [01;35m[KdecimalValue_2[m[K = data_l2[0] * 256 + data_l2[1]; // 将高位和低位组合成十进制值
+[4.580s]       |             [01;35m[K^~~~~~~~~~~~~~[m[K
+[6.975s] [100%] [32m[1mLinking CXX executable arm_adc[0m
+[7.838s] [100%] Built target arm_adc
+[7.884s] Invoked command in '/home/demo/use/Arm_ws/build/arm_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/demo/use/Arm_ws/build/arm_control -- -j4 -l4
+[7.933s] Invoking command in '/home/demo/use/Arm_ws/build/arm_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/demo/use/Arm_ws/build/arm_control
+[7.969s] -- Install configuration: ""
+[7.971s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_joint
+[7.972s] -- Installing: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_adc
+[7.977s] -- Set runtime path of "/home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_adc" to ""
+[7.977s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_encoder
+[7.978s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/test_1
+[7.982s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_kinematic
+[7.983s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle
+[7.983s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle2
+[7.983s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle3
+[7.991s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/package_run_dependencies/arm_control
+[7.991s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/parent_prefix_path/arm_control
+[7.993s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/ament_prefix_path.sh
+[7.994s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/ament_prefix_path.dsv
+[7.994s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/path.sh
+[7.995s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/path.dsv
+[7.995s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.bash
+[7.995s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.sh
+[7.995s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.zsh
+[7.995s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.dsv
+[8.009s] -- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.dsv
+[8.009s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/packages/arm_control
+[8.009s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/cmake/arm_controlConfig.cmake
+[8.009s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/cmake/arm_controlConfig-version.cmake
+[8.010s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.xml
+[8.010s] Invoked command in '/home/demo/use/Arm_ws/build/arm_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/demo/use/Arm_ws/build/arm_control

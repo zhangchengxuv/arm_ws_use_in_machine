@@ -1,0 +1,36 @@
+[35m[1mScanning dependencies of target test_1[0m
+[ 12%] Built target arm_encoder
+[ 25%] Built target arm_kinematic
+[ 37%] Built target arm_constyle3
+[ 50%] Built target arm_adc
+[ 56%] [32mBuilding CXX object CMakeFiles/test_1.dir/src/test_1.cpp.o[0m
+[ 68%] Built target arm_constyle
+[ 81%] Built target arm_constyle2
+[ 93%] Built target arm_joint
+[100%] [32m[1mLinking CXX executable test_1[0m
+[100%] Built target test_1
+-- Install configuration: ""
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_joint
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_adc
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_encoder
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/test_1
+-- Set runtime path of "/home/demo/use/Arm_ws/install/arm_control/lib/arm_control/test_1" to ""
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_kinematic
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle2
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle3
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/package_run_dependencies/arm_control
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/parent_prefix_path/arm_control
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/ament_prefix_path.sh
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/path.sh
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/path.dsv
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.bash
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.sh
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.zsh
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.dsv
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.dsv
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/packages/arm_control
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/cmake/arm_controlConfig.cmake
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/cmake/arm_controlConfig-version.cmake
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.xml

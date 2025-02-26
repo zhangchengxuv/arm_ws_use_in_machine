@@ -9,7 +9,8 @@
                 "/opt/ros/foxy/include/**",
                 "${workspaceFolder}/src/arm_control/include/arm_control",
                 "/usr/include/eigen3",
-                "/opt/ros/foxy/include/std_msgs"
+                "/opt/ros/foxy/include/std_msgs",
+                "/opt/ros/foxy/include"
             ],
             "name": "ROS",
             "intelliSenseMode": "gcc-x64",
