@@ -1,0 +1,40 @@
+[0.039s] Invoking command in '/home/demo/use/Arm_ws/build/arm_control': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/demo/use/Arm_ws/build/arm_control -- -j4 -l4
+[0.365s] [ 12%] Built target arm_encoder
+[0.494s] [ 25%] Built target arm_kinematic
+[0.614s] [ 37%] Built target arm_adc
+[0.727s] [ 50%] Built target arm_constyle
+[0.836s] [ 62%] Built target arm_joint
+[0.948s] [ 75%] Built target arm_constyle2
+[1.075s] [ 87%] Built target test_1
+[1.118s] [35m[1mScanning dependencies of target arm_constyle3[0m
+[1.219s] [ 93%] [32mBuilding CXX object CMakeFiles/arm_constyle3.dir/src/arm_constyle3.cpp.o[0m
+[21.365s] [100%] [32m[1mLinking CXX executable arm_constyle3[0m
+[22.910s] [100%] Built target arm_constyle3
+[22.973s] Invoked command in '/home/demo/use/Arm_ws/build/arm_control' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/demo/use/Arm_ws/build/arm_control -- -j4 -l4
+[23.023s] Invoking command in '/home/demo/use/Arm_ws/build/arm_control': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/demo/use/Arm_ws/build/arm_control
+[23.058s] -- Install configuration: ""
+[23.063s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_joint
+[23.066s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_adc
+[23.067s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_encoder
+[23.069s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/test_1
+[23.071s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_kinematic
+[23.072s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle
+[23.074s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle2
+[23.077s] -- Installing: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle3
+[23.091s] -- Set runtime path of "/home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle3" to ""
+[23.091s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/package_run_dependencies/arm_control
+[23.092s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/parent_prefix_path/arm_control
+[23.092s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/ament_prefix_path.sh
+[23.092s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/ament_prefix_path.dsv
+[23.093s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/path.sh
+[23.093s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/path.dsv
+[23.093s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.bash
+[23.094s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.sh
+[23.094s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.zsh
+[23.094s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.dsv
+[23.095s] -- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.dsv
+[23.096s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/packages/arm_control
+[23.098s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/cmake/arm_controlConfig.cmake
+[23.098s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/cmake/arm_controlConfig-version.cmake
+[23.098s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.xml
+[23.110s] Invoked command in '/home/demo/use/Arm_ws/build/arm_control' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/demo/use/Arm_ws/build/arm_control

@@ -1,0 +1,251 @@
+[0.000000] (-) TimerEvent: {}
+[0.006387] (arm_control) JobQueued: {'identifier': 'arm_control', 'dependencies': OrderedDict()}
+[0.007327] (arm_control) JobStarted: {'identifier': 'arm_control'}
+[0.043562] (arm_control) JobProgress: {'identifier': 'arm_control', 'progress': 'cmake'}
+[0.046949] (arm_control) JobProgress: {'identifier': 'arm_control', 'progress': 'build'}
+[0.052534] (arm_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/demo/use/Arm_ws/build/arm_control', '--', '-j4', '-l4'], 'cwd': '/home/demo/use/Arm_ws/build/arm_control', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'demo'), ('LC_TIME', 'zh_CN.UTF-8'), ('SSH_AGENT_PID', '972'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/x86_64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/demo'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.96.3'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '823'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2245'), ('MANDATORY_PATH', '/usr/share/gconf/ubuntu.mandatory.path'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/demo/use/Arm_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'demo'), ('JOURNAL_STREAM', '8:30262'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('DEFAULTS_PATH', '/usr/share/gconf/ubuntu.default.path'), ('USERNAME', 'demo'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/demo-N0DKA-PC:@/tmp/.ICE-unix/1010,unix/demo-N0DKA-PC:/tmp/.ICE-unix/1010'), ('INVOCATION_ID', 'f633e5bf48e447dfb5c4e31197212074'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5442dbabad.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/demo/use/Arm_ws/install/arm_control:/opt/ros/foxy'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/demo/use/Arm_ws/build/arm_control'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/demo/use/Arm_ws/install/arm_control:/opt/ros/foxy')]), 'shell': False}
+[0.099882] (-) TimerEvent: {}
+[0.200574] (-) TimerEvent: {}
+[0.301081] (-) TimerEvent: {}
+[0.345444] (arm_control) StdoutLine: {'line': b'[ 12%] Built target arm_encoder\n'}
+[0.388521] (arm_control) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target arm_kinematic\x1b[0m\n'}
+[0.402304] (-) TimerEvent: {}
+[0.490500] (arm_control) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object CMakeFiles/arm_kinematic.dir/src/arm_kinematic.cpp.o\x1b[0m\n'}
+[0.504016] (-) TimerEvent: {}
+[0.604624] (-) TimerEvent: {}
+[0.705356] (-) TimerEvent: {}
+[0.806407] (-) TimerEvent: {}
+[0.906991] (-) TimerEvent: {}
+[1.008555] (-) TimerEvent: {}
+[1.109477] (-) TimerEvent: {}
+[1.210258] (-) TimerEvent: {}
+[1.310754] (-) TimerEvent: {}
+[1.411441] (-) TimerEvent: {}
+[1.511896] (-) TimerEvent: {}
+[1.612339] (-) TimerEvent: {}
+[1.712760] (-) TimerEvent: {}
+[1.813277] (-) TimerEvent: {}
+[1.914111] (-) TimerEvent: {}
+[2.016252] (-) TimerEvent: {}
+[2.117355] (-) TimerEvent: {}
+[2.218840] (-) TimerEvent: {}
+[2.320097] (-) TimerEvent: {}
+[2.421022] (-) TimerEvent: {}
+[2.522910] (-) TimerEvent: {}
+[2.623490] (-) TimerEvent: {}
+[2.724388] (-) TimerEvent: {}
+[2.825437] (-) TimerEvent: {}
+[2.926654] (-) TimerEvent: {}
+[3.027288] (-) TimerEvent: {}
+[3.128046] (-) TimerEvent: {}
+[3.228863] (-) TimerEvent: {}
+[3.329274] (-) TimerEvent: {}
+[3.429890] (-) TimerEvent: {}
+[3.530317] (-) TimerEvent: {}
+[3.631530] (-) TimerEvent: {}
+[3.733182] (-) TimerEvent: {}
+[3.835202] (-) TimerEvent: {}
+[3.935905] (-) TimerEvent: {}
+[4.036695] (-) TimerEvent: {}
+[4.137709] (-) TimerEvent: {}
+[4.238145] (-) TimerEvent: {}
+[4.338793] (-) TimerEvent: {}
+[4.439207] (-) TimerEvent: {}
+[4.511062] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KArm_ik::Arm_ik()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.511405] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:118:15:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kx_data\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-variable\x1b[m\x1b[K]\n'}
+[4.511543] (arm_control) StderrLine: {'line': b'  118 |         float \x1b[01;35m\x1b[Kx_data\x1b[m\x1b[K = 0.0;\n'}
+[4.511646] (arm_control) StderrLine: {'line': b'      |               \x1b[01;35m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.511743] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:119:15:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Ky_data\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-variable\x1b[m\x1b[K]\n'}
+[4.511848] (arm_control) StderrLine: {'line': b'  119 |         float \x1b[01;35m\x1b[Ky_data\x1b[m\x1b[K = 0.0;\n'}
+[4.511940] (arm_control) StderrLine: {'line': b'      |               \x1b[01;35m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.512031] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:120:15:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kz_data\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-variable\x1b[m\x1b[K]\n'}
+[4.512123] (arm_control) StderrLine: {'line': b'  120 |         float \x1b[01;35m\x1b[Kz_data\x1b[m\x1b[K = 0.0;\n'}
+[4.512213] (arm_control) StderrLine: {'line': b'      |               \x1b[01;35m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[4.512304] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:121:15:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kj1_data\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-variable\x1b[m\x1b[K]\n'}
+[4.512397] (arm_control) StderrLine: {'line': b'  121 |         float \x1b[01;35m\x1b[Kj1_data\x1b[m\x1b[K = 0.0;\n'}
+[4.512487] (arm_control) StderrLine: {'line': b'      |               \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[4.512578] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:122:15:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kj2_data\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-variable\x1b[m\x1b[K]\n'}
+[4.512672] (arm_control) StderrLine: {'line': b'  122 |         float \x1b[01;35m\x1b[Kj2_data\x1b[m\x1b[K = 0.0;\n'}
+[4.512764] (arm_control) StderrLine: {'line': b'      |               \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[4.512854] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:123:15:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kj3_data\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K-Wunused-variable\x1b[m\x1b[K]\n'}
+[4.512948] (arm_control) StderrLine: {'line': b'  123 |         float \x1b[01;35m\x1b[Kj3_data\x1b[m\x1b[K = 0.0;\n'}
+[4.513038] (arm_control) StderrLine: {'line': b'      |               \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[4.519987] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid Arm_ik::calculate_FK()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[4.520226] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:220:14:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kvariable \xe2\x80\x98\x1b[01m\x1b[Kjoint1_j\x1b[m\x1b[K\xe2\x80\x99 set but not used [\x1b[01;35m\x1b[K-Wunused-but-set-variable\x1b[m\x1b[K]\n'}
+[4.520334] (arm_control) StderrLine: {'line': b'  220 |         auto \x1b[01;35m\x1b[Kjoint1_j\x1b[m\x1b[K = std_msgs::msg::Float64();\n'}
+[4.520441] (arm_control) StderrLine: {'line': b'      |              \x1b[01;35m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[4.520608] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:221:14:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kvariable \xe2\x80\x98\x1b[01m\x1b[Kjoint2_j\x1b[m\x1b[K\xe2\x80\x99 set but not used [\x1b[01;35m\x1b[K-Wunused-but-set-variable\x1b[m\x1b[K]\n'}
+[4.520716] (arm_control) StderrLine: {'line': b'  221 |         auto \x1b[01;35m\x1b[Kjoint2_j\x1b[m\x1b[K = std_msgs::msg::Float64();\n'}
+[4.520802] (arm_control) StderrLine: {'line': b'      |              \x1b[01;35m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[4.520886] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:222:14:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kvariable \xe2\x80\x98\x1b[01m\x1b[Kjoint3_j\x1b[m\x1b[K\xe2\x80\x99 set but not used [\x1b[01;35m\x1b[K-Wunused-but-set-variable\x1b[m\x1b[K]\n'}
+[4.520971] (arm_control) StderrLine: {'line': b'  222 |         auto \x1b[01;35m\x1b[Kjoint3_j\x1b[m\x1b[K = std_msgs::msg::Float64();\n'}
+[4.521067] (arm_control) StderrLine: {'line': b'      |              \x1b[01;35m\x1b[K^~~~~~~~\x1b[m\x1b[K\n'}
+[4.543847] (-) TimerEvent: {}
+[4.645697] (-) TimerEvent: {}
+[4.746307] (-) TimerEvent: {}
+[4.846900] (-) TimerEvent: {}
+[4.950479] (-) TimerEvent: {}
+[5.051513] (-) TimerEvent: {}
+[5.152114] (-) TimerEvent: {}
+[5.253377] (-) TimerEvent: {}
+[5.354579] (-) TimerEvent: {}
+[5.455513] (-) TimerEvent: {}
+[5.557680] (-) TimerEvent: {}
+[5.658721] (-) TimerEvent: {}
+[5.759077] (-) TimerEvent: {}
+[5.859602] (-) TimerEvent: {}
+[5.960387] (-) TimerEvent: {}
+[6.061294] (-) TimerEvent: {}
+[6.163251] (-) TimerEvent: {}
+[6.263921] (-) TimerEvent: {}
+[6.367120] (-) TimerEvent: {}
+[6.467790] (-) TimerEvent: {}
+[6.569206] (-) TimerEvent: {}
+[6.670917] (-) TimerEvent: {}
+[6.771493] (-) TimerEvent: {}
+[6.872687] (-) TimerEvent: {}
+[6.973469] (-) TimerEvent: {}
+[7.073800] (-) TimerEvent: {}
+[7.174260] (-) TimerEvent: {}
+[7.274678] (-) TimerEvent: {}
+[7.375318] (-) TimerEvent: {}
+[7.476215] (-) TimerEvent: {}
+[7.576844] (-) TimerEvent: {}
+[7.677712] (-) TimerEvent: {}
+[7.778123] (-) TimerEvent: {}
+[7.878830] (-) TimerEvent: {}
+[7.980683] (-) TimerEvent: {}
+[8.082454] (-) TimerEvent: {}
+[8.183384] (-) TimerEvent: {}
+[8.284472] (-) TimerEvent: {}
+[8.385222] (-) TimerEvent: {}
+[8.486256] (-) TimerEvent: {}
+[8.587810] (-) TimerEvent: {}
+[8.688664] (-) TimerEvent: {}
+[8.789184] (-) TimerEvent: {}
+[8.889664] (-) TimerEvent: {}
+[8.990789] (-) TimerEvent: {}
+[9.091426] (-) TimerEvent: {}
+[9.192110] (-) TimerEvent: {}
+[9.292802] (-) TimerEvent: {}
+[9.393199] (-) TimerEvent: {}
+[9.493760] (-) TimerEvent: {}
+[9.594374] (-) TimerEvent: {}
+[9.695009] (-) TimerEvent: {}
+[9.795375] (-) TimerEvent: {}
+[9.895679] (-) TimerEvent: {}
+[9.996099] (-) TimerEvent: {}
+[10.096599] (-) TimerEvent: {}
+[10.196971] (-) TimerEvent: {}
+[10.297289] (-) TimerEvent: {}
+[10.398185] (-) TimerEvent: {}
+[10.499084] (-) TimerEvent: {}
+[10.599601] (-) TimerEvent: {}
+[10.700033] (-) TimerEvent: {}
+[10.800487] (-) TimerEvent: {}
+[10.901035] (-) TimerEvent: {}
+[11.001359] (-) TimerEvent: {}
+[11.101734] (-) TimerEvent: {}
+[11.202077] (-) TimerEvent: {}
+[11.302448] (-) TimerEvent: {}
+[11.402760] (-) TimerEvent: {}
+[11.503054] (-) TimerEvent: {}
+[11.603341] (-) TimerEvent: {}
+[11.703646] (-) TimerEvent: {}
+[11.803973] (-) TimerEvent: {}
+[11.904395] (-) TimerEvent: {}
+[12.005040] (-) TimerEvent: {}
+[12.105549] (-) TimerEvent: {}
+[12.205873] (-) TimerEvent: {}
+[12.306171] (-) TimerEvent: {}
+[12.406486] (-) TimerEvent: {}
+[12.506829] (-) TimerEvent: {}
+[12.607137] (-) TimerEvent: {}
+[12.707434] (-) TimerEvent: {}
+[12.807761] (-) TimerEvent: {}
+[12.908068] (-) TimerEvent: {}
+[13.008490] (-) TimerEvent: {}
+[13.108938] (-) TimerEvent: {}
+[13.209255] (-) TimerEvent: {}
+[13.309547] (-) TimerEvent: {}
+[13.409805] (-) TimerEvent: {}
+[13.510496] (-) TimerEvent: {}
+[13.611358] (-) TimerEvent: {}
+[13.711860] (-) TimerEvent: {}
+[13.812291] (-) TimerEvent: {}
+[13.912698] (-) TimerEvent: {}
+[14.013089] (-) TimerEvent: {}
+[14.113464] (-) TimerEvent: {}
+[14.213787] (-) TimerEvent: {}
+[14.314126] (-) TimerEvent: {}
+[14.414564] (-) TimerEvent: {}
+[14.514876] (-) TimerEvent: {}
+[14.615190] (-) TimerEvent: {}
+[14.715516] (-) TimerEvent: {}
+[14.815980] (-) TimerEvent: {}
+[14.917266] (-) TimerEvent: {}
+[15.021367] (-) TimerEvent: {}
+[15.122469] (-) TimerEvent: {}
+[15.223350] (-) TimerEvent: {}
+[15.324040] (-) TimerEvent: {}
+[15.425021] (-) TimerEvent: {}
+[15.525626] (-) TimerEvent: {}
+[15.587946] (arm_control) StdoutLine: {'line': b'[ 25%] \x1b[32m\x1b[1mLinking CXX executable arm_kinematic\x1b[0m\n'}
+[15.626292] (-) TimerEvent: {}
+[15.728634] (-) TimerEvent: {}
+[15.831655] (-) TimerEvent: {}
+[15.932600] (-) TimerEvent: {}
+[16.035796] (-) TimerEvent: {}
+[16.136414] (-) TimerEvent: {}
+[16.237087] (-) TimerEvent: {}
+[16.341336] (-) TimerEvent: {}
+[16.441693] (-) TimerEvent: {}
+[16.542601] (-) TimerEvent: {}
+[16.645756] (-) TimerEvent: {}
+[16.746302] (-) TimerEvent: {}
+[16.763617] (arm_control) StdoutLine: {'line': b'[ 25%] Built target arm_kinematic\n'}
+[16.846451] (arm_control) StdoutLine: {'line': b'[ 37%] Built target arm_adc\n'}
+[16.846775] (-) TimerEvent: {}
+[16.946946] (arm_control) StdoutLine: {'line': b'[ 50%] Built target arm_constyle\n'}
+[16.947403] (-) TimerEvent: {}
+[17.049272] (-) TimerEvent: {}
+[17.058179] (arm_control) StdoutLine: {'line': b'[ 62%] Built target arm_joint\n'}
+[17.149775] (-) TimerEvent: {}
+[17.153168] (arm_control) StdoutLine: {'line': b'[ 75%] Built target arm_constyle2\n'}
+[17.246004] (arm_control) StdoutLine: {'line': b'[ 87%] Built target test_1\n'}
+[17.250511] (-) TimerEvent: {}
+[17.342012] (arm_control) StdoutLine: {'line': b'[100%] Built target arm_constyle3\n'}
+[17.350583] (-) TimerEvent: {}
+[17.395481] (arm_control) CommandEnded: {'returncode': 0}
+[17.397050] (arm_control) JobProgress: {'identifier': 'arm_control', 'progress': 'install'}
+[17.445924] (arm_control) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/demo/use/Arm_ws/build/arm_control'], 'cwd': '/home/demo/use/Arm_ws/build/arm_control', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'demo'), ('LC_TIME', 'zh_CN.UTF-8'), ('SSH_AGENT_PID', '972'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/x86_64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/demo'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.96.3'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '823'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2245'), ('MANDATORY_PATH', '/usr/share/gconf/ubuntu.mandatory.path'), ('IM_CONFIG_PHASE', '1'), ('COLCON_PREFIX_PATH', '/home/demo/use/Arm_ws/install'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'demo'), ('JOURNAL_STREAM', '8:30262'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('DEFAULTS_PATH', '/usr/share/gconf/ubuntu.default.path'), ('USERNAME', 'demo'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/demo-N0DKA-PC:@/tmp/.ICE-unix/1010,unix/demo-N0DKA-PC:/tmp/.ICE-unix/1010'), ('INVOCATION_ID', 'f633e5bf48e447dfb5c4e31197212074'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5442dbabad.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/demo/use/Arm_ws/install/arm_control:/opt/ros/foxy'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/demo/use/Arm_ws/build/arm_control'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/demo/use/Arm_ws/install/arm_control:/opt/ros/foxy')]), 'shell': False}
+[17.452140] (-) TimerEvent: {}
+[17.487527] (arm_control) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[17.488198] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_joint\n'}
+[17.488990] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_adc\n'}
+[17.489932] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_encoder\n'}
+[17.490802] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/test_1\n'}
+[17.491770] (arm_control) StdoutLine: {'line': b'-- Installing: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_kinematic\n'}
+[17.505147] (arm_control) StdoutLine: {'line': b'-- Set runtime path of "/home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_kinematic" to ""\n'}
+[17.505747] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle\n'}
+[17.506908] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle2\n'}
+[17.508896] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle3\n'}
+[17.511997] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/package_run_dependencies/arm_control\n'}
+[17.512678] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/parent_prefix_path/arm_control\n'}
+[17.512838] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/ament_prefix_path.sh\n'}
+[17.512943] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/ament_prefix_path.dsv\n'}
+[17.513038] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/path.sh\n'}
+[17.513131] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/path.dsv\n'}
+[17.513233] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.bash\n'}
+[17.513334] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.sh\n'}
+[17.513421] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.zsh\n'}
+[17.513507] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.dsv\n'}
+[17.513593] (arm_control) StdoutLine: {'line': b'-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.dsv\n'}
+[17.513680] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/packages/arm_control\n'}
+[17.534546] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/cmake/arm_controlConfig.cmake\n'}
+[17.534921] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/cmake/arm_controlConfig-version.cmake\n'}
+[17.535175] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.xml\n'}
+[17.535962] (arm_control) CommandEnded: {'returncode': 0}
+[17.553571] (-) TimerEvent: {}
+[17.612621] (arm_control) JobEnded: {'identifier': 'arm_control', 'rc': 0}
+[17.619749] (-) EventReactorShutdown: {}

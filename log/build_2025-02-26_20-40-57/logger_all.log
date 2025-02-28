@@ -1,0 +1,141 @@
+[0.546s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.547s] DEBUG:colcon:Parsed command line arguments: Namespace(allow_overriding=[], ament_cmake_args=None, base_paths=['.'], build_base='build', catkin_cmake_args=None, catkin_skip_building_tests=False, cmake_args=None, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, cmake_target=None, cmake_target_skip_unavailable=False, continue_on_error=False, event_handlers=None, executor='parallel', ignore_user_meta=False, install_base='install', log_base=None, log_level=None, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7ff2fd317640>>, merge_install=False, metas=['./colcon.meta'], packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_end=None, packages_ignore=None, packages_ignore_regex=None, packages_select=None, packages_select_build_failed=False, packages_select_by_dep=None, packages_select_regex=None, packages_select_test_failures=False, packages_skip=None, packages_skip_build_finished=False, packages_skip_by_dep=None, packages_skip_regex=None, packages_skip_test_passed=False, packages_skip_up_to=None, packages_start=None, packages_up_to=None, packages_up_to_regex=None, parallel_workers=4, paths=None, symlink_install=False, test_result_base=None, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7ff2fd317640>, verb_name='build', verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7ff2fd317b20>)
+[0.948s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.948s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.949s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.949s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.949s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.949s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.950s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/demo/use/Arm_ws'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.976s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.976s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.976s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.976s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.976s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.976s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.976s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.976s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.977s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.977s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.977s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.977s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.977s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.977s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.978s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.978s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.978s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.978s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.978s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.978s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.978s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.978s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.978s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.979s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.979s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.979s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.979s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.979s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.979s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extensions ['ignore', 'ignore_ament_install']
+[0.979s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extension 'ignore'
+[0.979s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extension 'ignore_ament_install'
+[0.980s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extensions ['colcon_pkg']
+[0.980s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extension 'colcon_pkg'
+[0.980s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extensions ['colcon_meta']
+[0.980s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extension 'colcon_meta'
+[0.980s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extensions ['ros']
+[0.980s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_control) by extension 'ros'
+[0.986s] DEBUG:colcon.colcon_core.package_identification:Package 'src/arm_control' with type 'ros.ament_cmake' and name 'arm_control'
+[0.986s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.987s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.987s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.987s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.987s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.033s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.034s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.040s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/demo/use/Arm_ws/install
+[1.042s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 256 installed packages in /opt/ros/foxy
+[1.045s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.212s] Level 5:colcon.colcon_core.verb:set package 'arm_control' build argument 'cmake_args' from command line to 'None'
+[1.212s] Level 5:colcon.colcon_core.verb:set package 'arm_control' build argument 'cmake_target' from command line to 'None'
+[1.212s] Level 5:colcon.colcon_core.verb:set package 'arm_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.212s] Level 5:colcon.colcon_core.verb:set package 'arm_control' build argument 'cmake_clean_cache' from command line to 'False'
+[1.212s] Level 5:colcon.colcon_core.verb:set package 'arm_control' build argument 'cmake_clean_first' from command line to 'False'
+[1.212s] Level 5:colcon.colcon_core.verb:set package 'arm_control' build argument 'cmake_force_configure' from command line to 'False'
+[1.212s] Level 5:colcon.colcon_core.verb:set package 'arm_control' build argument 'ament_cmake_args' from command line to 'None'
+[1.212s] Level 5:colcon.colcon_core.verb:set package 'arm_control' build argument 'catkin_cmake_args' from command line to 'None'
+[1.212s] Level 5:colcon.colcon_core.verb:set package 'arm_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.212s] DEBUG:colcon.colcon_core.verb:Building package 'arm_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/demo/use/Arm_ws/build/arm_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/demo/use/Arm_ws/install/arm_control', 'merge_install': False, 'path': '/home/demo/use/Arm_ws/src/arm_control', 'symlink_install': False, 'test_result_base': None}
+[1.212s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.216s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.223s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/demo/use/Arm_ws/src/arm_control' with build type 'ament_cmake'
+[1.224s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/demo/use/Arm_ws/src/arm_control'
+[1.230s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.230s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.230s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.273s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/demo/use/Arm_ws/build/arm_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/demo/use/Arm_ws/build/arm_control -- -j4 -l4
+[15.159s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/demo/use/Arm_ws/build/arm_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/demo/use/Arm_ws/build/arm_control -- -j4 -l4
+[15.199s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/demo/use/Arm_ws/build/arm_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/demo/use/Arm_ws/build/arm_control
+[15.264s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(arm_control)
+[15.266s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/demo/use/Arm_ws/build/arm_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/demo/use/Arm_ws/build/arm_control
+[15.271s] Level 1:colcon.colcon_core.environment:checking '/home/demo/use/Arm_ws/install/arm_control' for CMake module files
+[15.272s] Level 1:colcon.colcon_core.environment:checking '/home/demo/use/Arm_ws/install/arm_control' for CMake config files
+[15.273s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_control', 'cmake_prefix_path')
+[15.273s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/demo/use/Arm_ws/install/arm_control/share/arm_control/hook/cmake_prefix_path.ps1'
+[15.277s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/demo/use/Arm_ws/install/arm_control/share/arm_control/hook/cmake_prefix_path.dsv'
+[15.280s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/demo/use/Arm_ws/install/arm_control/share/arm_control/hook/cmake_prefix_path.sh'
+[15.282s] Level 1:colcon.colcon_core.environment:checking '/home/demo/use/Arm_ws/install/arm_control/lib'
+[15.287s] Level 1:colcon.colcon_core.environment:checking '/home/demo/use/Arm_ws/install/arm_control/bin'
+[15.287s] Level 1:colcon.colcon_core.environment:checking '/home/demo/use/Arm_ws/install/arm_control/lib/pkgconfig/arm_control.pc'
+[15.288s] Level 1:colcon.colcon_core.environment:checking '/home/demo/use/Arm_ws/install/arm_control/lib/python3.8/site-packages'
+[15.288s] Level 1:colcon.colcon_core.environment:checking '/home/demo/use/Arm_ws/install/arm_control/bin'
+[15.291s] INFO:colcon.colcon_core.shell:Creating package script '/home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.ps1'
+[15.293s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.dsv'
+[15.295s] INFO:colcon.colcon_core.shell:Creating package script '/home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.sh'
+[15.297s] INFO:colcon.colcon_core.shell:Creating package script '/home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.bash'
+[15.299s] INFO:colcon.colcon_core.shell:Creating package script '/home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.zsh'
+[15.304s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/demo/use/Arm_ws/install/arm_control/share/colcon-core/packages/arm_control)
+[15.307s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(arm_control)
+[15.308s] Level 1:colcon.colcon_core.environment:checking '/home/demo/use/Arm_ws/install/arm_control' for CMake module files
+[15.309s] Level 1:colcon.colcon_core.environment:checking '/home/demo/use/Arm_ws/install/arm_control' for CMake config files
+[15.310s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_control', 'cmake_prefix_path')
+[15.310s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/demo/use/Arm_ws/install/arm_control/share/arm_control/hook/cmake_prefix_path.ps1'
+[15.311s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/demo/use/Arm_ws/install/arm_control/share/arm_control/hook/cmake_prefix_path.dsv'
+[15.312s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/demo/use/Arm_ws/install/arm_control/share/arm_control/hook/cmake_prefix_path.sh'
+[15.313s] Level 1:colcon.colcon_core.environment:checking '/home/demo/use/Arm_ws/install/arm_control/lib'
+[15.313s] Level 1:colcon.colcon_core.environment:checking '/home/demo/use/Arm_ws/install/arm_control/bin'
+[15.313s] Level 1:colcon.colcon_core.environment:checking '/home/demo/use/Arm_ws/install/arm_control/lib/pkgconfig/arm_control.pc'
+[15.314s] Level 1:colcon.colcon_core.environment:checking '/home/demo/use/Arm_ws/install/arm_control/lib/python3.8/site-packages'
+[15.314s] Level 1:colcon.colcon_core.environment:checking '/home/demo/use/Arm_ws/install/arm_control/bin'
+[15.314s] INFO:colcon.colcon_core.shell:Creating package script '/home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.ps1'
+[15.317s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.dsv'
+[15.318s] INFO:colcon.colcon_core.shell:Creating package script '/home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.sh'
+[15.320s] INFO:colcon.colcon_core.shell:Creating package script '/home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.bash'
+[15.320s] INFO:colcon.colcon_core.shell:Creating package script '/home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.zsh'
+[15.321s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/demo/use/Arm_ws/install/arm_control/share/colcon-core/packages/arm_control)
+[15.322s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[15.322s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[15.322s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[15.322s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[15.333s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[15.334s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[15.334s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[15.367s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[15.368s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/demo/use/Arm_ws/install/local_setup.ps1'
+[15.369s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/demo/use/Arm_ws/install/_local_setup_util_ps1.py'
+[15.372s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/demo/use/Arm_ws/install/setup.ps1'
+[15.374s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/demo/use/Arm_ws/install/local_setup.sh'
+[15.374s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/demo/use/Arm_ws/install/_local_setup_util_sh.py'
+[15.376s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/demo/use/Arm_ws/install/setup.sh'
+[15.378s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/demo/use/Arm_ws/install/local_setup.bash'
+[15.379s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/demo/use/Arm_ws/install/setup.bash'
+[15.381s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/demo/use/Arm_ws/install/local_setup.zsh'
+[15.384s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/demo/use/Arm_ws/install/setup.zsh'

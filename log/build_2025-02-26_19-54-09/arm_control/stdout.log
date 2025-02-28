@@ -1,0 +1,3 @@
+[ 12%] Built target arm_encoder
+[35m[1mScanning dependencies of target arm_kinematic[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/arm_kinematic.dir/src/arm_kinematic.cpp.o[0m

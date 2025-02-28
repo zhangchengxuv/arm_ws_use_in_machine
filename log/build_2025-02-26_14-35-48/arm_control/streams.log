@@ -1,0 +1,73 @@
+[0.063s] Invoking command in '/home/demo/use/Arm_ws/build/arm_control': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/demo/use/Arm_ws/build/arm_control -- -j4 -l4
+[0.379s] [ 12%] Built target arm_constyle3
+[0.396s] [ 25%] Built target arm_encoder
+[0.434s] [35m[1mScanning dependencies of target arm_kinematic[0m
+[0.502s] [ 37%] Built target arm_adc
+[0.572s] [ 43%] [32mBuilding CXX object CMakeFiles/arm_kinematic.dir/src/arm_kinematic.cpp.o[0m
+[0.664s] [ 56%] Built target arm_constyle
+[0.739s] [35m[1mScanning dependencies of target arm_joint[0m
+[0.894s] [ 62%] [32mBuilding CXX object CMakeFiles/arm_joint.dir/src/arm_joint.cpp.o[0m
+[5.056s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:[m[K In constructor ‘[01m[KArm_ik::Arm_ik()[m[K’:
+[5.056s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:118:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kx_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[5.056s]   118 |         float [01;35m[Kx_data[m[K = 0.0;
+[5.057s]       |               [01;35m[K^~~~~~[m[K
+[5.057s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:119:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ky_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[5.067s]   119 |         float [01;35m[Ky_data[m[K = 0.0;
+[5.067s]       |               [01;35m[K^~~~~~[m[K
+[5.068s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:120:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kz_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[5.068s]   120 |         float [01;35m[Kz_data[m[K = 0.0;
+[5.068s]       |               [01;35m[K^~~~~~[m[K
+[5.068s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:121:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj1_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[5.068s]   121 |         float [01;35m[Kj1_data[m[K = 0.0;
+[5.068s]       |               [01;35m[K^~~~~~~[m[K
+[5.068s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:122:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj2_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[5.068s]   122 |         float [01;35m[Kj2_data[m[K = 0.0;
+[5.068s]       |               [01;35m[K^~~~~~~[m[K
+[5.068s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:123:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj3_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+[5.068s]   123 |         float [01;35m[Kj3_data[m[K = 0.0;
+[5.069s]       |               [01;35m[K^~~~~~~[m[K
+[5.070s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:[m[K In member function ‘[01m[Kvoid Arm_ik::calculate_FK()[m[K’:
+[5.070s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:220:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint1_j[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+[5.070s]   220 |         auto [01;35m[Kjoint1_j[m[K = std_msgs::msg::Float64();
+[5.070s]       |              [01;35m[K^~~~~~~~[m[K
+[5.070s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:221:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint2_j[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+[5.071s]   221 |         auto [01;35m[Kjoint2_j[m[K = std_msgs::msg::Float64();
+[5.071s]       |              [01;35m[K^~~~~~~~[m[K
+[5.071s] [01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:222:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint3_j[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+[5.071s]   222 |         auto [01;35m[Kjoint3_j[m[K = std_msgs::msg::Float64();
+[5.071s]       |              [01;35m[K^~~~~~~~[m[K
+[24.666s] [ 68%] [32m[1mLinking CXX executable arm_kinematic[0m
+[25.745s] [ 75%] [32m[1mLinking CXX executable arm_joint[0m
+[26.410s] [ 75%] Built target arm_kinematic
+[27.425s] [ 75%] Built target arm_joint
+[27.556s] [ 87%] Built target arm_constyle2
+[27.683s] [100%] Built target test_1
+[27.732s] Invoked command in '/home/demo/use/Arm_ws/build/arm_control' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/demo/use/Arm_ws/build/arm_control -- -j4 -l4
+[27.773s] Invoking command in '/home/demo/use/Arm_ws/build/arm_control': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/demo/use/Arm_ws/build/arm_control
+[27.800s] -- Install configuration: ""
+[27.802s] -- Installing: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_joint
+[27.812s] -- Set runtime path of "/home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_joint" to ""
+[27.814s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_adc
+[27.815s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_encoder
+[27.817s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/test_1
+[27.822s] -- Installing: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_kinematic
+[27.839s] -- Set runtime path of "/home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_kinematic" to ""
+[27.840s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle
+[27.842s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle2
+[27.848s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle3
+[27.849s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/package_run_dependencies/arm_control
+[27.849s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/parent_prefix_path/arm_control
+[27.850s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/ament_prefix_path.sh
+[27.850s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/ament_prefix_path.dsv
+[27.850s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/path.sh
+[27.851s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/path.dsv
+[27.851s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.bash
+[27.851s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.sh
+[27.851s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.zsh
+[27.851s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.dsv
+[27.851s] -- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.dsv
+[27.851s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/packages/arm_control
+[27.851s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/cmake/arm_controlConfig.cmake
+[27.851s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/cmake/arm_controlConfig-version.cmake
+[27.851s] -- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.xml
+[27.857s] Invoked command in '/home/demo/use/Arm_ws/build/arm_control' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/demo/use/Arm_ws/build/arm_control

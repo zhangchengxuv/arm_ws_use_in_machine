@@ -1,4 +1,5 @@
-
+// ros2 topic pub /point_topic geometry_msgs/msg/Point "{x: 819.7, y: 3550.7, z: 2030.5}" --rate 1
+// ros2 topic pub /point_topic geometry_msgs/msg/Point "{x: 778.7, y: 3372.7, z: 2730.5}" --rate 1
 // 1.包含头文件
 #include "rclcpp/rclcpp.hpp"
 #include "std_msgs/msg/int32.hpp"
@@ -33,7 +34,7 @@ float Kp3_2; // 下降
 class Arm_Control : public rclcpp::Node
 {
 public:
-  Arm_Control() : Node("arm_control_node_cpp")
+  Arm_Control() : Node("arm_control_joint_node_cpp")
   {
     // 实例化回调组
     callback_group_0 = this->create_callback_group(rclcpp::CallbackGroupType::MutuallyExclusive);
@@ -66,13 +67,13 @@ public:
     // 创建订阅方
     this->action_sub_ = this->create_subscription<std_msgs::msg::Int32>("arm_action", 5, std::bind(&Arm_Control::actionCallback, this, std::placeholders::_1), options_1);
     // 订阅来自编码器/ADC的消息
-    this->joint1p_sub_ = this->create_subscription<std_msgs::msg::Int32>("joint1_p_", 5, std::bind(&Arm_Control::control_joint1cb, this, std::placeholders::_1), options_4);
+    this->joint1p_sub_ = this->create_subscription<std_msgs::msg::Int32>("joint1_p", 5, std::bind(&Arm_Control::control_joint1cb, this, std::placeholders::_1), options_4);
     this->joint2p_sub_ = this->create_subscription<std_msgs::msg::Float64>("joint2_p", 5, std::bind(&Arm_Control::control_joint2cb, this, std::placeholders::_1), options_2);
-    this->joint3p_sub_ = this->create_subscription<std_msgs::msg::Float64>("joint3_p_", 5, std::bind(&Arm_Control::control_joint3cb, this, std::placeholders::_1), options_6);
+    this->joint3p_sub_ = this->create_subscription<std_msgs::msg::Float64>("joint3_p", 5, std::bind(&Arm_Control::control_joint3cb, this, std::placeholders::_1), options_6);
     // 订阅来自qt的消息 或 arm_constyle
-    this->joint1gp_sub_ = this->create_subscription<std_msgs::msg::Int32>("joint1_gp_", 5, std::bind(&Arm_Control::joint1gb_cb, this, std::placeholders::_1), options_5);
-    this->joint2gp_sub_ = this->create_subscription<std_msgs::msg::Int32>("joint2_gp", 5, std::bind(&Arm_Control::joint2gb_cb, this, std::placeholders::_1), options_3);
-    this->joint3gp_sub_ = this->create_subscription<std_msgs::msg::Int32>("joint3_gp_", 5, std::bind(&Arm_Control::joint3gb_cb, this, std::placeholders::_1), options_7);
+    this->joint1gp_sub_ = this->create_subscription<std_msgs::msg::Float64>("joint1_gp", 5, std::bind(&Arm_Control::joint1gb_cb, this, std::placeholders::_1), options_5);
+    this->joint2gp_sub_ = this->create_subscription<std_msgs::msg::Float64>("joint2_gp", 5, std::bind(&Arm_Control::joint2gb_cb, this, std::placeholders::_1), options_3);
+    this->joint3gp_sub_ = this->create_subscription<std_msgs::msg::Float64>("joint3_gp", 5, std::bind(&Arm_Control::joint3gb_cb, this, std::placeholders::_1), options_7);
 
     sendtimer_ = this->create_wall_timer(0.02s, std::bind(&Arm_Control::sendresult, this), callback_group_0);
   }
@@ -88,9 +89,9 @@ private:
   rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr joint3p_sub_;
 
   // 来自qt的消息
-  rclcpp::Subscription<std_msgs::msg::Int32>::SharedPtr joint1gp_sub_;
-  rclcpp::Subscription<std_msgs::msg::Int32>::SharedPtr joint2gp_sub_;
-  rclcpp::Subscription<std_msgs::msg::Int32>::SharedPtr joint3gp_sub_;
+  rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr joint1gp_sub_;
+  rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr joint2gp_sub_;
+  rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr joint3gp_sub_;
 
   // 声明回调组
   rclcpp::CallbackGroup::SharedPtr callback_group_0;
@@ -105,9 +106,9 @@ private:
   // ---------回调函数---------
   void control_joint1cb(const std_msgs::msg::Int32::SharedPtr joint1p_msg)
   {
-    RCLCPP_INFO(this->get_logger(), "JOINT1 CINTROL");
+    // RCLCPP_INFO(this->get_logger(), "JOINT1 CINTROL");
     int joint1p = joint1p_msg->data;
-    RCLCPP_INFO(this->get_logger(), "编码器1中获取的JOINT1位置消息joint1p_msg:%d", joint1p);
+    // RCLCPP_INFO(this->get_logger(), "编码器1中获取的JOINT1位置消息joint1p_msg:%d", joint1p);
     usleep(100000);
     if (flag_joint1 == 1)
     {
@@ -116,15 +117,15 @@ private:
       {
         // 向编码器数值增大的方向
         // SendData(send_joint_v, joint_id, joint1_f, 4); // 正转
-        SendData(can0_socket, ext_id, true, joint1_f, 4);
-        joint_move1[0] = joint1_f[0];
+        // SendData(can0_socket, ext_id, true, joint1_f, 4);
+        joint_move1[0] = joint1_r[0];
       }
       else if (joint1gp - joint1p < -3)
       {
         // 向编码器数值增减少的方向
         // SendData(send_joint_v, joint_id, joint2_r, 4); // 反转
-        SendData(can0_socket, ext_id, true, joint2_r, 4);
-        joint_move1[0] = joint1_r[0];
+        // SendData(can0_socket, ext_id, true, joint2_r, 4);
+        joint_move1[0] = joint1_f[0];
       }
       else
       {
@@ -132,20 +133,20 @@ private:
         RCLCPP_INFO(this->get_logger(), "停止");
         joint_move1[0] = joint_stop[0];
         // SendData(send_joint_v, joint_id, joint_stop, 4);
-        SendData(can0_socket, ext_id, true, joint_stop, 4);
+        // SendData(can0_socket, ext_id, true, joint_stop, 4);
         usleep(100000);
-        flag_joint1 == 0;
+        flag_joint1 = 0;
       }
     }
   }
   // ADC中获取的JOINT2位置消息 由于随着ADC信号更新，所以本身就是循环，不用添加其他循环
   void control_joint2cb(const std_msgs::msg::Float64::SharedPtr joint2p_msg)
   {
-    RCLCPP_INFO(this->get_logger(), "JOINT2 CINTROL");
+    // RCLCPP_INFO(this->get_logger(), "JOINT2 CINTROL");
     Kp2_1 = 1;
     Kp2_2 = 1.8;
     float joint2p = joint2p_msg->data;
-    RCLCPP_INFO(this->get_logger(), "ADC中获取的JOINT2位置消息joint2p_msg:%f", joint2p);
+    // RCLCPP_INFO(this->get_logger(), "ADC中获取的JOINT2位置消息joint2p_msg:%f", joint2p);
     usleep(100000);
     if (flag_joint2 == 1)
     {
@@ -168,7 +169,7 @@ private:
 
       // 根据实际位置控制机械臂动作
       // 允许的位移误差
-      if (joint2gp - joint2p > 4)
+      if (joint2gp - joint2p > 3)
       {
         // 上升
         RCLCPP_INFO(this->get_logger(), "上升");
@@ -177,7 +178,7 @@ private:
         // SendData(send_joint_v, joint_id, joint2_f, 4);
         // SendData(can0_socket, ext_id, true, joint2_f, 4);
       }
-      else if (joint2gp - joint2p < -4)
+      else if (joint2gp - joint2p < -3)
       {
         // 下降
         RCLCPP_INFO(this->get_logger(), "下降");
@@ -196,18 +197,18 @@ private:
         // SendData(can0_socket, ext_id, true, joint_stop, 4);
 
         usleep(100000);
-        flag_joint2 == 0;
+        flag_joint2 = 0;
       }
     }
   }
 
   void control_joint3cb(const std_msgs::msg::Float64::SharedPtr joint3p_msg)
   {
-    RCLCPP_INFO(this->get_logger(), "JOINT3 CINTROL");
+    // RCLCPP_INFO(this->get_logger(), "JOINT3 CINTROL");
     Kp3_1 = 1;
     Kp3_2 = 1;
     float joint3p = joint3p_msg->data;
-    RCLCPP_INFO(this->get_logger(), "ADC中获取的JOINT2位置消息joint2p_msg:%f", joint3p);
+    // RCLCPP_INFO(this->get_logger(), "ADC中获取的JOINT2位置消息joint2p_msg:%f", joint3p);
     usleep(100000);
     if (flag_joint3 == 1)
     {
@@ -230,15 +231,15 @@ private:
 
       // 根据实际位置控制机械臂动作
       // 允许的位移误差
-      if (joint3gp - joint3p > 4)
+      if (joint3gp - joint3p > 2)
       {
         // 上升
         RCLCPP_INFO(this->get_logger(), "上升");
         joint3_f[2] = static_cast<BYTE>(0x80 + std::min(127.0f, output3_1));
-        joint_move3[2] = static_cast<BYTE>(0x80 + std::min(127.0f, output3_1));
+        joint_move3[2] = static_cast<BYTE>(0xc3 + std::min(127.0f, output3_1));
         // SendData(send_joint_v, joint_id, joint3_f, 4);
       }
-      else if (joint3gp - joint3p < -4)
+      else if (joint3gp - joint3p < -3)
       {
         // 下降
         RCLCPP_INFO(this->get_logger(), "下降");
@@ -253,25 +254,25 @@ private:
         joint_move3[2] = joint_stop[2];
         // SendData(send_joint_v, joint_id, joint_stop, 4);
         usleep(100000);
-        flag_joint3 == 0;
+        flag_joint3 = 0;
       }
     }
   }
 
   // QT中下发的JOINT位置消息
-  void joint1gb_cb(const std_msgs::msg::Int32::SharedPtr joint1gp_msg)
+  void joint1gb_cb(const std_msgs::msg::Float64::SharedPtr joint1gp_msg)
   {
     joint1gp = joint1gp_msg->data;
     flag_joint1 = 1;
     RCLCPP_INFO(this->get_logger(), "joint1gp:%d", joint1gp);
   }
-  void joint2gb_cb(const std_msgs::msg::Int32::SharedPtr joint2gp_msg)
+  void joint2gb_cb(const std_msgs::msg::Float64::SharedPtr joint2gp_msg)
   {
     joint2gp = joint2gp_msg->data;
     flag_joint2 = 1;
     // RCLCPP_INFO(this->get_logger(), "joint2gp:%d",joint2gp);
   }
-  void joint3gb_cb(const std_msgs::msg::Int32::SharedPtr joint3gp_msg)
+  void joint3gb_cb(const std_msgs::msg::Float64::SharedPtr joint3gp_msg)
   {
     joint3gp = joint3gp_msg->data;
     flag_joint3 = 1;

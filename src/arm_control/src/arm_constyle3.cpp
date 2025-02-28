@@ -30,9 +30,9 @@ public:
         this->joint2_sub = this->create_subscription<std_msgs::msg::Float64>("joint2_p_", 5, std::bind(&Arm_Control::j2_cb, this, std::placeholders::_1));
         this->joint3_sub = this->create_subscription<std_msgs::msg::Float64>("joint3_p_", 5, std::bind(&Arm_Control::j3_cb, this, std::placeholders::_1));
         // 订阅逆解求得的数据，角度、行程
-        this->j1_sub = this->create_subscription<std_msgs::msg::Float64>("joint1_gp_", 5, std::bind(&Arm_Control::j1_icb, this, std::placeholders::_1));
-        this->j2_sub = this->create_subscription<std_msgs::msg::Float64>("joint2_gp_", 5, std::bind(&Arm_Control::j2_icb, this, std::placeholders::_1));
-        this->j3_sub = this->create_subscription<std_msgs::msg::Float64>("joint3_gp_", 5, std::bind(&Arm_Control::j3_icb, this, std::placeholders::_1));
+        this->j1_sub = this->create_subscription<std_msgs::msg::Float64>("joint1_gp", 5, std::bind(&Arm_Control::j1_icb, this, std::placeholders::_1));
+        this->j2_sub = this->create_subscription<std_msgs::msg::Float64>("joint2_gp", 5, std::bind(&Arm_Control::j2_icb, this, std::placeholders::_1));
+        this->j3_sub = this->create_subscription<std_msgs::msg::Float64>("joint3_gp", 5, std::bind(&Arm_Control::j3_icb, this, std::placeholders::_1));
         // 订阅传来的x y z坐标
         // 创建一个订阅者，订阅 "point_topic" 主题
         this->subscription_ = create_subscription<geometry_msgs::msg::Point>("point_topic", 10, std::bind(&Arm_Control::point_callback, this, std::placeholders::_1));
@@ -119,7 +119,8 @@ private:
     void check_target_reached()
     {
 
-        // 只有所有数据更新后才进行检查
+        // RCLCPP_INFO(this->get_logger(), "11111\n");
+
         if (!(j1cb_updated && j2cb_updated && j3cb_updated &&
               j1icb_updated && j2icb_updated && j3icb_updated))
         {
@@ -128,7 +129,7 @@ private:
         }
 
         // 计算误差
-        const float tolerance = 2;
+        const float tolerance = 5;
         float error_j1 = std::abs(j1_cbdata - j1_icbdata);
         float error_j2 = std::abs(j2_cbdata - j2_icbdata);
         float error_j3 = std::abs(j3_cbdata - j3_icbdata);
@@ -140,6 +141,7 @@ private:
         }
         else
         {
+
             RCLCPP_INFO_THROTTLE( // 节流输出避免刷屏
                 this->get_logger(), *this->get_clock(), 1000,
                 "未到达目标，当前误差: j1=%.3f, j2=%.3f, j3=%.3f",
@@ -160,9 +162,12 @@ private:
 
     void point_callback(const geometry_msgs::msg::Point::SharedPtr msg)
     {
+        RCLCPP_INFO_THROTTLE( // 节流输出避免刷屏
+            this->get_logger(), *this->get_clock(), 1000,
+            "接收到的点坐标: x=%.3f, y=%.3f, z=%.3f",
+            msg->x, msg->y, msg->z);
         // 打印接收到的点坐标
-        RCLCPP_INFO(this->get_logger(), "Received point: x=%.2f, y=%.2f, z=%.2f", msg->x, msg->y, msg->z);
-        go_target(msg->x,msg->y,msg->z);
+        go_target(msg->x, msg->y, msg->z);
     }
 };
 

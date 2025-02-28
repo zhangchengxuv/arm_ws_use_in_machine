@@ -1,0 +1,65 @@
+[ 12%] Built target arm_encoder
+[35m[1mScanning dependencies of target arm_kinematic[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/arm_kinematic.dir/src/arm_kinematic.cpp.o[0m
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:[m[K In constructor ‘[01m[KArm_ik::Arm_ik()[m[K’:
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:119:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kx_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  119 |         float [01;35m[Kx_data[m[K = 0.0;
+      |               [01;35m[K^~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:120:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ky_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  120 |         float [01;35m[Ky_data[m[K = 0.0;
+      |               [01;35m[K^~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:121:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kz_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  121 |         float [01;35m[Kz_data[m[K = 0.0;
+      |               [01;35m[K^~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:122:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj1_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  122 |         float [01;35m[Kj1_data[m[K = 0.0;
+      |               [01;35m[K^~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:123:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj2_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  123 |         float [01;35m[Kj2_data[m[K = 0.0;
+      |               [01;35m[K^~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:124:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj3_data[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  124 |         float [01;35m[Kj3_data[m[K = 0.0;
+      |               [01;35m[K^~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:[m[K In member function ‘[01m[Kvoid Arm_ik::calculate_FK()[m[K’:
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:224:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint1_j[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  224 |         auto [01;35m[Kjoint1_j[m[K = std_msgs::msg::Float64();
+      |              [01;35m[K^~~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:225:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint2_j[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  225 |         auto [01;35m[Kjoint2_j[m[K = std_msgs::msg::Float64();
+      |              [01;35m[K^~~~~~~~[m[K
+[01m[K/home/demo/use/Arm_ws/src/arm_control/src/arm_kinematic.cpp:226:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint3_j[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  226 |         auto [01;35m[Kjoint3_j[m[K = std_msgs::msg::Float64();
+      |              [01;35m[K^~~~~~~~[m[K
+[ 25%] [32m[1mLinking CXX executable arm_kinematic[0m
+[ 25%] Built target arm_kinematic
+[ 37%] Built target arm_adc
+[ 50%] Built target arm_constyle
+[ 62%] Built target arm_joint
+[ 75%] Built target arm_constyle2
+[ 87%] Built target test_1
+[100%] Built target arm_constyle3
+-- Install configuration: ""
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_joint
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_adc
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_encoder
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/test_1
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_kinematic
+-- Set runtime path of "/home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_kinematic" to ""
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle2
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle3
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/package_run_dependencies/arm_control
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/parent_prefix_path/arm_control
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/ament_prefix_path.sh
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/path.sh
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/path.dsv
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.bash
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.sh
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.zsh
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.dsv
+-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.dsv
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/packages/arm_control
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/cmake/arm_controlConfig.cmake
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/cmake/arm_controlConfig-version.cmake
+-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.xml

@@ -92,7 +92,7 @@ int init_can(const char *ifname)
     char commde_cmd[100];
     char up_cmd[100];
     // 注意管理员密码和波特率
-    snprintf(commde_cmd, sizeof(commde_cmd), "echo 123456 | sudo -S ip link set %s type can bitrate 500000", ifname);
+    snprintf(commde_cmd, sizeof(commde_cmd), "echo 123456 | sudo -S ip link set %s type can bitrate 250000", ifname);
     snprintf(up_cmd, sizeof(up_cmd), "sudo ip link set up %s", ifname);
     system(commde_cmd);
     system(up_cmd);

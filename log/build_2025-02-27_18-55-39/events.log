@@ -1,0 +1,277 @@
+[0.000000] (-) TimerEvent: {}
+[0.001264] (arm_control) JobQueued: {'identifier': 'arm_control', 'dependencies': OrderedDict()}
+[0.001470] (arm_control) JobStarted: {'identifier': 'arm_control'}
+[0.038574] (arm_control) JobProgress: {'identifier': 'arm_control', 'progress': 'cmake'}
+[0.038858] (arm_control) JobProgress: {'identifier': 'arm_control', 'progress': 'build'}
+[0.038928] (arm_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/demo/use/Arm_ws/build/arm_control', '--', '-j4', '-l4'], 'cwd': '/home/demo/use/Arm_ws/build/arm_control', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'demo'), ('LC_TIME', 'zh_CN.UTF-8'), ('SSH_AGENT_PID', '989'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/x86_64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/demo'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.96.3'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '843'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2373'), ('MANDATORY_PATH', '/usr/share/gconf/ubuntu.mandatory.path'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'demo'), ('JOURNAL_STREAM', '8:31009'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('DEFAULTS_PATH', '/usr/share/gconf/ubuntu.default.path'), ('USERNAME', 'demo'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/demo-N0DKA-PC:@/tmp/.ICE-unix/1027,unix/demo-N0DKA-PC:/tmp/.ICE-unix/1027'), ('INVOCATION_ID', 'b1c643923c854dfa89652e60539b0b2d'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5442dbabad.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/foxy'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/demo/use/Arm_ws/build/arm_control'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/foxy')]), 'shell': False}
+[0.089323] (-) TimerEvent: {}
+[0.196225] (-) TimerEvent: {}
+[0.296794] (-) TimerEvent: {}
+[0.365705] (arm_control) StdoutLine: {'line': b'[ 12%] Built target arm_encoder\n'}
+[0.398272] (-) TimerEvent: {}
+[0.495238] (arm_control) StdoutLine: {'line': b'[ 25%] Built target arm_kinematic\n'}
+[0.498637] (-) TimerEvent: {}
+[0.599626] (-) TimerEvent: {}
+[0.614722] (arm_control) StdoutLine: {'line': b'[ 37%] Built target arm_adc\n'}
+[0.699590] (-) TimerEvent: {}
+[0.728299] (arm_control) StdoutLine: {'line': b'[ 50%] Built target arm_constyle\n'}
+[0.799731] (-) TimerEvent: {}
+[0.837353] (arm_control) StdoutLine: {'line': b'[ 62%] Built target arm_joint\n'}
+[0.899913] (-) TimerEvent: {}
+[0.949588] (arm_control) StdoutLine: {'line': b'[ 75%] Built target arm_constyle2\n'}
+[1.000262] (-) TimerEvent: {}
+[1.076590] (arm_control) StdoutLine: {'line': b'[ 87%] Built target test_1\n'}
+[1.100617] (-) TimerEvent: {}
+[1.119490] (arm_control) StdoutLine: {'line': b'\x1b[35m\x1b[1mScanning dependencies of target arm_constyle3\x1b[0m\n'}
+[1.202274] (-) TimerEvent: {}
+[1.220359] (arm_control) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding CXX object CMakeFiles/arm_constyle3.dir/src/arm_constyle3.cpp.o\x1b[0m\n'}
+[1.302604] (-) TimerEvent: {}
+[1.403637] (-) TimerEvent: {}
+[1.504573] (-) TimerEvent: {}
+[1.605552] (-) TimerEvent: {}
+[1.706345] (-) TimerEvent: {}
+[1.807283] (-) TimerEvent: {}
+[1.908147] (-) TimerEvent: {}
+[2.008862] (-) TimerEvent: {}
+[2.109338] (-) TimerEvent: {}
+[2.210153] (-) TimerEvent: {}
+[2.310789] (-) TimerEvent: {}
+[2.412065] (-) TimerEvent: {}
+[2.512844] (-) TimerEvent: {}
+[2.613759] (-) TimerEvent: {}
+[2.714760] (-) TimerEvent: {}
+[2.816351] (-) TimerEvent: {}
+[2.917208] (-) TimerEvent: {}
+[3.018119] (-) TimerEvent: {}
+[3.118606] (-) TimerEvent: {}
+[3.219335] (-) TimerEvent: {}
+[3.320982] (-) TimerEvent: {}
+[3.422083] (-) TimerEvent: {}
+[3.522695] (-) TimerEvent: {}
+[3.623381] (-) TimerEvent: {}
+[3.723907] (-) TimerEvent: {}
+[3.824854] (-) TimerEvent: {}
+[3.925777] (-) TimerEvent: {}
+[4.026899] (-) TimerEvent: {}
+[4.127755] (-) TimerEvent: {}
+[4.228871] (-) TimerEvent: {}
+[4.333926] (-) TimerEvent: {}
+[4.434392] (-) TimerEvent: {}
+[4.535091] (-) TimerEvent: {}
+[4.635878] (-) TimerEvent: {}
+[4.736521] (-) TimerEvent: {}
+[4.837535] (-) TimerEvent: {}
+[4.938371] (-) TimerEvent: {}
+[5.041565] (-) TimerEvent: {}
+[5.142018] (-) TimerEvent: {}
+[5.242961] (-) TimerEvent: {}
+[5.344205] (-) TimerEvent: {}
+[5.444880] (-) TimerEvent: {}
+[5.545951] (-) TimerEvent: {}
+[5.646685] (-) TimerEvent: {}
+[5.747569] (-) TimerEvent: {}
+[5.847980] (-) TimerEvent: {}
+[5.948447] (-) TimerEvent: {}
+[6.048936] (-) TimerEvent: {}
+[6.149541] (-) TimerEvent: {}
+[6.250761] (-) TimerEvent: {}
+[6.351312] (-) TimerEvent: {}
+[6.452746] (-) TimerEvent: {}
+[6.554328] (-) TimerEvent: {}
+[6.655310] (-) TimerEvent: {}
+[6.755759] (-) TimerEvent: {}
+[6.856282] (-) TimerEvent: {}
+[6.957935] (-) TimerEvent: {}
+[7.058552] (-) TimerEvent: {}
+[7.159670] (-) TimerEvent: {}
+[7.260334] (-) TimerEvent: {}
+[7.361344] (-) TimerEvent: {}
+[7.461926] (-) TimerEvent: {}
+[7.562413] (-) TimerEvent: {}
+[7.663100] (-) TimerEvent: {}
+[7.764370] (-) TimerEvent: {}
+[7.864858] (-) TimerEvent: {}
+[7.965474] (-) TimerEvent: {}
+[8.066016] (-) TimerEvent: {}
+[8.166820] (-) TimerEvent: {}
+[8.267915] (-) TimerEvent: {}
+[8.368448] (-) TimerEvent: {}
+[8.469148] (-) TimerEvent: {}
+[8.569869] (-) TimerEvent: {}
+[8.671210] (-) TimerEvent: {}
+[8.772045] (-) TimerEvent: {}
+[8.873331] (-) TimerEvent: {}
+[8.974285] (-) TimerEvent: {}
+[9.075357] (-) TimerEvent: {}
+[9.178264] (-) TimerEvent: {}
+[9.278882] (-) TimerEvent: {}
+[9.379392] (-) TimerEvent: {}
+[9.479815] (-) TimerEvent: {}
+[9.580678] (-) TimerEvent: {}
+[9.681927] (-) TimerEvent: {}
+[9.782545] (-) TimerEvent: {}
+[9.883283] (-) TimerEvent: {}
+[9.984964] (-) TimerEvent: {}
+[10.085651] (-) TimerEvent: {}
+[10.186279] (-) TimerEvent: {}
+[10.287199] (-) TimerEvent: {}
+[10.388515] (-) TimerEvent: {}
+[10.492548] (-) TimerEvent: {}
+[10.594169] (-) TimerEvent: {}
+[10.694800] (-) TimerEvent: {}
+[10.795287] (-) TimerEvent: {}
+[10.895917] (-) TimerEvent: {}
+[10.996948] (-) TimerEvent: {}
+[11.097802] (-) TimerEvent: {}
+[11.198371] (-) TimerEvent: {}
+[11.299283] (-) TimerEvent: {}
+[11.401108] (-) TimerEvent: {}
+[11.503409] (-) TimerEvent: {}
+[11.604562] (-) TimerEvent: {}
+[11.705160] (-) TimerEvent: {}
+[11.805659] (-) TimerEvent: {}
+[11.906434] (-) TimerEvent: {}
+[12.010237] (-) TimerEvent: {}
+[12.111554] (-) TimerEvent: {}
+[12.211901] (-) TimerEvent: {}
+[12.312228] (-) TimerEvent: {}
+[12.412628] (-) TimerEvent: {}
+[12.513054] (-) TimerEvent: {}
+[12.614879] (-) TimerEvent: {}
+[12.716273] (-) TimerEvent: {}
+[12.816843] (-) TimerEvent: {}
+[12.920784] (-) TimerEvent: {}
+[13.021325] (-) TimerEvent: {}
+[13.121758] (-) TimerEvent: {}
+[13.222457] (-) TimerEvent: {}
+[13.323605] (-) TimerEvent: {}
+[13.424161] (-) TimerEvent: {}
+[13.524819] (-) TimerEvent: {}
+[13.625369] (-) TimerEvent: {}
+[13.726210] (-) TimerEvent: {}
+[13.827986] (-) TimerEvent: {}
+[13.928940] (-) TimerEvent: {}
+[14.030174] (-) TimerEvent: {}
+[14.131333] (-) TimerEvent: {}
+[14.231998] (-) TimerEvent: {}
+[14.332670] (-) TimerEvent: {}
+[14.433100] (-) TimerEvent: {}
+[14.533620] (-) TimerEvent: {}
+[14.634420] (-) TimerEvent: {}
+[14.736257] (-) TimerEvent: {}
+[14.836957] (-) TimerEvent: {}
+[14.938106] (-) TimerEvent: {}
+[15.038704] (-) TimerEvent: {}
+[15.139320] (-) TimerEvent: {}
+[15.239936] (-) TimerEvent: {}
+[15.340506] (-) TimerEvent: {}
+[15.441575] (-) TimerEvent: {}
+[15.542350] (-) TimerEvent: {}
+[15.642768] (-) TimerEvent: {}
+[15.743535] (-) TimerEvent: {}
+[15.845041] (-) TimerEvent: {}
+[15.945919] (-) TimerEvent: {}
+[16.046578] (-) TimerEvent: {}
+[16.147228] (-) TimerEvent: {}
+[16.248443] (-) TimerEvent: {}
+[16.357633] (-) TimerEvent: {}
+[16.459167] (-) TimerEvent: {}
+[16.560050] (-) TimerEvent: {}
+[16.660637] (-) TimerEvent: {}
+[16.761285] (-) TimerEvent: {}
+[16.861860] (-) TimerEvent: {}
+[16.962229] (-) TimerEvent: {}
+[17.062790] (-) TimerEvent: {}
+[17.163603] (-) TimerEvent: {}
+[17.264867] (-) TimerEvent: {}
+[17.365352] (-) TimerEvent: {}
+[17.465963] (-) TimerEvent: {}
+[17.566339] (-) TimerEvent: {}
+[17.666857] (-) TimerEvent: {}
+[17.767288] (-) TimerEvent: {}
+[17.867768] (-) TimerEvent: {}
+[17.968243] (-) TimerEvent: {}
+[18.068757] (-) TimerEvent: {}
+[18.169219] (-) TimerEvent: {}
+[18.269684] (-) TimerEvent: {}
+[18.370208] (-) TimerEvent: {}
+[18.470868] (-) TimerEvent: {}
+[18.571430] (-) TimerEvent: {}
+[18.671892] (-) TimerEvent: {}
+[18.772430] (-) TimerEvent: {}
+[18.873034] (-) TimerEvent: {}
+[18.973586] (-) TimerEvent: {}
+[19.073921] (-) TimerEvent: {}
+[19.174192] (-) TimerEvent: {}
+[19.274467] (-) TimerEvent: {}
+[19.374812] (-) TimerEvent: {}
+[19.475116] (-) TimerEvent: {}
+[19.575410] (-) TimerEvent: {}
+[19.675700] (-) TimerEvent: {}
+[19.776007] (-) TimerEvent: {}
+[19.876293] (-) TimerEvent: {}
+[19.976589] (-) TimerEvent: {}
+[20.076896] (-) TimerEvent: {}
+[20.177212] (-) TimerEvent: {}
+[20.278141] (-) TimerEvent: {}
+[20.379518] (-) TimerEvent: {}
+[20.480559] (-) TimerEvent: {}
+[20.581435] (-) TimerEvent: {}
+[20.681875] (-) TimerEvent: {}
+[20.782656] (-) TimerEvent: {}
+[20.886247] (-) TimerEvent: {}
+[20.987251] (-) TimerEvent: {}
+[21.088348] (-) TimerEvent: {}
+[21.189132] (-) TimerEvent: {}
+[21.289731] (-) TimerEvent: {}
+[21.365743] (arm_control) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable arm_constyle3\x1b[0m\n'}
+[21.389950] (-) TimerEvent: {}
+[21.490730] (-) TimerEvent: {}
+[21.592211] (-) TimerEvent: {}
+[21.693146] (-) TimerEvent: {}
+[21.794586] (-) TimerEvent: {}
+[21.896729] (-) TimerEvent: {}
+[21.997675] (-) TimerEvent: {}
+[22.098834] (-) TimerEvent: {}
+[22.199486] (-) TimerEvent: {}
+[22.299923] (-) TimerEvent: {}
+[22.400436] (-) TimerEvent: {}
+[22.500827] (-) TimerEvent: {}
+[22.601330] (-) TimerEvent: {}
+[22.701840] (-) TimerEvent: {}
+[22.802992] (-) TimerEvent: {}
+[22.903530] (-) TimerEvent: {}
+[22.911694] (arm_control) StdoutLine: {'line': b'[100%] Built target arm_constyle3\n'}
+[22.972128] (arm_control) CommandEnded: {'returncode': 0}
+[22.976830] (arm_control) JobProgress: {'identifier': 'arm_control', 'progress': 'install'}
+[23.003739] (-) TimerEvent: {}
+[23.022791] (arm_control) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/demo/use/Arm_ws/build/arm_control'], 'cwd': '/home/demo/use/Arm_ws/build/arm_control', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en_US:en'), ('USER', 'demo'), ('LC_TIME', 'zh_CN.UTF-8'), ('SSH_AGENT_PID', '989'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/foxy/opt/yaml_cpp_vendor/lib:/opt/ros/foxy/opt/rviz_ogre_vendor/lib:/opt/ros/foxy/lib/x86_64-linux-gnu:/opt/ros/foxy/lib'), ('HOME', '/home/demo'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.96.3'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '843'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2373'), ('MANDATORY_PATH', '/usr/share/gconf/ubuntu.mandatory.path'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'foxy'), ('LOGNAME', 'demo'), ('JOURNAL_STREAM', '8:31009'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('DEFAULTS_PATH', '/usr/share/gconf/ubuntu.default.path'), ('USERNAME', 'demo'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/opt/ros/foxy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/demo-N0DKA-PC:@/tmp/.ICE-unix/1027,unix/demo-N0DKA-PC:/tmp/.ICE-unix/1027'), ('INVOCATION_ID', 'b1c643923c854dfa89652e60539b0b2d'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-5442dbabad.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/foxy'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/demo/use/Arm_ws/build/arm_control'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/foxy/lib/python3.8/site-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/foxy')]), 'shell': False}
+[23.059377] (arm_control) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[23.062920] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_joint\n'}
+[23.066680] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_adc\n'}
+[23.068141] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_encoder\n'}
+[23.069574] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/test_1\n'}
+[23.072098] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_kinematic\n'}
+[23.073474] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle\n'}
+[23.075008] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle2\n'}
+[23.078270] (arm_control) StdoutLine: {'line': b'-- Installing: /home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle3\n'}
+[23.092334] (arm_control) StdoutLine: {'line': b'-- Set runtime path of "/home/demo/use/Arm_ws/install/arm_control/lib/arm_control/arm_constyle3" to ""\n'}
+[23.092873] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/package_run_dependencies/arm_control\n'}
+[23.093173] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/parent_prefix_path/arm_control\n'}
+[23.093459] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/ament_prefix_path.sh\n'}
+[23.093744] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/ament_prefix_path.dsv\n'}
+[23.094051] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/path.sh\n'}
+[23.094572] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/environment/path.dsv\n'}
+[23.094899] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.bash\n'}
+[23.095179] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.sh\n'}
+[23.095456] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.zsh\n'}
+[23.095755] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/local_setup.dsv\n'}
+[23.096033] (arm_control) StdoutLine: {'line': b'-- Installing: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.dsv\n'}
+[23.097328] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/ament_index/resource_index/packages/arm_control\n'}
+[23.098932] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/cmake/arm_controlConfig.cmake\n'}
+[23.099348] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/cmake/arm_controlConfig-version.cmake\n'}
+[23.099680] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/demo/use/Arm_ws/install/arm_control/share/arm_control/package.xml\n'}
+[23.110743] (arm_control) CommandEnded: {'returncode': 0}
+[23.111593] (-) TimerEvent: {}
+[23.167530] (arm_control) JobEnded: {'identifier': 'arm_control', 'rc': 0}
+[23.171843] (-) EventReactorShutdown: {}

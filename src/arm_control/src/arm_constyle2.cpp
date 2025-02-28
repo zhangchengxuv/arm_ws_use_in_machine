@@ -28,9 +28,9 @@ public:
         this->joint2_sub = this->create_subscription<std_msgs::msg::Float64>("joint2_p", 5, std::bind(&Arm_Control::j2_cb, this, std::placeholders::_1));
         this->joint3_sub = this->create_subscription<std_msgs::msg::Float64>("joint3_p", 5, std::bind(&Arm_Control::j3_cb, this, std::placeholders::_1));
         // 订阅逆解求得的数据，角度、行程
-        this->j1_sub = this->create_subscription<std_msgs::msg::Float64>("joint1_gp_", 5, std::bind(&Arm_Control::j1_icb, this, std::placeholders::_1));
-        this->j2_sub = this->create_subscription<std_msgs::msg::Float64>("joint2_gp_", 5, std::bind(&Arm_Control::j2_icb, this, std::placeholders::_1));
-        this->j3_sub = this->create_subscription<std_msgs::msg::Float64>("joint3_gp_", 5, std::bind(&Arm_Control::j3_icb, this, std::placeholders::_1));
+        this->j1_sub = this->create_subscription<std_msgs::msg::Float64>("joint1_gp", 5, std::bind(&Arm_Control::j1_icb, this, std::placeholders::_1));
+        this->j2_sub = this->create_subscription<std_msgs::msg::Float64>("joint2_gp", 5, std::bind(&Arm_Control::j2_icb, this, std::placeholders::_1));
+        this->j3_sub = this->create_subscription<std_msgs::msg::Float64>("joint3_gp", 5, std::bind(&Arm_Control::j3_icb, this, std::placeholders::_1));
 
         // 添加定时器（ms周期，按需调整）
         check_timer_ = this->create_wall_timer(std::chrono::milliseconds(100), std::bind(&Arm_Control::check_target_reached, this));

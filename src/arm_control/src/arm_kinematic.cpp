@@ -22,6 +22,7 @@ float high;
 float alpha = 15 / 180 * M_PI;
 // 赋值的，供逆解使用的坐标值
 float x_data, y_data, z_data;
+float temp1, temp2, temp3;
 
 // 正向运动学实现
 void FK_SOLV(const float theta1_f, const float theta2_f, const float theta3_f, float &fx, float &fy, float &fz)
@@ -34,12 +35,12 @@ void FK_SOLV(const float theta1_f, const float theta2_f, const float theta3_f, f
     // high = l1 * cos(joint2) + l2 * cos(joint2 + joint3) + d * cos(alpha);
     high = l1 * cos(joint2) + l2 * cos(joint2 + joint3) + 1204.51;
 
-    std::cout << "theta2_f == " << theta2_f << "\n";
-    std::cout << "joint2 == " << joint2 << "\n";
-    std::cout << "joint3 == " << joint3 << "\n";
-    std::cout << "len == " << len << "\n";
-    std::cout << "l1 * cos(joint2) ==" << l1 * cos(joint2) << "\n";
-    std::cout << "l2 * cos(joint2 + joint3) == " << l2 * cos(joint2 + joint3) << "\n";
+    // std::cout << "theta2_f == " << theta2_f << "\n";
+    // std::cout << "joint2 == " << joint2 << "\n";
+    // std::cout << "joint3 == " << joint3 << "\n";
+    // std::cout << "len == " << len << "\n";
+    // std::cout << "l1 * cos(joint2) ==" << l1 * cos(joint2) << "\n";
+    // std::cout << "l2 * cos(joint2 + joint3) == " << l2 * cos(joint2 + joint3) << "\n";
     fx = len * cos(joint1);
     fy = len * sin(joint1);
     fz = high;
@@ -126,6 +127,7 @@ public:
         x_updated = false;
         y_updated = false;
         z_updated = false;
+
         // 实例化回调组
         callback_group_x = this->create_callback_group(rclcpp::CallbackGroupType::MutuallyExclusive);
         callback_group_y = this->create_callback_group(rclcpp::CallbackGroupType::MutuallyExclusive);
@@ -133,6 +135,8 @@ public:
         callback_group_j1 = this->create_callback_group(rclcpp::CallbackGroupType::MutuallyExclusive);
         callback_group_j2 = this->create_callback_group(rclcpp::CallbackGroupType::MutuallyExclusive);
         callback_group_j3 = this->create_callback_group(rclcpp::CallbackGroupType::MutuallyExclusive);
+        updata_group = this->create_callback_group(rclcpp::CallbackGroupType::MutuallyExclusive);
+
         // 创建订阅选项，并设置回调组
         rclcpp::SubscriptionOptions options_x;
         options_x.callback_group = callback_group_x;
@@ -146,6 +150,7 @@ public:
         options_j2.callback_group = callback_group_j2;
         rclcpp::SubscriptionOptions options_j3;
         options_j3.callback_group = callback_group_j3;
+
         // 创建订阅方
         // --订阅来自控制方的x,y,z坐标
         this->x_sub_ = this->create_subscription<std_msgs::msg::Float64>("x_goat", 5, std::bind(&Arm_ik::x_cb, this, std::placeholders::_1), options_x);
@@ -159,17 +164,16 @@ public:
         // 创建发布方
         // --发布逆解求的的关节数据角度、行程(发布话题暂定),-(来自QT或者arm_control-joint程序控制需要),
         // 这里发布的数据是直接操作关节动作的
-        j1_pub = this->create_publisher<std_msgs::msg::Float64>("joint1_gp_", 5);
-        j2_pub = this->create_publisher<std_msgs::msg::Float64>("joint2_gp_", 5);
-        j3_pub = this->create_publisher<std_msgs::msg::Float64>("joint3_gp_", 5);
+        j1_pub = this->create_publisher<std_msgs::msg::Float64>("joint1_gp", 5);
+        j2_pub = this->create_publisher<std_msgs::msg::Float64>("joint2_gp", 5);
+        j3_pub = this->create_publisher<std_msgs::msg::Float64>("joint3_gp", 5);
+
+        // 创建定时器，用于逐步更新关节数据
+        timer = this->create_wall_timer(std::chrono::milliseconds(100), std::bind(&Arm_ik::update_joint_data, this), updata_group);
     }
     // 逆解计算
     void calculate_IK()
     {
-        // ROS2发布逆解数据定义
-        auto joint1_p = std_msgs::msg::Float64();
-        auto joint2_p = std_msgs::msg::Float64();
-        auto joint3_p = std_msgs::msg::Float64();
 
         // 确保 x_data, y_data, z_data 已经被赋值
         if (x_updated && y_updated && z_updated)
@@ -180,23 +184,33 @@ public:
                       << "theta2 = " << theta2_I << "\n"
                       << "theta3 = " << theta3_I << "\n";
             // 对逆解获得的角度值，转换成油缸的行程
-            to_length(670.51, 1043.75, theta2_I, l2);
+            if (l2 > 670.51 + 1008.6)
+            {
+                l2 = 670.51 + 1008.6;
+            }
+            to_length(670.51, 1008.6, theta2_I, l2);
             g2 = l2 - 1252;
+
+            if (l3 > 300 + 800)
+            {
+                l3 = 300 + 800;
+            }
             to_length(300, 800, theta3_I, l3);
             g3 = l3 - 718.5;
             std::cout << "油缸行程为:\n"
                       << "g2 = " << g2 << "\n"
                       << "g3 = " << g3 << "\n"
                       << "\n";
-            // 用于控制joint旋转以及液压缸行程
-            joint1_p.data = fmod(theta1_I - 90.0, 360.0); // 逆向转换公式
-            if (joint1_p.data < 0.0)
-            {
-                // 处理负数结果
-                joint1_p.data += 360.0;
-            }
-            joint2_p.data = g2;
-            joint3_p.data = g3;
+            // joint2_p.data = g2;
+            // joint3_p.data = g3;
+            temp1 = theta1_I;
+            temp2 = g2;
+            temp3 = g3;
+
+            // // 初始化消息对象
+            joint1_p.data = temp1;
+            joint2_p.data = temp2;
+            joint3_p.data = temp3;
             j1_pub->publish(joint1_p);
             j2_pub->publish(joint2_p);
             j3_pub->publish(joint3_p);
@@ -219,11 +233,20 @@ public:
         {
             // 处理获取到的数据，转换成对应关节角度
             l2_f = j2_data + 1252;
-            std::cout << l2_f << "\n";
+            std::cout << "j2_data = " << j2_data << "\n";
+            std::cout << "l2_f = " << l2_f << "\n";
+            if (l2_f > 1043.75 + 670.51)
+            {
+                l2_f = 1043.75 + 670.51;
+            }
             to_cos(1043.75, 670.51, l2_f, theta2_F);
 
-            l3_f = j3_data + 717;
-            std::cout << l3_f << "\n";
+            l3_f = j3_data + 718.5;
+            // std::cout << l3_f << "\n";
+            if (l3_f > 800 + 300)
+            {
+                l3_f = 800 + 300;
+            }
             to_cos(800, 300, l3_f, theta3_F);
             // to_cos(78, 28, 106, theta3_F);
 
@@ -246,6 +269,11 @@ public:
     }
 
 private:
+    // 成员变量存储要发布的消息
+    std_msgs::msg::Float64 joint1_p;
+    std_msgs::msg::Float64 joint2_p;
+    std_msgs::msg::Float64 joint3_p;
+
     // 逆解所需的x、y、z坐标，来自qt或者control程序
     rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr x_sub_;
     rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr y_sub_;
@@ -268,6 +296,11 @@ private:
     rclcpp::CallbackGroup::SharedPtr callback_group_j1;
     rclcpp::CallbackGroup::SharedPtr callback_group_j2;
     rclcpp::CallbackGroup::SharedPtr callback_group_j3;
+    rclcpp::CallbackGroup::SharedPtr updata_group;
+
+    //
+    rclcpp::TimerBase::SharedPtr timer;
+
     // 逆解求得的角度
     float theta1_I, theta2_I, theta3_I;
     // 正解余弦转换的角度
@@ -319,12 +352,6 @@ private:
     void j1_cb(const std_msgs::msg::Int32::SharedPtr j1_msg)
     {
         j1_data = float(j1_msg->data);
-        j1_data = fmod(j1_data + 90.0, 360.0);
-        // 处理负数的模结果
-        if (j1_data < 0.0)
-        {
-            j1_data += 360.0;
-        }
         j1_updated = true;
         calculate_FK();
     }
@@ -339,6 +366,19 @@ private:
         j3_data = j3_msg->data;
         j3_updated = true;
         calculate_FK();
+    }
+
+    void update_joint_data()
+    {
+        // joint1_p.data = temp1;
+        // j1_pub->publish(joint1_p);
+        // // std::cout<<"temp1"<<temp1<<"\n";
+        // joint2_p.data = temp2;
+        // j2_pub->publish(joint2_p);
+        // std::cout << "temp2" << temp2 << "\n";
+        // joint2_p.data = temp2;
+        // j2_pub->publish(joint2_p);
+        // // std::cout << "temp3" << temp3 << "\n";
     }
 };
 
