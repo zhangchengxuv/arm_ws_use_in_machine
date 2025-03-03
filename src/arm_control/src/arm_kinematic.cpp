@@ -179,6 +179,10 @@ public:
         if (x_updated && y_updated && z_updated)
         {
             IK_SOLV(x_data, y_data, z_data, theta1_I, theta2_I, theta3_I);
+            if (theta1_I < 0)
+            {
+                theta1_I = theta1_I + 180;
+            }
             std::cout << "逆向运动学结果:\n"
                       << "theta1 = " << theta1_I << "\n"
                       << "theta2 = " << theta2_I << "\n"

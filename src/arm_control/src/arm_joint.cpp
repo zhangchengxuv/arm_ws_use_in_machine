@@ -113,14 +113,14 @@ private:
     if (flag_joint1 == 1)
     {
 
-      if (joint1gp - joint1p > 3)
+      if (joint1gp - joint1p > 1)
       {
         // 向编码器数值增大的方向
         // SendData(send_joint_v, joint_id, joint1_f, 4); // 正转
         // SendData(can0_socket, ext_id, true, joint1_f, 4);
         joint_move1[0] = joint1_r[0];
       }
-      else if (joint1gp - joint1p < -3)
+      else if (joint1gp - joint1p < -1)
       {
         // 向编码器数值增减少的方向
         // SendData(send_joint_v, joint_id, joint2_r, 4); // 反转
@@ -178,7 +178,11 @@ private:
         // SendData(send_joint_v, joint_id, joint2_f, 4);
         // SendData(can0_socket, ext_id, true, joint2_f, 4);
       }
+<<<<<<< HEAD
+      else if (joint2gp - joint2p < -5)
+=======
       else if (joint2gp - joint2p < -3)
+>>>>>>> 487c7eba95ddf64a0bda4967cd7fa0a9d5c44bcc
       {
         // 下降
         RCLCPP_INFO(this->get_logger(), "下降");
@@ -244,7 +248,7 @@ private:
         // 下降
         RCLCPP_INFO(this->get_logger(), "下降");
         joint3_r[2] = static_cast<BYTE>(0x80 - std::min(127.0f, -output3_2));
-        joint_move3[2] = static_cast<BYTE>(0x80 - std::min(127.0f, -output3_2));
+        joint_move3[2] = static_cast<BYTE>(0x25 - std::min(127.0f, -output3_2));
         // SendData(send_joint_v, joint_id, joint3_r, 4);
       }
       else
