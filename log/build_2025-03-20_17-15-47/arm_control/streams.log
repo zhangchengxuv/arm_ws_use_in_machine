@@ -1,0 +1,88 @@
+[0.008s] Invoking command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12
+[0.044s] [35m[1mConsolidate compiler generated dependencies of target arm_kinematic_v2[0m
+[0.044s] [35m[1mConsolidate compiler generated dependencies of target test_1[0m
+[0.060s] [ 18%] Built target arm_encoder
+[0.061s] [ 18%] Built target arm_joint
+[0.061s] [ 31%] Built target arm_constyle2
+[0.061s] [ 36%] Built target arm_constyle
+[0.062s] [ 45%] [32mBuilding CXX object CMakeFiles/arm_kinematic.dir/src/arm_kinematic.cpp.o[0m
+[0.062s] [ 50%] Built target arm_constyle3
+[0.063s] [ 59%] Built target test_1
+[0.063s] [ 68%] Built target big_valves
+[0.063s] [ 72%] [32mBuilding CXX object CMakeFiles/arm_kinematic_v2.dir/src/arm_kinematic.cpp.o[0m
+[0.063s] [ 81%] Built target arm_adc
+[0.068s] [ 90%] Built target nazzle_valves
+[1.661s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:[m[K In constructor ‘[01m[KArm_ik::Arm_ik()[m[K’:
+[1.661s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:119:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kx_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.662s]   119 |         float [01;35m[Kx_data[m[K = 0.0;
+[1.662s]       |               [01;35m[K^~~~~~[m[K
+[1.662s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:120:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ky_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.662s]   120 |         float [01;35m[Ky_data[m[K = 0.0;
+[1.662s]       |               [01;35m[K^~~~~~[m[K
+[1.662s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:121:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kz_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.662s]   121 |         float [01;35m[Kz_data[m[K = 0.0;
+[1.662s]       |               [01;35m[K^~~~~~[m[K
+[1.662s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:122:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj1_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.662s]   122 |         float [01;35m[Kj1_data[m[K = 0.0;
+[1.662s]       |               [01;35m[K^~~~~~~[m[K
+[1.662s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:123:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj2_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.662s]   123 |         float [01;35m[Kj2_data[m[K = 0.0;
+[1.662s]       |               [01;35m[K^~~~~~~[m[K
+[1.662s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:124:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj3_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.662s]   124 |         float [01;35m[Kj3_data[m[K = 0.0;
+[1.662s]       |               [01;35m[K^~~~~~~[m[K
+[1.709s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:[m[K In constructor ‘[01m[KArm_ik::Arm_ik()[m[K’:
+[1.709s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:119:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kx_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.709s]   119 |         float [01;35m[Kx_data[m[K = 0.0;
+[1.709s]       |               [01;35m[K^~~~~~[m[K
+[1.709s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:120:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ky_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.709s]   120 |         float [01;35m[Ky_data[m[K = 0.0;
+[1.709s]       |               [01;35m[K^~~~~~[m[K
+[1.709s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:121:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kz_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.709s]   121 |         float [01;35m[Kz_data[m[K = 0.0;
+[1.709s]       |               [01;35m[K^~~~~~[m[K
+[1.709s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:122:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj1_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.710s]   122 |         float [01;35m[Kj1_data[m[K = 0.0;
+[1.710s]       |               [01;35m[K^~~~~~~[m[K
+[1.710s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:123:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj2_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.710s]   123 |         float [01;35m[Kj2_data[m[K = 0.0;
+[1.710s]       |               [01;35m[K^~~~~~~[m[K
+[1.710s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:124:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj3_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.710s]   124 |         float [01;35m[Kj3_data[m[K = 0.0;
+[1.710s]       |               [01;35m[K^~~~~~~[m[K
+[6.955s] [ 95%] [32m[1mLinking CXX executable arm_kinematic_v2[0m
+[6.992s] [100%] [32m[1mLinking CXX executable arm_kinematic[0m
+[7.275s] [100%] Built target arm_kinematic_v2
+[7.305s] [100%] Built target arm_kinematic
+[7.314s] Invoked command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12
+[7.322s] Invoking command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control
+[7.328s] -- Install configuration: ""
+[7.328s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_joint
+[7.329s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_adc
+[7.329s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_encoder
+[7.329s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/test_1
+[7.330s] -- Installing: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_kinematic
+[7.335s] -- Set runtime path of "/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_kinematic" to ""
+[7.335s] -- Installing: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_kinematic_v2
+[7.341s] -- Set runtime path of "/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_kinematic_v2" to ""
+[7.341s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_constyle
+[7.341s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_constyle2
+[7.341s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_constyle3
+[7.342s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/nazzle_valves
+[7.342s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/big_valves
+[7.342s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/ament_index/resource_index/package_run_dependencies/arm_control
+[7.342s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/ament_index/resource_index/parent_prefix_path/arm_control
+[7.342s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/environment/ament_prefix_path.sh
+[7.342s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/environment/ament_prefix_path.dsv
+[7.343s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/environment/path.sh
+[7.343s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/environment/path.dsv
+[7.343s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/local_setup.bash
+[7.343s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/local_setup.sh
+[7.343s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/local_setup.zsh
+[7.343s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/local_setup.dsv
+[7.343s] -- Installing: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/package.dsv
+[7.343s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/ament_index/resource_index/packages/arm_control
+[7.343s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/cmake/arm_controlConfig.cmake
+[7.343s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/cmake/arm_controlConfig-version.cmake
+[7.343s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/package.xml
+[7.345s] Invoked command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control

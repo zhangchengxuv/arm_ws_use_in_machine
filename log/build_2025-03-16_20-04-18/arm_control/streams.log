@@ -1,0 +1,44 @@
+[0.008s] Invoking command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12
+[0.043s] [35m[1mConsolidate compiler generated dependencies of target test_1[0m
+[0.055s] [ 15%] Built target arm_encoder
+[0.055s] [ 25%] Built target nazzle_valves
+[0.056s] [ 30%] Built target arm_kinematic
+[0.056s] [ 40%] Built target arm_joint
+[0.056s] [ 50%] Built target arm_adc
+[0.056s] [ 60%] Built target arm_constyle
+[0.056s] [ 70%] Built target arm_constyle3
+[0.056s] [ 80%] Built target arm_constyle2
+[0.057s] [ 90%] Built target big_valves
+[0.059s] [ 95%] [32mBuilding CXX object CMakeFiles/test_1.dir/src/test_1.cpp.o[0m
+[1.963s] [100%] [32m[1mLinking CXX executable test_1[0m
+[2.039s] [100%] Built target test_1
+[2.048s] Invoked command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12
+[2.055s] Invoking command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control
+[2.060s] -- Install configuration: ""
+[2.060s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_joint
+[2.060s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_adc
+[2.061s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_encoder
+[2.061s] -- Installing: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/test_1
+[2.061s] -- Set runtime path of "/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/test_1" to ""
+[2.061s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_kinematic
+[2.062s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_constyle
+[2.062s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_constyle2
+[2.062s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_constyle3
+[2.062s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/nazzle_valves
+[2.063s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/big_valves
+[2.063s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/ament_index/resource_index/package_run_dependencies/arm_control
+[2.063s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/ament_index/resource_index/parent_prefix_path/arm_control
+[2.063s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/environment/ament_prefix_path.sh
+[2.063s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/environment/ament_prefix_path.dsv
+[2.063s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/environment/path.sh
+[2.063s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/environment/path.dsv
+[2.063s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/local_setup.bash
+[2.063s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/local_setup.sh
+[2.063s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/local_setup.zsh
+[2.063s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/local_setup.dsv
+[2.064s] -- Installing: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/package.dsv
+[2.064s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/ament_index/resource_index/packages/arm_control
+[2.064s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/cmake/arm_controlConfig.cmake
+[2.064s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/cmake/arm_controlConfig-version.cmake
+[2.064s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/package.xml
+[2.065s] Invoked command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control

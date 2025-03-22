@@ -1,5 +1,6 @@
 file(REMOVE_RECURSE
   "CMakeFiles/arm_constyle.dir/src/arm_constyle.cpp.o"
+  "CMakeFiles/arm_constyle.dir/src/arm_constyle.cpp.o.d"
   "arm_constyle"
   "arm_constyle.pdb"
 )

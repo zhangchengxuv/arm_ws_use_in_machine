@@ -1,0 +1,17 @@
+[01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/test_1.cpp:[m[K In member function ‘[01m[Kvoid Mynode::init_subscriber()[m[K’:
+[01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/test_1.cpp:172:13:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kshared_ptr<[01;32m[Krclcpp::CallbackGroup[m[K>[m[K’ to ‘[01m[Kshared_ptr<[01;32m[Krclcpp::message_memory_strategy::MessageMemoryStrategy<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> >[m[K>[m[K’
+  172 |             [01;31m[Ksub_callback_group_[m[K            // 指定订阅回调组
+      |             [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+      |             [01;31m[K|[m[K
+      |             [01;31m[Kshared_ptr<rclcpp::CallbackGroup>[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1321[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/test_1.cpp:98[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:97:46:[m[K [01;36m[Knote: [m[K  initializing argument 5 of ‘[01m[Kstd::shared_ptr<ROSMessageT> rclcpp::Node::create_subscription(const string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr) [with MessageT = std_msgs::msg::String_<std::allocator<void> >; CallbackT = Mynode::init_subscriber()::<lambda(std_msgs::msg::String_<std::allocator<void> >::SharedPtr)>; AllocatorT = std::allocator<void>; SubscriptionT = rclcpp::Subscription<std_msgs::msg::String_<std::allocator<void> > >; MessageMemoryStrategyT = rclcpp::message_memory_strategy::MessageMemoryStrategy<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> >; std::string = std::__cxx11::basic_string<char>; typename MessageMemoryStrategyT::SharedPtr = std::shared_ptr<rclcpp::message_memory_strategy::MessageMemoryStrategy<std_msgs::msg::String_<std::allocator<void> >, std::allocator<void> > >][m[K’
+   97 |   [01;36m[Ktypename MessageMemoryStrategyT::SharedPtr msg_mem_strat[m[K)
+      |   [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/test_1.dir/build.make:76：CMakeFiles/test_1.dir/src/test_1.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:233：CMakeFiles/test_1.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

@@ -1,0 +1,73 @@
+[0.008s] Invoking command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12
+[0.027s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.112s] -- Found rclcpp: 16.0.11 (/opt/ros/humble/share/rclcpp/cmake)
+[0.132s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.134s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.137s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.144s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.151s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.172s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.173s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.253s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.285s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.294s] -- Found message_filters: 4.3.5 (/opt/ros/humble/share/message_filters/cmake)
+[0.295s] -- Found serial: 1.2.1 (/usr/local/share/serial/cmake)
+[0.344s] -- Configuring done
+[0.370s] -- Generating done
+[0.380s] -- Build files have been written to: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control
+[0.404s] [35m[1mConsolidate compiler generated dependencies of target arm_encoder[0m
+[0.404s] [35m[1mConsolidate compiler generated dependencies of target arm_adc[0m
+[0.404s] [35m[1mConsolidate compiler generated dependencies of target arm_joint[0m
+[0.404s] [35m[1mConsolidate compiler generated dependencies of target arm_kinematic[0m
+[0.404s] [35m[1mConsolidate compiler generated dependencies of target arm_constyle[0m
+[0.404s] [35m[1mConsolidate compiler generated dependencies of target arm_constyle3[0m
+[0.405s] [35m[1mConsolidate compiler generated dependencies of target test_1[0m
+[0.405s] [35m[1mConsolidate compiler generated dependencies of target nazzle_valves[0m
+[0.416s] [  5%] [32mBuilding CXX object CMakeFiles/arm_constyle2.dir/src/arm_constyle2.cpp.o[0m
+[0.424s] [ 50%] Built target arm_encoder
+[0.424s] [ 50%] Built target test_1
+[0.424s] [ 50%] Built target arm_joint
+[0.425s] [ 50%] Built target arm_adc
+[0.425s] [ 55%] [32m[1mLinking CXX executable nazzle_valves[0m
+[0.425s] [ 66%] Built target arm_kinematic
+[0.425s] [ 77%] Built target arm_constyle3
+[0.426s] [ 88%] Built target arm_constyle
+[0.655s] /usr/bin/ld: CMakeFiles/nazzle_valves.dir/src/nazzle_valves.cpp.o: in function `main':
+[0.655s] nazzle_valves.cpp:(.text+0x1e1): undefined reference to `VCI_CloseDevice'
+[0.655s] /usr/bin/ld: CMakeFiles/nazzle_valves.dir/src/nazzle_valves.cpp.o: in function `Init_Can()':
+[0.655s] nazzle_valves.cpp:(.text+0x2dc): undefined reference to `VCI_OpenDevice'
+[0.655s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x35d): undefined reference to `VCI_ReadBoardInfo'
+[0.655s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x3a7): undefined reference to `VCI_CloseDevice'
+[0.655s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x3fc): undefined reference to `VCI_InitCAN'
+[0.655s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x446): undefined reference to `VCI_CloseDevice'
+[0.655s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x463): undefined reference to `VCI_StartCAN'
+[0.655s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x4ad): undefined reference to `VCI_CloseDevice'
+[0.656s] /usr/bin/ld: CMakeFiles/nazzle_valves.dir/src/nazzle_valves.cpp.o: in function `SendData(_VCI_CAN_OBJ&, int, unsigned char const*, int)':
+[0.656s] nazzle_valves.cpp:(.text+0x54c): undefined reference to `VCI_Transmit'
+[0.698s] collect2: error: ld returned 1 exit status
+[0.700s] gmake[2]: *** [CMakeFiles/nazzle_valves.dir/build.make:159：nazzle_valves] 错误 1
+[0.700s] gmake[1]: *** [CMakeFiles/Makefile2:361：CMakeFiles/nazzle_valves.dir/all] 错误 2
+[0.700s] gmake[1]: *** 正在等待未完成的任务....
+[2.095s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_constyle2.cpp:[m[K In constructor ‘[01m[KArm_Control::Arm_Control()[m[K’:
+[2.095s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_constyle2.cpp:38:1:[m[K [01;31m[Kerror: [m[Kversion control conflict marker in file
+[2.095s]    38 | [01;31m[K<<<<<<<[m[K HEAD
+[2.095s]       | [01;31m[K^~~~~~~[m[K
+[2.098s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_constyle2.cpp:50:1:[m[K [01;31m[Kerror: [m[Kversion control conflict marker in file
+[2.098s]    50 | [01;31m[K=======[m[K
+[2.098s]       | [01;31m[K^~~~~~~[m[K
+[2.098s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_constyle2.cpp:51:3:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>>[m[K’ token
+[2.098s]    51 | >>[01;31m[K>>[m[K>>> 487c7eba95ddf64a0bda4967cd7fa0a9d5c44bcc
+[2.098s]       |   [01;31m[K^~[m[K
+[2.098s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_constyle2.cpp:51:5:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>>[m[K’ token
+[2.098s]    51 | >>>>[01;31m[K>>[m[K> 487c7eba95ddf64a0bda4967cd7fa0a9d5c44bcc
+[2.098s]       |     [01;31m[K^~[m[K
+[2.098s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_constyle2.cpp:51:7:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[2.098s]    51 | >>>>>>[01;31m[K>[m[K 487c7eba95ddf64a0bda4967cd7fa0a9d5c44bcc
+[2.098s]       |       [01;31m[K^[m[K
+[2.098s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_constyle2.cpp:51:9:[m[K [01;31m[Kerror: [m[Kunable to find numeric literal operator ‘[01m[Koperator""c7eba95ddf64a0bda4967cd7fa0a9d5c44bcc[m[K’
+[2.098s]    51 | >>>>>>> [01;31m[K487c7eba95ddf64a0bda4967cd7fa0a9d5c44bcc[m[K
+[2.098s]       |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.229s] gmake[2]: *** [CMakeFiles/arm_constyle2.dir/build.make:76：CMakeFiles/arm_constyle2.dir/src/arm_constyle2.cpp.o] 错误 1
+[4.229s] gmake[1]: *** [CMakeFiles/Makefile2:309：CMakeFiles/arm_constyle2.dir/all] 错误 2
+[4.229s] gmake: *** [Makefile:146：all] 错误 2
+[4.231s] Invoked command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12

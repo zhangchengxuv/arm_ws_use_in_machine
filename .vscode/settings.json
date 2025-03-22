@@ -76,7 +76,9 @@
         "typeindex": "cpp",
         "typeinfo": "cpp",
         "variant": "cpp",
-        "ranges": "cpp"
+        "ranges": "cpp",
+        "*.ipp": "cpp",
+        "*.inc": "cpp"
     },
     "cmake.sourceDirectory": "/home/zhangchenxu/Documents/00_Project/Arm_ws/src/arm_control"
 }

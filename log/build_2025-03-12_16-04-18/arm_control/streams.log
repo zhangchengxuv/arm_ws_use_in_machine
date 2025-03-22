@@ -1,0 +1,31 @@
+[0.008s] Invoking command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12
+[0.045s] [35m[1mConsolidate compiler generated dependencies of target arm_constyle2[0m
+[0.059s] [ 11%] Built target arm_joint
+[0.059s] [ 22%] Built target arm_kinematic
+[0.059s] [ 44%] Built target arm_encoder
+[0.059s] [ 44%] Built target test_1
+[0.059s] [ 50%] [32m[1mLinking CXX executable nazzle_valves[0m
+[0.060s] [ 61%] Built target arm_constyle3
+[0.060s] [ 72%] Built target arm_adc
+[0.061s] [ 83%] Built target arm_constyle
+[0.063s] [ 88%] [32mBuilding CXX object CMakeFiles/arm_constyle2.dir/src/arm_constyle2.cpp.o[0m
+[0.239s] /usr/bin/ld: CMakeFiles/nazzle_valves.dir/src/nazzle_valves.cpp.o: in function `main':
+[0.239s] nazzle_valves.cpp:(.text+0x1e1): undefined reference to `VCI_CloseDevice'
+[0.239s] /usr/bin/ld: CMakeFiles/nazzle_valves.dir/src/nazzle_valves.cpp.o: in function `Init_Can()':
+[0.239s] nazzle_valves.cpp:(.text+0x2dc): undefined reference to `VCI_OpenDevice'
+[0.239s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x35d): undefined reference to `VCI_ReadBoardInfo'
+[0.240s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x3a7): undefined reference to `VCI_CloseDevice'
+[0.240s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x3fc): undefined reference to `VCI_InitCAN'
+[0.240s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x446): undefined reference to `VCI_CloseDevice'
+[0.240s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x463): undefined reference to `VCI_StartCAN'
+[0.240s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x4ad): undefined reference to `VCI_CloseDevice'
+[0.241s] /usr/bin/ld: CMakeFiles/nazzle_valves.dir/src/nazzle_valves.cpp.o: in function `SendData(_VCI_CAN_OBJ&, int, unsigned char const*, int)':
+[0.241s] nazzle_valves.cpp:(.text+0x54c): undefined reference to `VCI_Transmit'
+[0.282s] collect2: error: ld returned 1 exit status
+[0.284s] gmake[2]: *** [CMakeFiles/nazzle_valves.dir/build.make:159：nazzle_valves] 错误 1
+[0.284s] gmake[1]: *** [CMakeFiles/Makefile2:361：CMakeFiles/nazzle_valves.dir/all] 错误 2
+[0.284s] gmake[1]: *** 正在等待未完成的任务....
+[8.852s] [ 94%] [32m[1mLinking CXX executable arm_constyle2[0m
+[9.248s] [ 94%] Built target arm_constyle2
+[9.249s] gmake: *** [Makefile:146：all] 错误 2
+[9.251s] Invoked command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12

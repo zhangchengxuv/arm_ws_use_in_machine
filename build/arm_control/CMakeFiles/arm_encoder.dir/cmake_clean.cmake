@@ -1,5 +1,6 @@
 file(REMOVE_RECURSE
   "CMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o"
+  "CMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o.d"
   "arm_encoder"
   "arm_encoder.pdb"
 )

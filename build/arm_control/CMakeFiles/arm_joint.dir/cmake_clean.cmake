@@ -1,5 +1,6 @@
 file(REMOVE_RECURSE
   "CMakeFiles/arm_joint.dir/src/arm_joint.cpp.o"
+  "CMakeFiles/arm_joint.dir/src/arm_joint.cpp.o.d"
   "arm_joint"
   "arm_joint.pdb"
 )

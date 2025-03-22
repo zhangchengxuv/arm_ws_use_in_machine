@@ -1,0 +1,27 @@
+[35m[1mConsolidate compiler generated dependencies of target nazzle_valves[0m
+[35m[1mConsolidate compiler generated dependencies of target big_valves[0m
+[ 10%] Built target arm_joint
+[ 20%] Built target test_1
+[ 30%] Built target arm_encoder
+[ 40%] Built target arm_constyle
+[ 50%] Built target arm_adc
+[ 60%] Built target arm_kinematic
+[ 70%] Built target arm_constyle2
+[ 80%] Built target arm_constyle3
+[ 90%] Built target nazzle_valves
+[ 95%] [32mBuilding CXX object CMakeFiles/big_valves.dir/src/big_valves.cpp.o[0m
+[100%] [32m[1mLinking CXX executable big_valves[0m
+/usr/bin/ld: CMakeFiles/big_valves.dir/src/big_valves.cpp.o: in function `main':
+big_valves.cpp:(.text+0x134): undefined reference to `serial::Serial::setPort(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+/usr/bin/ld: big_valves.cpp:(.text+0x163): undefined reference to `serial::Serial::setBaudrate(unsigned int)'
+/usr/bin/ld: big_valves.cpp:(.text+0x190): undefined reference to `serial::Serial::setTimeout(serial::Timeout&)'
+/usr/bin/ld: big_valves.cpp:(.text+0x19f): undefined reference to `serial::Serial::open()'
+/usr/bin/ld: big_valves.cpp:(.text+0x1ae): undefined reference to `serial::Serial::isOpen() const'
+/usr/bin/ld: big_valves.cpp:(.text+0x2cd): undefined reference to `serial::Serial::close()'
+/usr/bin/ld: CMakeFiles/big_valves.dir/src/big_valves.cpp.o: in function `__static_initialization_and_destruction_0(int, int)':
+big_valves.cpp:(.text+0x531): undefined reference to `serial::Serial::Serial(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned int, serial::Timeout, serial::bytesize_t, serial::parity_t, serial::stopbits_t, serial::flowcontrol_t)'
+/usr/bin/ld: big_valves.cpp:(.text+0x568): undefined reference to `serial::Serial::~Serial()'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/big_valves.dir/build.make:159：big_valves] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:389：CMakeFiles/big_valves.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

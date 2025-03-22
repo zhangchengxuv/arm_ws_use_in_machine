@@ -1,0 +1,58 @@
+[0.008s] Invoking command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12
+[0.042s] [35m[1mConsolidate compiler generated dependencies of target arm_adc[0m
+[0.042s] [35m[1mConsolidate compiler generated dependencies of target arm_constyle[0m
+[0.042s] [35m[1mConsolidate compiler generated dependencies of target arm_kinematic[0m
+[0.042s] [35m[1mConsolidate compiler generated dependencies of target arm_joint[0m
+[0.043s] [35m[1mConsolidate compiler generated dependencies of target arm_encoder[0m
+[0.043s] [35m[1mConsolidate compiler generated dependencies of target test_1[0m
+[0.043s] [35m[1mConsolidate compiler generated dependencies of target arm_constyle2[0m
+[0.044s] [35m[1mConsolidate compiler generated dependencies of target arm_constyle3[0m
+[0.044s] [35m[1mConsolidate compiler generated dependencies of target nazzle_valves[0m
+[0.061s] [ 27%] Built target arm_adc
+[0.061s] [ 33%] Built target test_1
+[0.061s] [ 33%] Built target arm_kinematic
+[0.061s] [ 44%] Built target arm_constyle
+[0.061s] [ 55%] Built target arm_joint
+[0.062s] [ 66%] Built target arm_encoder
+[0.062s] [ 72%] [32mBuilding CXX object CMakeFiles/arm_constyle2.dir/src/arm_constyle2.cpp.o[0m
+[0.062s] [ 83%] Built target arm_constyle3
+[0.063s] [ 88%] [32m[1mLinking CXX executable nazzle_valves[0m
+[0.247s] /usr/bin/ld: CMakeFiles/nazzle_valves.dir/src/nazzle_valves.cpp.o: in function `main':
+[0.247s] nazzle_valves.cpp:(.text+0x1e1): undefined reference to `VCI_CloseDevice'
+[0.248s] /usr/bin/ld: CMakeFiles/nazzle_valves.dir/src/nazzle_valves.cpp.o: in function `Init_Can()':
+[0.248s] nazzle_valves.cpp:(.text+0x2dc): undefined reference to `VCI_OpenDevice'
+[0.248s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x35d): undefined reference to `VCI_ReadBoardInfo'
+[0.248s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x3a7): undefined reference to `VCI_CloseDevice'
+[0.248s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x3fc): undefined reference to `VCI_InitCAN'
+[0.248s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x446): undefined reference to `VCI_CloseDevice'
+[0.248s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x463): undefined reference to `VCI_StartCAN'
+[0.248s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x4ad): undefined reference to `VCI_CloseDevice'
+[0.249s] /usr/bin/ld: CMakeFiles/nazzle_valves.dir/src/nazzle_valves.cpp.o: in function `SendData(_VCI_CAN_OBJ&, int, unsigned char const*, int)':
+[0.249s] nazzle_valves.cpp:(.text+0x54c): undefined reference to `VCI_Transmit'
+[0.282s] collect2: error: ld returned 1 exit status
+[0.283s] gmake[2]: *** [CMakeFiles/nazzle_valves.dir/build.make:159：nazzle_valves] 错误 1
+[0.283s] gmake[1]: *** [CMakeFiles/Makefile2:361：CMakeFiles/nazzle_valves.dir/all] 错误 2
+[0.283s] gmake[1]: *** 正在等待未完成的任务....
+[1.668s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_constyle2.cpp:[m[K In constructor ‘[01m[KArm_Control::Arm_Control()[m[K’:
+[1.668s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_constyle2.cpp:38:1:[m[K [01;31m[Kerror: [m[Kversion control conflict marker in file
+[1.668s]    38 | [01;31m[K<<<<<<<[m[K HEAD
+[1.668s]       | [01;31m[K^~~~~~~[m[K
+[1.670s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_constyle2.cpp:50:1:[m[K [01;31m[Kerror: [m[Kversion control conflict marker in file
+[1.670s]    50 | [01;31m[K=======[m[K
+[1.671s]       | [01;31m[K^~~~~~~[m[K
+[1.671s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_constyle2.cpp:51:3:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>>[m[K’ token
+[1.671s]    51 | >>[01;31m[K>>[m[K>>> 487c7eba95ddf64a0bda4967cd7fa0a9d5c44bcc
+[1.671s]       |   [01;31m[K^~[m[K
+[1.671s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_constyle2.cpp:51:5:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>>[m[K’ token
+[1.671s]    51 | >>>>[01;31m[K>>[m[K> 487c7eba95ddf64a0bda4967cd7fa0a9d5c44bcc
+[1.671s]       |     [01;31m[K^~[m[K
+[1.671s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_constyle2.cpp:51:7:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[1.671s]    51 | >>>>>>[01;31m[K>[m[K 487c7eba95ddf64a0bda4967cd7fa0a9d5c44bcc
+[1.671s]       |       [01;31m[K^[m[K
+[1.671s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_constyle2.cpp:51:9:[m[K [01;31m[Kerror: [m[Kunable to find numeric literal operator ‘[01m[Koperator""c7eba95ddf64a0bda4967cd7fa0a9d5c44bcc[m[K’
+[1.671s]    51 | >>>>>>> [01;31m[K487c7eba95ddf64a0bda4967cd7fa0a9d5c44bcc[m[K
+[1.671s]       |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[3.802s] gmake[2]: *** [CMakeFiles/arm_constyle2.dir/build.make:76：CMakeFiles/arm_constyle2.dir/src/arm_constyle2.cpp.o] 错误 1
+[3.802s] gmake[1]: *** [CMakeFiles/Makefile2:309：CMakeFiles/arm_constyle2.dir/all] 错误 2
+[3.802s] gmake: *** [Makefile:146：all] 错误 2
+[3.804s] Invoked command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12

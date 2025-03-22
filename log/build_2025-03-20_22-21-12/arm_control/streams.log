@@ -1,0 +1,74 @@
+[0.008s] Invoking command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12
+[0.061s] [ 13%] Built target arm_adc
+[0.061s] [ 18%] [32mBuilding CXX object CMakeFiles/arm_kinematic_v2.dir/src/arm_kinematic_v2.cpp.o[0m
+[0.061s] [ 22%] Built target arm_encoder
+[0.061s] [ 31%] Built target arm_kinematic
+[0.061s] [ 40%] Built target arm_constyle
+[0.061s] [ 50%] Built target arm_joint
+[0.061s] [ 59%] Built target test_1
+[0.063s] [ 68%] Built target arm_constyle3
+[0.063s] [ 77%] Built target big_valves
+[0.065s] [ 86%] Built target nazzle_valves
+[0.070s] [ 95%] Built target arm_constyle2
+[1.613s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:[m[K In constructor ‘[01m[KArm_ik::Arm_ik()[m[K’:
+[1.613s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:126:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kx_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.613s]   126 |         float [01;35m[Kx_data[m[K = 0.0;
+[1.613s]       |               [01;35m[K^~~~~~[m[K
+[1.613s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:127:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ky_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.613s]   127 |         float [01;35m[Ky_data[m[K = 0.0;
+[1.613s]       |               [01;35m[K^~~~~~[m[K
+[1.613s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:128:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kz_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.613s]   128 |         float [01;35m[Kz_data[m[K = 0.0;
+[1.613s]       |               [01;35m[K^~~~~~[m[K
+[1.613s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:129:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj1_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.614s]   129 |         float [01;35m[Kj1_data[m[K = 0.0;
+[1.614s]       |               [01;35m[K^~~~~~~[m[K
+[1.614s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:130:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj2_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.614s]   130 |         float [01;35m[Kj2_data[m[K = 0.0;
+[1.614s]       |               [01;35m[K^~~~~~~[m[K
+[1.614s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:131:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj3_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.614s]   131 |         float [01;35m[Kj3_data[m[K = 0.0;
+[1.614s]       |               [01;35m[K^~~~~~~[m[K
+[1.616s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:[m[K In member function ‘[01m[Kvoid Arm_ik::calculate_FK()[m[K’:
+[1.616s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:249:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint1_j[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[1.616s]   249 |         auto [01;35m[Kjoint1_j[m[K = std_msgs::msg::Float64();
+[1.616s]       |              [01;35m[K^~~~~~~~[m[K
+[1.616s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:250:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint2_j[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[1.616s]   250 |         auto [01;35m[Kjoint2_j[m[K = std_msgs::msg::Float64();
+[1.616s]       |              [01;35m[K^~~~~~~~[m[K
+[1.616s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:251:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint3_j[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[1.616s]   251 |         auto [01;35m[Kjoint3_j[m[K = std_msgs::msg::Float64();
+[1.616s]       |              [01;35m[K^~~~~~~~[m[K
+[6.808s] [100%] [32m[1mLinking CXX executable arm_kinematic_v2[0m
+[7.111s] [100%] Built target arm_kinematic_v2
+[7.121s] Invoked command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12
+[7.129s] Invoking command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control
+[7.135s] -- Install configuration: ""
+[7.135s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_joint
+[7.135s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_adc
+[7.136s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_encoder
+[7.136s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/test_1
+[7.136s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_kinematic
+[7.136s] -- Installing: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_kinematic_v2
+[7.142s] -- Set runtime path of "/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_kinematic_v2" to ""
+[7.142s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_constyle
+[7.142s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_constyle2
+[7.142s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_constyle3
+[7.143s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/nazzle_valves
+[7.143s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/big_valves
+[7.143s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/ament_index/resource_index/package_run_dependencies/arm_control
+[7.143s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/ament_index/resource_index/parent_prefix_path/arm_control
+[7.143s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/environment/ament_prefix_path.sh
+[7.143s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/environment/ament_prefix_path.dsv
+[7.143s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/environment/path.sh
+[7.143s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/environment/path.dsv
+[7.143s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/local_setup.bash
+[7.143s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/local_setup.sh
+[7.144s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/local_setup.zsh
+[7.144s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/local_setup.dsv
+[7.144s] -- Installing: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/package.dsv
+[7.144s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/ament_index/resource_index/packages/arm_control
+[7.144s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/cmake/arm_controlConfig.cmake
+[7.144s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/cmake/arm_controlConfig-version.cmake
+[7.144s] -- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/package.xml
+[7.145s] Invoked command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control

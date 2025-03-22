@@ -178,11 +178,7 @@ private:
         // SendData(send_joint_v, joint_id, joint2_f, 4);
         // SendData(can0_socket, ext_id, true, joint2_f, 4);
       }
-<<<<<<< HEAD
       else if (joint2gp - joint2p < -5)
-=======
-      else if (joint2gp - joint2p < -3)
->>>>>>> 487c7eba95ddf64a0bda4967cd7fa0a9d5c44bcc
       {
         // 下降
         RCLCPP_INFO(this->get_logger(), "下降");

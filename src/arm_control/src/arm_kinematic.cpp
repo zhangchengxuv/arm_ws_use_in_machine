@@ -8,14 +8,14 @@
 using namespace std;
 
 // 三条臂的长度
-float d = 1247, l1 = 1740, l2 = 2340;
+float d = 1247, l1 = 1461.35, l2 = 2340;
 // 运动学中的关节角
 float joint1, joint2, joint3;
 // 长度
 float len;
 float len2;
 // 实际斜臂高度
-float high2 = 1224.09;
+float high2 = 1190.1;
 // 正向运动学高度
 float high;
 // 大臂角度
@@ -229,9 +229,9 @@ public:
     void calculate_FK()
     {
         // ROS2发布正解数据定义
-        auto joint1_j = std_msgs::msg::Float64();
-        auto joint2_j = std_msgs::msg::Float64();
-        auto joint3_j = std_msgs::msg::Float64();
+        // auto joint1_j = std_msgs::msg::Float64();
+        // auto joint2_j = std_msgs::msg::Float64();
+        // auto joint3_j = std_msgs::msg::Float64();
         // 确保已经被赋值
         if (j1_updated && j2_updated && j3_updated)
         {

@@ -1,0 +1,178 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-d102ab116feee3ac7af7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "arm_control",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_adc::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_adc-0c8a535e5b87b88f2b27.json",
+					"name" : "arm_adc",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_constyle::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_constyle-082a35a7563d8805f538.json",
+					"name" : "arm_constyle",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_constyle2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_constyle2-c8551d799667a19f3e0d.json",
+					"name" : "arm_constyle2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_constyle3::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_constyle3-3e7fe1f37c3bd417e491.json",
+					"name" : "arm_constyle3",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_constyle4::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_constyle4-efa6db11cd6b07167d4c.json",
+					"name" : "arm_constyle4",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_control_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_control_uninstall-431cae493ce19a291b49.json",
+					"name" : "arm_control_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_encoder::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_encoder-3f3d7589340c021fa071.json",
+					"name" : "arm_encoder",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_joint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_joint-a24ca4a35628e7d8715e.json",
+					"name" : "arm_joint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_kinematic::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_kinematic-f9f778b935a7d6985b81.json",
+					"name" : "arm_kinematic",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "arm_kinematic_v2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-arm_kinematic_v2-3a31ac689284b093c37d.json",
+					"name" : "arm_kinematic_v2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "big_valves::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-big_valves-31bd2f36e2b38fa8301b.json",
+					"name" : "big_valves",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "nazzle_valves::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-nazzle_valves-ba2dedc69fd0a5bc3551.json",
+					"name" : "nazzle_valves",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_1-84dc836807839e09839b.json",
+					"name" : "test_1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-3c1efc8a4588937cb8bb.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control",
+		"source" : "/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

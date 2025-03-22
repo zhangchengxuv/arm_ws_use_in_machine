@@ -1,0 +1,113 @@
+[0.007s] Invoking command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control -DCMAKE_INSTALL_PREFIX=/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control
+[0.084s] -- The C compiler identification is GNU 11.4.0
+[0.130s] -- The CXX compiler identification is GNU 11.4.0
+[0.139s] -- Detecting C compiler ABI info
+[0.191s] -- Detecting C compiler ABI info - done
+[0.195s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.196s] -- Detecting C compile features
+[0.196s] -- Detecting C compile features - done
+[0.199s] -- Detecting CXX compiler ABI info
+[0.258s] -- Detecting CXX compiler ABI info - done
+[0.263s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.263s] -- Detecting CXX compile features
+[0.263s] -- Detecting CXX compile features - done
+[0.272s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.377s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.460s] -- Found rclcpp: 16.0.11 (/opt/ros/humble/share/rclcpp/cmake)
+[0.511s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.517s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.528s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.543s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.559s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.607s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.610s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.696s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.718s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.752s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.763s] -- Looking for pthread.h
+[0.818s] -- Looking for pthread.h - found
+[0.818s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.875s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.875s] -- Found Threads: TRUE  
+[0.929s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.944s] -- Found message_filters: 4.3.5 (/opt/ros/humble/share/message_filters/cmake)
+[0.950s] -- Found serial: 1.2.1 (/usr/local/share/serial/cmake)
+[1.008s] -- Configuring done
+[1.037s] -- Generating done
+[1.045s] -- Build files have been written to: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control
+[1.052s] Invoked command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control -DCMAKE_INSTALL_PREFIX=/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control
+[1.053s] Invoking command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12
+[1.094s] [  5%] [32mBuilding CXX object CMakeFiles/arm_kinematic.dir/src/arm_kinematic.cpp.o[0m
+[1.094s] [ 11%] [32mBuilding CXX object CMakeFiles/arm_joint.dir/src/arm_joint.cpp.o[0m
+[1.095s] [ 16%] [32mBuilding CXX object CMakeFiles/arm_constyle2.dir/src/arm_constyle2.cpp.o[0m
+[1.095s] [ 22%] [32mBuilding CXX object CMakeFiles/arm_constyle3.dir/src/arm_constyle3.cpp.o[0m
+[1.095s] [ 27%] [32mBuilding CXX object CMakeFiles/arm_adc.dir/src/arm_adc.cpp.o[0m
+[1.095s] [ 38%] [32mBuilding CXX object CMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o[0m
+[1.095s] [ 38%] [32mBuilding CXX object CMakeFiles/test_1.dir/src/test_1.cpp.o[0m
+[1.096s] [ 44%] [32mBuilding CXX object CMakeFiles/arm_constyle.dir/src/arm_constyle.cpp.o[0m
+[1.096s] [ 50%] [32mBuilding CXX object CMakeFiles/nazzle_valves.dir/src/nazzle_valves.cpp.o[0m
+[1.312s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/nazzle_valves.cpp:4:10:[m[K [01;31m[Kfatal error: [m[Kconfig.h: 没有那个文件或目录
+[1.312s]     4 | #include [01;31m[K"config.h"[m[K
+[1.312s]       |          [01;31m[K^~~~~~~~~~[m[K
+[1.312s] compilation terminated.
+[1.316s] gmake[2]: *** [CMakeFiles/nazzle_valves.dir/build.make:76：CMakeFiles/nazzle_valves.dir/src/nazzle_valves.cpp.o] 错误 1
+[1.316s] gmake[1]: *** [CMakeFiles/Makefile2:361：CMakeFiles/nazzle_valves.dir/all] 错误 2
+[1.316s] gmake[1]: *** 正在等待未完成的任务....
+[1.323s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_constyle2.cpp:4:10:[m[K [01;31m[Kfatal error: [m[Kgeometry_msgs/msg/point.hpp: 没有那个文件或目录
+[1.323s]     4 | #include [01;31m[K<geometry_msgs/msg/point.hpp>[m[K
+[1.323s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.323s] compilation terminated.
+[1.326s] gmake[2]: *** [CMakeFiles/arm_constyle2.dir/build.make:76：CMakeFiles/arm_constyle2.dir/src/arm_constyle2.cpp.o] 错误 1
+[1.326s] gmake[1]: *** [CMakeFiles/Makefile2:309：CMakeFiles/arm_constyle2.dir/all] 错误 2
+[2.879s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_adc.cpp:[m[K In member function ‘[01m[Kvoid Arm_Adc::on_timer()[m[K’:
+[2.879s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_adc.cpp:60:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KdecimalValue[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[2.880s]    60 |         int [01;35m[KdecimalValue[m[K = data_l1[0] * 256 + data_l1[1]; // 将高位和低位组合成十进制值
+[2.880s]       |             [01;35m[K^~~~~~~~~~~~[m[K
+[2.880s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_adc.cpp:74:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KdecimalValue_2[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[2.880s]    74 |         int [01;35m[KdecimalValue_2[m[K = data_l2[0] * 256 + data_l2[1]; // 将高位和低位组合成十进制值
+[2.880s]       |             [01;35m[K^~~~~~~~~~~~~~[m[K
+[3.429s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:[m[K In constructor ‘[01m[KArm_ik::Arm_ik()[m[K’:
+[3.430s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:119:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kx_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[3.430s]   119 |         float [01;35m[Kx_data[m[K = 0.0;
+[3.430s]       |               [01;35m[K^~~~~~[m[K
+[3.430s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:120:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ky_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[3.430s]   120 |         float [01;35m[Ky_data[m[K = 0.0;
+[3.430s]       |               [01;35m[K^~~~~~[m[K
+[3.430s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:121:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kz_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[3.430s]   121 |         float [01;35m[Kz_data[m[K = 0.0;
+[3.430s]       |               [01;35m[K^~~~~~[m[K
+[3.430s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:122:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj1_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[3.430s]   122 |         float [01;35m[Kj1_data[m[K = 0.0;
+[3.430s]       |               [01;35m[K^~~~~~~[m[K
+[3.430s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:123:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj2_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[3.430s]   123 |         float [01;35m[Kj2_data[m[K = 0.0;
+[3.430s]       |               [01;35m[K^~~~~~~[m[K
+[3.430s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:124:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj3_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[3.430s]   124 |         float [01;35m[Kj3_data[m[K = 0.0;
+[3.430s]       |               [01;35m[K^~~~~~~[m[K
+[3.435s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:[m[K In member function ‘[01m[Kvoid Arm_ik::calculate_FK()[m[K’:
+[3.435s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:232:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint1_j[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[3.435s]   232 |         auto [01;35m[Kjoint1_j[m[K = std_msgs::msg::Float64();
+[3.435s]       |              [01;35m[K^~~~~~~~[m[K
+[3.435s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:233:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint2_j[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[3.435s]   233 |         auto [01;35m[Kjoint2_j[m[K = std_msgs::msg::Float64();
+[3.435s]       |              [01;35m[K^~~~~~~~[m[K
+[3.435s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic.cpp:234:14:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kjoint3_j[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[3.435s]   234 |         auto [01;35m[Kjoint3_j[m[K = std_msgs::msg::Float64();
+[3.435s]       |              [01;35m[K^~~~~~~~[m[K
+[4.305s] [ 55%] [32m[1mLinking CXX executable arm_adc[0m
+[4.538s] [ 55%] Built target arm_adc
+[4.925s] [ 61%] [32m[1mLinking CXX executable arm_constyle[0m
+[4.930s] [ 66%] [32m[1mLinking CXX executable arm_encoder[0m
+[5.057s] [ 66%] Built target arm_constyle
+[5.066s] [ 66%] Built target arm_encoder
+[5.286s] [ 72%] [32m[1mLinking CXX executable test_1[0m
+[5.415s] [ 72%] Built target test_1
+[9.302s] [ 77%] [32m[1mLinking CXX executable arm_joint[0m
+[9.367s] [ 83%] [32m[1mLinking CXX executable arm_kinematic[0m
+[9.644s] [ 83%] Built target arm_joint
+[9.695s] [ 83%] Built target arm_kinematic
+[11.397s] [ 88%] [32m[1mLinking CXX executable arm_constyle3[0m
+[11.802s] [ 88%] Built target arm_constyle3
+[11.803s] gmake: *** [Makefile:146：all] 错误 2
+[11.804s] Invoked command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12

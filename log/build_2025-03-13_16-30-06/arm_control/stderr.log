@@ -1,0 +1,12 @@
+[01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/big_valves.cpp:[m[K In constructor ‘[01m[KBig_Valves::Big_Valves()[m[K’:
+[01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/big_valves.cpp:16:92:[m[K [01;31m[Kerror: [m[K‘[01m[Kstd::std[m[K’ has not been declared
+   16 |                                                                                 this, std::[01;31m[Kstd[m[K::placeholders::_1));
+      |                                                                                            [01;31m[K^~~[m[K
+[01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/big_valves.cpp:[m[K In member function ‘[01m[Kvoid Big_Valves::valveCallback(std_msgs::msg::Int32)[m[K’:
+[01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/big_valves.cpp:22:51:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kstate_msg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   22 |     void valveCallback([01;35m[Kconst std_msgs::msg::Int32 state_msg[m[K)
+      |                        [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/big_valves.dir/build.make:76：CMakeFiles/big_valves.dir/src/big_valves.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:389：CMakeFiles/big_valves.dir/all] 错误 2
+gmake[1]: *** 正在等待未完成的任务....
+gmake: *** [Makefile:146：all] 错误 2

@@ -35,7 +35,6 @@ public:
         this->j1_sub = this->create_subscription<std_msgs::msg::Float64>("joint1_gp", 5, std::bind(&Arm_Control::j1_icb, this, std::placeholders::_1));
         this->j2_sub = this->create_subscription<std_msgs::msg::Float64>("joint2_gp", 5, std::bind(&Arm_Control::j2_icb, this, std::placeholders::_1));
         this->j3_sub = this->create_subscription<std_msgs::msg::Float64>("joint3_gp", 5, std::bind(&Arm_Control::j3_icb, this, std::placeholders::_1));
-<<<<<<< HEAD
         // 订阅传来的x y z坐标
         this->subscription_ = create_subscription<geometry_msgs::msg::Point>("point_topic", 10, std::bind(&Arm_Control::point_callback, this, std::placeholders::_1));
 
@@ -47,8 +46,6 @@ public:
         target_sequence_.emplace_back(-1807.0, 3130.0, 1283.0); // 第三个目标
         // 显示目标序列
         RCLCPP_INFO(this->get_logger(), "目标序列长度: %zu", target_sequence_.size());
-=======
->>>>>>> 487c7eba95ddf64a0bda4967cd7fa0a9d5c44bcc
 
         // 添加定时器（ms周期，按需调整）
         check_timer_ = this->create_wall_timer(std::chrono::milliseconds(100), std::bind(&Arm_Control::check_target_reached, this));

@@ -1,0 +1,11 @@
+[35m[1mConsolidate compiler generated dependencies of target test_1[0m
+[ 10%] Built target arm_joint
+[ 30%] Built target arm_adc
+[ 30%] Built target arm_constyle
+[ 40%] Built target arm_constyle2
+[ 50%] Built target arm_kinematic
+[ 60%] Built target nazzle_valves
+[ 70%] Built target arm_encoder
+[ 80%] Built target big_valves
+[ 90%] Built target arm_constyle3
+[ 95%] [32mBuilding CXX object CMakeFiles/test_1.dir/src/test_1.cpp.o[0m

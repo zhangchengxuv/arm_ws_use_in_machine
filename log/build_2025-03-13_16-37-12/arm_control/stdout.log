@@ -1,0 +1,13 @@
+[35m[1mConsolidate compiler generated dependencies of target nazzle_valves[0m
+[35m[1mConsolidate compiler generated dependencies of target big_valves[0m
+[ 10%] Built target arm_joint
+[ 20%] Built target test_1
+[ 30%] Built target arm_encoder
+[ 40%] Built target arm_constyle
+[ 50%] Built target arm_adc
+[ 60%] Built target arm_kinematic
+[ 70%] Built target arm_constyle2
+[ 80%] Built target arm_constyle3
+[ 90%] Built target nazzle_valves
+[ 95%] [32mBuilding CXX object CMakeFiles/big_valves.dir/src/big_valves.cpp.o[0m
+[100%] [32m[1mLinking CXX executable big_valves[0m

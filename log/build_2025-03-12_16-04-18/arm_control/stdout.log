@@ -1,0 +1,12 @@
+[35m[1mConsolidate compiler generated dependencies of target arm_constyle2[0m
+[ 11%] Built target arm_joint
+[ 22%] Built target arm_kinematic
+[ 44%] Built target arm_encoder
+[ 44%] Built target test_1
+[ 50%] [32m[1mLinking CXX executable nazzle_valves[0m
+[ 61%] Built target arm_constyle3
+[ 72%] Built target arm_adc
+[ 83%] Built target arm_constyle
+[ 88%] [32mBuilding CXX object CMakeFiles/arm_constyle2.dir/src/arm_constyle2.cpp.o[0m
+[ 94%] [32m[1mLinking CXX executable arm_constyle2[0m
+[ 94%] Built target arm_constyle2

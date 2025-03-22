@@ -1,0 +1,18 @@
+[35m[1mConsolidate compiler generated dependencies of target arm_adc[0m
+[35m[1mConsolidate compiler generated dependencies of target arm_constyle[0m
+[35m[1mConsolidate compiler generated dependencies of target arm_kinematic[0m
+[35m[1mConsolidate compiler generated dependencies of target arm_joint[0m
+[35m[1mConsolidate compiler generated dependencies of target arm_encoder[0m
+[35m[1mConsolidate compiler generated dependencies of target test_1[0m
+[35m[1mConsolidate compiler generated dependencies of target arm_constyle2[0m
+[35m[1mConsolidate compiler generated dependencies of target arm_constyle3[0m
+[35m[1mConsolidate compiler generated dependencies of target nazzle_valves[0m
+[ 27%] Built target arm_adc
+[ 33%] Built target test_1
+[ 33%] Built target arm_kinematic
+[ 44%] Built target arm_constyle
+[ 55%] Built target arm_joint
+[ 66%] Built target arm_encoder
+[ 72%] [32mBuilding CXX object CMakeFiles/arm_constyle2.dir/src/arm_constyle2.cpp.o[0m
+[ 83%] Built target arm_constyle3
+[ 88%] [32m[1mLinking CXX executable nazzle_valves[0m

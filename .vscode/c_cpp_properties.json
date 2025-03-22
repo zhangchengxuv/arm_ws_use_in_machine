@@ -6,11 +6,9 @@
                 "limitSymbolsToIncludedHeaders": false
             },
             "includePath": [
-                "/opt/ros/foxy/include/**",
+                "/opt/ros/humble/include/**",
                 "${workspaceFolder}/src/arm_control/include/arm_control",
-                "/usr/include/eigen3",
-                "/opt/ros/foxy/include/std_msgs",
-                "/opt/ros/foxy/include"
+                "/usr/include/eigen3"
             ],
             "name": "ROS",
             "intelliSenseMode": "gcc-x64",

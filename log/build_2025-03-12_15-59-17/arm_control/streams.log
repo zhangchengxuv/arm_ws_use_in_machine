@@ -1,0 +1,60 @@
+[0.008s] Invoking command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12
+[0.027s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.109s] -- Found rclcpp: 16.0.11 (/opt/ros/humble/share/rclcpp/cmake)
+[0.129s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.131s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.134s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.140s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.148s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.169s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.170s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.250s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.281s] -- Found geometry_msgs: 4.2.4 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.288s] -- Found message_filters: 4.3.5 (/opt/ros/humble/share/message_filters/cmake)
+[0.290s] -- Found serial: 1.2.1 (/usr/local/share/serial/cmake)
+[0.337s] -- Configuring done
+[0.362s] -- Generating done
+[0.371s] -- Build files have been written to: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control
+[0.395s] [35m[1mConsolidate compiler generated dependencies of target arm_encoder[0m
+[0.395s] [35m[1mConsolidate compiler generated dependencies of target arm_adc[0m
+[0.396s] [35m[1mConsolidate compiler generated dependencies of target arm_joint[0m
+[0.396s] [35m[1mConsolidate compiler generated dependencies of target test_1[0m
+[0.396s] [35m[1mConsolidate compiler generated dependencies of target arm_kinematic[0m
+[0.396s] [35m[1mConsolidate compiler generated dependencies of target arm_constyle3[0m
+[0.396s] [35m[1mConsolidate compiler generated dependencies of target arm_constyle[0m
+[0.406s] [ 11%] [32mBuilding CXX object CMakeFiles/nazzle_valves.dir/src/nazzle_valves.cpp.o[0m
+[0.407s] [ 11%] [32mBuilding CXX object CMakeFiles/arm_constyle2.dir/src/arm_constyle2.cpp.o[0m
+[0.414s] [ 16%] [32mBuilding CXX object CMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.o[0m
+[0.415s] [ 33%] Built target arm_adc
+[0.415s] [ 38%] Built target arm_joint
+[0.415s] [ 50%] Built target arm_kinematic
+[0.415s] [ 61%] Built target test_1
+[0.416s] [ 72%] Built target arm_constyle
+[0.417s] [ 83%] Built target arm_constyle3
+[0.583s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_constyle2.cpp:4:10:[m[K [01;31m[Kfatal error: [m[Kgeometry_msgs/msg/point.hpp: 没有那个文件或目录
+[0.583s]     4 | #include [01;31m[K<geometry_msgs/msg/point.hpp>[m[K
+[0.584s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[0.584s] compilation terminated.
+[0.588s] gmake[2]: *** [CMakeFiles/arm_constyle2.dir/build.make:76：CMakeFiles/arm_constyle2.dir/src/arm_constyle2.cpp.o] 错误 1
+[0.589s] gmake[1]: *** [CMakeFiles/Makefile2:309：CMakeFiles/arm_constyle2.dir/all] 错误 2
+[0.589s] gmake[1]: *** 正在等待未完成的任务....
+[3.181s] [ 88%] [32m[1mLinking CXX executable arm_encoder[0m
+[3.302s] [ 88%] Built target arm_encoder
+[5.682s] [ 94%] [32m[1mLinking CXX executable nazzle_valves[0m
+[5.867s] /usr/bin/ld: CMakeFiles/nazzle_valves.dir/src/nazzle_valves.cpp.o: in function `main':
+[5.867s] nazzle_valves.cpp:(.text+0x1e1): undefined reference to `VCI_CloseDevice'
+[5.868s] /usr/bin/ld: CMakeFiles/nazzle_valves.dir/src/nazzle_valves.cpp.o: in function `Init_Can()':
+[5.868s] nazzle_valves.cpp:(.text+0x2dc): undefined reference to `VCI_OpenDevice'
+[5.868s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x35d): undefined reference to `VCI_ReadBoardInfo'
+[5.868s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x3a7): undefined reference to `VCI_CloseDevice'
+[5.868s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x3fc): undefined reference to `VCI_InitCAN'
+[5.868s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x446): undefined reference to `VCI_CloseDevice'
+[5.868s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x463): undefined reference to `VCI_StartCAN'
+[5.868s] /usr/bin/ld: nazzle_valves.cpp:(.text+0x4ad): undefined reference to `VCI_CloseDevice'
+[5.869s] /usr/bin/ld: CMakeFiles/nazzle_valves.dir/src/nazzle_valves.cpp.o: in function `SendData(_VCI_CAN_OBJ&, int, unsigned char const*, int)':
+[5.869s] nazzle_valves.cpp:(.text+0x54c): undefined reference to `VCI_Transmit'
+[5.898s] collect2: error: ld returned 1 exit status
+[5.900s] gmake[2]: *** [CMakeFiles/nazzle_valves.dir/build.make:159：nazzle_valves] 错误 1
+[5.900s] gmake[1]: *** [CMakeFiles/Makefile2:361：CMakeFiles/nazzle_valves.dir/all] 错误 2
+[5.900s] gmake: *** [Makefile:146：all] 错误 2
+[5.902s] Invoked command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12

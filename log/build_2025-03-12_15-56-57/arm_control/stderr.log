@@ -1,0 +1,4 @@
+[0mCMake Error: The current CMakeCache.txt directory /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeCache.txt is different than the directory /home/demo/use/Arm_ws/build/arm_control where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt[0m
+[0mCMake Error: The source directory "/home/demo/use/Arm_ws/src/arm_control" does not exist.
+Specify --help for usage, or press the help button on the CMake GUI.[0m
+make: *** [Makefile:574：cmake_check_build_system] 错误 1

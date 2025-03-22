@@ -1,0 +1,89 @@
+[0.000000] (-) TimerEvent: {}
+[0.000088] (arm_control) JobQueued: {'identifier': 'arm_control', 'dependencies': OrderedDict()}
+[0.000112] (arm_control) JobStarted: {'identifier': 'arm_control'}
+[0.001044] (arm_control) JobProgress: {'identifier': 'arm_control', 'progress': 'cmake'}
+[0.001469] (arm_control) JobProgress: {'identifier': 'arm_control', 'progress': 'build'}
+[0.001926] (arm_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control', '--', '-j12', '-l12'], 'cwd': '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'zhangchenxu'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/zhangchenxu'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.97.2'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1406'), ('SYSTEMD_EXEC_PID', '1591'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2297'), ('QT_QPA_PLATFORMTHEME', 'qt5ct'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'zhangchenxu'), ('JOURNAL_STREAM', '8:16290'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'zhangchenxu'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo/../../share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/chenxz-pc:@/tmp/.ICE-unix/1563,unix/chenxz-pc:/tmp/.ICE-unix/1563'), ('INVOCATION_ID', '14ec8eaeec4b49eda18332f6ea115598'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-917eba588a.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:/usr/share/gazebo/../../share/gazebo-11:'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.044317] (arm_control) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target nazzle_valves\x1b[0m\n'}
+[0.044512] (arm_control) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target big_valves\x1b[0m\n'}
+[0.050364] (arm_control) StdoutLine: {'line': b'[ 10%] Built target arm_joint\n'}
+[0.050484] (arm_control) StdoutLine: {'line': b'[ 20%] Built target test_1\n'}
+[0.051528] (arm_control) StdoutLine: {'line': b'[ 30%] Built target arm_encoder\n'}
+[0.051736] (arm_control) StdoutLine: {'line': b'[ 40%] Built target arm_constyle\n'}
+[0.051812] (arm_control) StdoutLine: {'line': b'[ 50%] Built target arm_adc\n'}
+[0.052700] (arm_control) StdoutLine: {'line': b'[ 60%] Built target arm_kinematic\n'}
+[0.053358] (arm_control) StdoutLine: {'line': b'[ 70%] Built target arm_constyle2\n'}
+[0.053699] (arm_control) StdoutLine: {'line': b'[ 80%] Built target arm_constyle3\n'}
+[0.057429] (arm_control) StdoutLine: {'line': b'[ 90%] Built target nazzle_valves\n'}
+[0.058868] (arm_control) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding CXX object CMakeFiles/big_valves.dir/src/big_valves.cpp.o\x1b[0m\n'}
+[0.095192] (-) TimerEvent: {}
+[0.195400] (-) TimerEvent: {}
+[0.295664] (-) TimerEvent: {}
+[0.395914] (-) TimerEvent: {}
+[0.496203] (-) TimerEvent: {}
+[0.596451] (-) TimerEvent: {}
+[0.696687] (-) TimerEvent: {}
+[0.796932] (-) TimerEvent: {}
+[0.897216] (-) TimerEvent: {}
+[0.997509] (-) TimerEvent: {}
+[1.097789] (-) TimerEvent: {}
+[1.198080] (-) TimerEvent: {}
+[1.298379] (-) TimerEvent: {}
+[1.398652] (-) TimerEvent: {}
+[1.498920] (-) TimerEvent: {}
+[1.599210] (-) TimerEvent: {}
+[1.699514] (-) TimerEvent: {}
+[1.799806] (-) TimerEvent: {}
+[1.900103] (-) TimerEvent: {}
+[2.000395] (-) TimerEvent: {}
+[2.100685] (-) TimerEvent: {}
+[2.200971] (-) TimerEvent: {}
+[2.301249] (-) TimerEvent: {}
+[2.401555] (-) TimerEvent: {}
+[2.501842] (-) TimerEvent: {}
+[2.602115] (-) TimerEvent: {}
+[2.702395] (-) TimerEvent: {}
+[2.802691] (-) TimerEvent: {}
+[2.902982] (-) TimerEvent: {}
+[3.003261] (-) TimerEvent: {}
+[3.103559] (-) TimerEvent: {}
+[3.203856] (-) TimerEvent: {}
+[3.304122] (-) TimerEvent: {}
+[3.404384] (-) TimerEvent: {}
+[3.504655] (-) TimerEvent: {}
+[3.604931] (-) TimerEvent: {}
+[3.705204] (-) TimerEvent: {}
+[3.805478] (-) TimerEvent: {}
+[3.905750] (-) TimerEvent: {}
+[4.006024] (-) TimerEvent: {}
+[4.106292] (-) TimerEvent: {}
+[4.206566] (-) TimerEvent: {}
+[4.306819] (-) TimerEvent: {}
+[4.407081] (-) TimerEvent: {}
+[4.507342] (-) TimerEvent: {}
+[4.607594] (-) TimerEvent: {}
+[4.707831] (-) TimerEvent: {}
+[4.808080] (-) TimerEvent: {}
+[4.908345] (-) TimerEvent: {}
+[5.008614] (-) TimerEvent: {}
+[5.094718] (arm_control) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable big_valves\x1b[0m\n'}
+[5.108675] (-) TimerEvent: {}
+[5.208886] (-) TimerEvent: {}
+[5.280594] (arm_control) StderrLine: {'line': b"/usr/bin/ld: CMakeFiles/big_valves.dir/src/big_valves.cpp.o: in function `main':\n"}
+[5.280777] (arm_control) StderrLine: {'line': b"big_valves.cpp:(.text+0x134): undefined reference to `serial::Serial::setPort(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'\n"}
+[5.280840] (arm_control) StderrLine: {'line': b"/usr/bin/ld: big_valves.cpp:(.text+0x163): undefined reference to `serial::Serial::setBaudrate(unsigned int)'\n"}
+[5.280930] (arm_control) StderrLine: {'line': b"/usr/bin/ld: big_valves.cpp:(.text+0x190): undefined reference to `serial::Serial::setTimeout(serial::Timeout&)'\n"}
+[5.281004] (arm_control) StderrLine: {'line': b"/usr/bin/ld: big_valves.cpp:(.text+0x19f): undefined reference to `serial::Serial::open()'\n"}
+[5.281135] (arm_control) StderrLine: {'line': b"/usr/bin/ld: big_valves.cpp:(.text+0x1ae): undefined reference to `serial::Serial::isOpen() const'\n"}
+[5.281277] (arm_control) StderrLine: {'line': b"/usr/bin/ld: big_valves.cpp:(.text+0x2cd): undefined reference to `serial::Serial::close()'\n"}
+[5.281463] (arm_control) StderrLine: {'line': b"/usr/bin/ld: CMakeFiles/big_valves.dir/src/big_valves.cpp.o: in function `__static_initialization_and_destruction_0(int, int)':\n"}
+[5.281527] (arm_control) StderrLine: {'line': b"big_valves.cpp:(.text+0x531): undefined reference to `serial::Serial::Serial(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned int, serial::Timeout, serial::bytesize_t, serial::parity_t, serial::stopbits_t, serial::flowcontrol_t)'\n"}
+[5.281626] (arm_control) StderrLine: {'line': b"/usr/bin/ld: big_valves.cpp:(.text+0x568): undefined reference to `serial::Serial::~Serial()'\n"}
+[5.308958] (-) TimerEvent: {}
+[5.317388] (arm_control) StderrLine: {'line': b'collect2: error: ld returned 1 exit status\n'}
+[5.318910] (arm_control) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/big_valves.dir/build.make:159\xef\xbc\x9abig_valves] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[5.319134] (arm_control) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:389\xef\xbc\x9aCMakeFiles/big_valves.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[5.319324] (arm_control) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[5.321232] (arm_control) CommandEnded: {'returncode': 2}
+[5.328936] (arm_control) JobEnded: {'identifier': 'arm_control', 'rc': 2}
+[5.339388] (-) EventReactorShutdown: {}

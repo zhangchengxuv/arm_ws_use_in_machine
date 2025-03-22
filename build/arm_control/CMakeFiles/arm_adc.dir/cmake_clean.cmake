@@ -1,5 +1,6 @@
 file(REMOVE_RECURSE
   "CMakeFiles/arm_adc.dir/src/arm_adc.cpp.o"
+  "CMakeFiles/arm_adc.dir/src/arm_adc.cpp.o.d"
   "arm_adc"
   "arm_adc.pdb"
 )

@@ -1,0 +1,29 @@
+[0.003s] Invoking command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12
+[0.044s] [35m[1mConsolidate compiler generated dependencies of target nazzle_valves[0m
+[0.044s] [35m[1mConsolidate compiler generated dependencies of target big_valves[0m
+[0.050s] [ 10%] Built target arm_joint
+[0.050s] [ 20%] Built target test_1
+[0.051s] [ 30%] Built target arm_encoder
+[0.052s] [ 40%] Built target arm_constyle
+[0.052s] [ 50%] Built target arm_adc
+[0.053s] [ 60%] Built target arm_kinematic
+[0.053s] [ 70%] Built target arm_constyle2
+[0.054s] [ 80%] Built target arm_constyle3
+[0.057s] [ 90%] Built target nazzle_valves
+[0.059s] [ 95%] [32mBuilding CXX object CMakeFiles/big_valves.dir/src/big_valves.cpp.o[0m
+[5.095s] [100%] [32m[1mLinking CXX executable big_valves[0m
+[5.281s] /usr/bin/ld: CMakeFiles/big_valves.dir/src/big_valves.cpp.o: in function `main':
+[5.281s] big_valves.cpp:(.text+0x134): undefined reference to `serial::Serial::setPort(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)'
+[5.281s] /usr/bin/ld: big_valves.cpp:(.text+0x163): undefined reference to `serial::Serial::setBaudrate(unsigned int)'
+[5.281s] /usr/bin/ld: big_valves.cpp:(.text+0x190): undefined reference to `serial::Serial::setTimeout(serial::Timeout&)'
+[5.281s] /usr/bin/ld: big_valves.cpp:(.text+0x19f): undefined reference to `serial::Serial::open()'
+[5.281s] /usr/bin/ld: big_valves.cpp:(.text+0x1ae): undefined reference to `serial::Serial::isOpen() const'
+[5.281s] /usr/bin/ld: big_valves.cpp:(.text+0x2cd): undefined reference to `serial::Serial::close()'
+[5.281s] /usr/bin/ld: CMakeFiles/big_valves.dir/src/big_valves.cpp.o: in function `__static_initialization_and_destruction_0(int, int)':
+[5.281s] big_valves.cpp:(.text+0x531): undefined reference to `serial::Serial::Serial(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned int, serial::Timeout, serial::bytesize_t, serial::parity_t, serial::stopbits_t, serial::flowcontrol_t)'
+[5.282s] /usr/bin/ld: big_valves.cpp:(.text+0x568): undefined reference to `serial::Serial::~Serial()'
+[5.317s] collect2: error: ld returned 1 exit status
+[5.319s] gmake[2]: *** [CMakeFiles/big_valves.dir/build.make:159：big_valves] 错误 1
+[5.319s] gmake[1]: *** [CMakeFiles/Makefile2:389：CMakeFiles/big_valves.dir/all] 错误 2
+[5.319s] gmake: *** [Makefile:146：all] 错误 2
+[5.321s] Invoked command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12
