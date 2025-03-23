@@ -49,7 +49,7 @@ private:
     void valveCallback_2(const std_msgs::msg::Int32 state_msg)
     {
         state_second = state_msg.data;
-        switch (state_first)
+        switch (state_second)
         {
         case 0:
             SendData(Data, 0X02, CLOSE_2, 8);

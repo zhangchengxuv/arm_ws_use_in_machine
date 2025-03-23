@@ -105,11 +105,11 @@ private:
             current_z = real_time_z;
         }
         // 右侧距离
-        float x_right = msg->data[1];
+        float x_right = msg->data[0];
         // 左侧距离
-        float x_left = msg->data[2];
+        float x_left = msg->data[1];
         // 传来的高度
-        float z_high = msg->data[3];
+        float z_high = msg->data[2];
 
         // 判断y轴
         float x_min = std::min(x_right, -x_left);
