@@ -1,0 +1,134 @@
+[0.000000] (-) TimerEvent: {}
+[0.000200] (arm_control) JobQueued: {'identifier': 'arm_control', 'dependencies': OrderedDict()}
+[0.000359] (arm_control) JobStarted: {'identifier': 'arm_control'}
+[0.008886] (arm_control) JobProgress: {'identifier': 'arm_control', 'progress': 'cmake'}
+[0.009335] (arm_control) JobProgress: {'identifier': 'arm_control', 'progress': 'build'}
+[0.009919] (arm_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control', '--', '-j12', '-l12'], 'cwd': '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'zhangchenxu'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/zhangchenxu'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.97.2'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1279'), ('SYSTEMD_EXEC_PID', '1459'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2003'), ('QT_QPA_PLATFORMTHEME', 'qt5ct'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'zhangchenxu'), ('JOURNAL_STREAM', '8:17686'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'zhangchenxu'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo/../../share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/zhangchenxu/.local/bin:/opt/ros/humble/bin:/home/zhangchenxu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/chenxz-pc:@/tmp/.ICE-unix/1431,unix/chenxz-pc:/tmp/.ICE-unix/1431'), ('INVOCATION_ID', '306eabfebfdf4fd88c2a4df83ded73f1'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-917eba588a.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:/usr/share/gazebo/../../share/gazebo-11:'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.067121] (arm_control) StdoutLine: {'line': b'[  7%] Built target arm_encoder\n'}
+[0.070755] (arm_control) StdoutLine: {'line': b'[ 23%] Built target arm_kinematic_v2\n'}
+[0.071357] (arm_control) StdoutLine: {'line': b'[ 30%] Built target arm_adc\n'}
+[0.071458] (arm_control) StdoutLine: {'line': b'[ 23%] Built target test_1\n'}
+[0.072554] (arm_control) StdoutLine: {'line': b'[ 42%] Built target arm_constyle2\n'}
+[0.072728] (arm_control) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/arm_joint.dir/src/arm_joint.cpp.o\x1b[0m\n'}
+[0.072807] (arm_control) StdoutLine: {'line': b'[ 50%] Built target arm_kinematic\n'}
+[0.074329] (arm_control) StdoutLine: {'line': b'[ 57%] Built target arm_constyle3\n'}
+[0.075051] (arm_control) StdoutLine: {'line': b'[ 65%] Built target arm_constyle\n'}
+[0.076742] (arm_control) StdoutLine: {'line': b'[ 73%] Built target arm_constyle4\n'}
+[0.077963] (arm_control) StdoutLine: {'line': b'[ 80%] Built target nazzle_valves\n'}
+[0.078252] (arm_control) StdoutLine: {'line': b'[ 88%] Built target big_valves\n'}
+[0.083760] (arm_control) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target arm_endeffector\x1b[0m\n'}
+[0.099175] (arm_control) StdoutLine: {'line': b'[ 96%] Built target arm_endeffector\n'}
+[0.099865] (-) TimerEvent: {}
+[0.200056] (-) TimerEvent: {}
+[0.300346] (-) TimerEvent: {}
+[0.400653] (-) TimerEvent: {}
+[0.500920] (-) TimerEvent: {}
+[0.601178] (-) TimerEvent: {}
+[0.701465] (-) TimerEvent: {}
+[0.801766] (-) TimerEvent: {}
+[0.902023] (-) TimerEvent: {}
+[1.002295] (-) TimerEvent: {}
+[1.102598] (-) TimerEvent: {}
+[1.202835] (-) TimerEvent: {}
+[1.303104] (-) TimerEvent: {}
+[1.403367] (-) TimerEvent: {}
+[1.503632] (-) TimerEvent: {}
+[1.603879] (-) TimerEvent: {}
+[1.704154] (-) TimerEvent: {}
+[1.804429] (-) TimerEvent: {}
+[1.904688] (-) TimerEvent: {}
+[2.004942] (-) TimerEvent: {}
+[2.105205] (-) TimerEvent: {}
+[2.205510] (-) TimerEvent: {}
+[2.305794] (-) TimerEvent: {}
+[2.406072] (-) TimerEvent: {}
+[2.506347] (-) TimerEvent: {}
+[2.606614] (-) TimerEvent: {}
+[2.706879] (-) TimerEvent: {}
+[2.807150] (-) TimerEvent: {}
+[2.907438] (-) TimerEvent: {}
+[3.007698] (-) TimerEvent: {}
+[3.107968] (-) TimerEvent: {}
+[3.208239] (-) TimerEvent: {}
+[3.308526] (-) TimerEvent: {}
+[3.408797] (-) TimerEvent: {}
+[3.509065] (-) TimerEvent: {}
+[3.609332] (-) TimerEvent: {}
+[3.709607] (-) TimerEvent: {}
+[3.809871] (-) TimerEvent: {}
+[3.910145] (-) TimerEvent: {}
+[4.010431] (-) TimerEvent: {}
+[4.110709] (-) TimerEvent: {}
+[4.210989] (-) TimerEvent: {}
+[4.311290] (-) TimerEvent: {}
+[4.411559] (-) TimerEvent: {}
+[4.511823] (-) TimerEvent: {}
+[4.612092] (-) TimerEvent: {}
+[4.712354] (-) TimerEvent: {}
+[4.812614] (-) TimerEvent: {}
+[4.912893] (-) TimerEvent: {}
+[5.013176] (-) TimerEvent: {}
+[5.113488] (-) TimerEvent: {}
+[5.213736] (-) TimerEvent: {}
+[5.313977] (-) TimerEvent: {}
+[5.414235] (-) TimerEvent: {}
+[5.514513] (-) TimerEvent: {}
+[5.614767] (-) TimerEvent: {}
+[5.715028] (-) TimerEvent: {}
+[5.815266] (-) TimerEvent: {}
+[5.915522] (-) TimerEvent: {}
+[6.015763] (-) TimerEvent: {}
+[6.116007] (-) TimerEvent: {}
+[6.216265] (-) TimerEvent: {}
+[6.316548] (-) TimerEvent: {}
+[6.416790] (-) TimerEvent: {}
+[6.517032] (-) TimerEvent: {}
+[6.617293] (-) TimerEvent: {}
+[6.717543] (-) TimerEvent: {}
+[6.817802] (-) TimerEvent: {}
+[6.918007] (-) TimerEvent: {}
+[7.018266] (-) TimerEvent: {}
+[7.118540] (-) TimerEvent: {}
+[7.218807] (-) TimerEvent: {}
+[7.271090] (arm_control) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable arm_joint\x1b[0m\n'}
+[7.318904] (-) TimerEvent: {}
+[7.419174] (-) TimerEvent: {}
+[7.519488] (-) TimerEvent: {}
+[7.609247] (arm_control) StdoutLine: {'line': b'[100%] Built target arm_joint\n'}
+[7.619548] (-) TimerEvent: {}
+[7.620130] (arm_control) CommandEnded: {'returncode': 0}
+[7.620794] (arm_control) JobProgress: {'identifier': 'arm_control', 'progress': 'install'}
+[7.628798] (arm_control) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control'], 'cwd': '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'zhangchenxu'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/zhangchenxu'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.97.2'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1279'), ('SYSTEMD_EXEC_PID', '1459'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2003'), ('QT_QPA_PLATFORMTHEME', 'qt5ct'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'zhangchenxu'), ('JOURNAL_STREAM', '8:17686'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'zhangchenxu'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo/../../share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/zhangchenxu/.local/bin:/opt/ros/humble/bin:/home/zhangchenxu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/chenxz-pc:@/tmp/.ICE-unix/1431,unix/chenxz-pc:/tmp/.ICE-unix/1431'), ('INVOCATION_ID', '306eabfebfdf4fd88c2a4df83ded73f1'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-917eba588a.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:/usr/share/gazebo/../../share/gazebo-11:'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[7.636588] (arm_control) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.637313] (arm_control) StdoutLine: {'line': b'-- Installing: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_joint\n'}
+[7.642924] (arm_control) StdoutLine: {'line': b'-- Set runtime path of "/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_joint" to ""\n'}
+[7.643091] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_adc\n'}
+[7.643551] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_encoder\n'}
+[7.643815] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/test_1\n'}
+[7.644052] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_kinematic\n'}
+[7.644349] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_kinematic_v2\n'}
+[7.644632] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_constyle\n'}
+[7.644916] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_constyle2\n'}
+[7.645199] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_constyle3\n'}
+[7.645492] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_constyle4\n'}
+[7.645778] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/nazzle_valves\n'}
+[7.646064] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/big_valves\n'}
+[7.646624] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/lib/arm_control/arm_endeffector\n'}
+[7.646822] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/ament_index/resource_index/package_run_dependencies/arm_control\n'}
+[7.646936] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/ament_index/resource_index/parent_prefix_path/arm_control\n'}
+[7.647026] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/environment/ament_prefix_path.sh\n'}
+[7.647122] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/environment/ament_prefix_path.dsv\n'}
+[7.647232] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/environment/path.sh\n'}
+[7.647347] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/environment/path.dsv\n'}
+[7.647428] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/local_setup.bash\n'}
+[7.647499] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/local_setup.sh\n'}
+[7.647566] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/local_setup.zsh\n'}
+[7.647665] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/local_setup.dsv\n'}
+[7.647781] (arm_control) StdoutLine: {'line': b'-- Installing: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/package.dsv\n'}
+[7.647852] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/ament_index/resource_index/packages/arm_control\n'}
+[7.647924] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/cmake/arm_controlConfig.cmake\n'}
+[7.647978] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/cmake/arm_controlConfig-version.cmake\n'}
+[7.648032] (arm_control) StdoutLine: {'line': b'-- Up-to-date: /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/install/arm_control/share/arm_control/package.xml\n'}
+[7.649460] (arm_control) CommandEnded: {'returncode': 0}
+[7.664962] (arm_control) JobEnded: {'identifier': 'arm_control', 'rc': 0}
+[7.665396] (-) EventReactorShutdown: {}

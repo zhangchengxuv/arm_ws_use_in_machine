@@ -353,6 +353,19 @@ big_valves/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/big_valves.dir/build.make CMakeFiles/big_valves.dir/build
 .PHONY : big_valves/fast
 
+#=============================================================================
+# Target rules for targets named arm_endeffector
+
+# Build rule for target.
+arm_endeffector: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 arm_endeffector
+.PHONY : arm_endeffector
+
+# fast build rule for target.
+arm_endeffector/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/arm_endeffector.dir/build.make CMakeFiles/arm_endeffector.dir/build
+.PHONY : arm_endeffector/fast
+
 src/arm_adc.o: src/arm_adc.cpp.o
 .PHONY : src/arm_adc.o
 
@@ -496,6 +509,30 @@ src/arm_encoder.s: src/arm_encoder.cpp.s
 src/arm_encoder.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/arm_encoder.dir/build.make CMakeFiles/arm_encoder.dir/src/arm_encoder.cpp.s
 .PHONY : src/arm_encoder.cpp.s
+
+src/arm_endeffector.o: src/arm_endeffector.cpp.o
+.PHONY : src/arm_endeffector.o
+
+# target to build an object file
+src/arm_endeffector.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/arm_endeffector.dir/build.make CMakeFiles/arm_endeffector.dir/src/arm_endeffector.cpp.o
+.PHONY : src/arm_endeffector.cpp.o
+
+src/arm_endeffector.i: src/arm_endeffector.cpp.i
+.PHONY : src/arm_endeffector.i
+
+# target to preprocess a source file
+src/arm_endeffector.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/arm_endeffector.dir/build.make CMakeFiles/arm_endeffector.dir/src/arm_endeffector.cpp.i
+.PHONY : src/arm_endeffector.cpp.i
+
+src/arm_endeffector.s: src/arm_endeffector.cpp.s
+.PHONY : src/arm_endeffector.s
+
+# target to generate assembly for a file
+src/arm_endeffector.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/arm_endeffector.dir/build.make CMakeFiles/arm_endeffector.dir/src/arm_endeffector.cpp.s
+.PHONY : src/arm_endeffector.cpp.s
 
 src/arm_joint.o: src/arm_joint.cpp.o
 .PHONY : src/arm_joint.o
@@ -662,6 +699,7 @@ help:
 	@echo "... arm_constyle3"
 	@echo "... arm_constyle4"
 	@echo "... arm_encoder"
+	@echo "... arm_endeffector"
 	@echo "... arm_joint"
 	@echo "... arm_kinematic"
 	@echo "... arm_kinematic_v2"
@@ -686,6 +724,9 @@ help:
 	@echo "... src/arm_encoder.o"
 	@echo "... src/arm_encoder.i"
 	@echo "... src/arm_encoder.s"
+	@echo "... src/arm_endeffector.o"
+	@echo "... src/arm_endeffector.i"
+	@echo "... src/arm_endeffector.s"
 	@echo "... src/arm_joint.o"
 	@echo "... src/arm_joint.i"
 	@echo "... src/arm_joint.s"

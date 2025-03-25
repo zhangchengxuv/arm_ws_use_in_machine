@@ -1,0 +1,152 @@
+[0.000000] (-) TimerEvent: {}
+[0.000261] (arm_control) JobQueued: {'identifier': 'arm_control', 'dependencies': OrderedDict()}
+[0.000285] (arm_control) JobStarted: {'identifier': 'arm_control'}
+[0.005892] (arm_control) JobProgress: {'identifier': 'arm_control', 'progress': 'cmake'}
+[0.006230] (arm_control) JobProgress: {'identifier': 'arm_control', 'progress': 'build'}
+[0.006673] (arm_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control', '--', '-j12', '-l12'], 'cwd': '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'zhangchenxu'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/zhangchenxu'), ('CHROME_DESKTOP', 'code.desktop'), ('TERM_PROGRAM_VERSION', '1.97.2'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1279'), ('SYSTEMD_EXEC_PID', '1459'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '2003'), ('QT_QPA_PLATFORMTHEME', 'qt5ct'), ('IM_CONFIG_PHASE', '1'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'zhangchenxu'), ('JOURNAL_STREAM', '8:17686'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'zhangchenxu'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo/../../share/gazebo-11/models:/usr/share/gazebo/../../share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/zhangchenxu/.local/bin:/opt/ros/humble/bin:/home/zhangchenxu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/chenxz-pc:@/tmp/.ICE-unix/1431,unix/chenxz-pc:/tmp/.ICE-unix/1431'), ('INVOCATION_ID', '306eabfebfdf4fd88c2a4df83ded73f1'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-917eba588a.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo/../../share/gazebo-11:/usr/share/gazebo/../../share/gazebo-11:'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/share/gazebo/../../lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.049121] (arm_control) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target arm_joint\x1b[0m\n'}
+[0.063557] (arm_control) StdoutLine: {'line': b'[  3%] \x1b[32mBuilding CXX object CMakeFiles/arm_kinematic_v2.dir/src/arm_kinematic_v2.cpp.o\x1b[0m\n'}
+[0.063755] (arm_control) StdoutLine: {'line': b'[ 11%] Built target arm_constyle2\n'}
+[0.063857] (arm_control) StdoutLine: {'line': b'[ 23%] Built target arm_kinematic\n'}
+[0.063930] (arm_control) StdoutLine: {'line': b'[ 26%] Built target arm_constyle3\n'}
+[0.064004] (arm_control) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/arm_constyle4.dir/src/arm_constyle4.cpp.o\x1b[0m\n'}
+[0.066884] (arm_control) StdoutLine: {'line': b'[ 38%] Built target arm_encoder\n'}
+[0.068889] (arm_control) StdoutLine: {'line': b'[ 46%] Built target nazzle_valves\n'}
+[0.072027] (arm_control) StdoutLine: {'line': b'[ 53%] Built target arm_adc\n'}
+[0.072155] (arm_control) StdoutLine: {'line': b'[ 61%] Built target test_1\n'}
+[0.072229] (arm_control) StdoutLine: {'line': b'[ 76%] Built target big_valves\n'}
+[0.072294] (arm_control) StdoutLine: {'line': b'[ 69%] Built target arm_constyle\n'}
+[0.072682] (arm_control) StdoutLine: {'line': b'[ 84%] Built target arm_joint\n'}
+[0.089319] (arm_control) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding CXX object CMakeFiles/arm_endeffector.dir/src/arm_endeffector.cpp.o\x1b[0m\n'}
+[0.099850] (-) TimerEvent: {}
+[0.200091] (-) TimerEvent: {}
+[0.300353] (-) TimerEvent: {}
+[0.400619] (-) TimerEvent: {}
+[0.500900] (-) TimerEvent: {}
+[0.601159] (-) TimerEvent: {}
+[0.701399] (-) TimerEvent: {}
+[0.801707] (-) TimerEvent: {}
+[0.901997] (-) TimerEvent: {}
+[1.002287] (-) TimerEvent: {}
+[1.102570] (-) TimerEvent: {}
+[1.202866] (-) TimerEvent: {}
+[1.303147] (-) TimerEvent: {}
+[1.403431] (-) TimerEvent: {}
+[1.503706] (-) TimerEvent: {}
+[1.603970] (-) TimerEvent: {}
+[1.704262] (-) TimerEvent: {}
+[1.742985] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_endeffector.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid Endeffector::jointangle_cb(std_msgs::msg::Float32MultiArray_<std::allocator<void> >::SharedPtr)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.743214] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_endeffector.cpp:64:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredeclaration of \xe2\x80\x98\x1b[01m\x1b[Kfloat theta1\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.743272] (arm_control) StderrLine: {'line': b'   64 |             float \x1b[01;31m\x1b[Ktheta1\x1b[m\x1b[K;\n'}
+[1.743317] (arm_control) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[1.743372] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_endeffector.cpp:51:19:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kfloat theta1\x1b[m\x1b[K\xe2\x80\x99 previously declared here\n'}
+[1.743417] (arm_control) StderrLine: {'line': b'   51 |             float \x1b[01;36m\x1b[Ktheta1\x1b[m\x1b[K;\n'}
+[1.743479] (arm_control) StderrLine: {'line': b'      |                   \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[1.743542] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_endeffector.cpp:65:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredeclaration of \xe2\x80\x98\x1b[01m\x1b[Kfloat theta2\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.743603] (arm_control) StderrLine: {'line': b'   65 |             float \x1b[01;31m\x1b[Ktheta2\x1b[m\x1b[K;\n'}
+[1.743650] (arm_control) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[1.743687] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_endeffector.cpp:52:19:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kfloat theta2\x1b[m\x1b[K\xe2\x80\x99 previously declared here\n'}
+[1.743748] (arm_control) StderrLine: {'line': b'   52 |             float \x1b[01;36m\x1b[Ktheta2\x1b[m\x1b[K;\n'}
+[1.743788] (arm_control) StderrLine: {'line': b'      |                   \x1b[01;36m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[1.743826] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_endeffector.cpp:66:19:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kredeclaration of \xe2\x80\x98\x1b[01m\x1b[Kfloat angle\x1b[m\x1b[K\xe2\x80\x99\n'}
+[1.743889] (arm_control) StderrLine: {'line': b'   66 |             float \x1b[01;31m\x1b[Kangle\x1b[m\x1b[K;\n'}
+[1.743952] (arm_control) StderrLine: {'line': b'      |                   \x1b[01;31m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[1.744011] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_endeffector.cpp:53:19:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kfloat angle\x1b[m\x1b[K\xe2\x80\x99 previously declared here\n'}
+[1.744056] (arm_control) StderrLine: {'line': b'   53 |             float \x1b[01;36m\x1b[Kangle\x1b[m\x1b[K;\n'}
+[1.744091] (arm_control) StderrLine: {'line': b'      |                   \x1b[01;36m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[1.804352] (-) TimerEvent: {}
+[1.824704] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[KArm_ik::Arm_ik()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[1.824928] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:127:15:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kx_data\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.825014] (arm_control) StderrLine: {'line': b'  127 |         float \x1b[01;35m\x1b[Kx_data\x1b[m\x1b[K = 0.0;\n'}
+[1.825068] (arm_control) StderrLine: {'line': b'      |               \x1b[01;35m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[1.825116] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:128:15:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Ky_data\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.825172] (arm_control) StderrLine: {'line': b'  128 |         float \x1b[01;35m\x1b[Ky_data\x1b[m\x1b[K = 0.0;\n'}
+[1.825221] (arm_control) StderrLine: {'line': b'      |               \x1b[01;35m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[1.825264] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:129:15:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kz_data\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.825307] (arm_control) StderrLine: {'line': b'  129 |         float \x1b[01;35m\x1b[Kz_data\x1b[m\x1b[K = 0.0;\n'}
+[1.825349] (arm_control) StderrLine: {'line': b'      |               \x1b[01;35m\x1b[K^~~~~~\x1b[m\x1b[K\n'}
+[1.825385] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:130:15:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kj1_data\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.825423] (arm_control) StderrLine: {'line': b'  130 |         float \x1b[01;35m\x1b[Kj1_data\x1b[m\x1b[K = 0.0;\n'}
+[1.825457] (arm_control) StderrLine: {'line': b'      |               \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.825495] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:131:15:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kj2_data\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.825537] (arm_control) StderrLine: {'line': b'  131 |         float \x1b[01;35m\x1b[Kj2_data\x1b[m\x1b[K = 0.0;\n'}
+[1.825572] (arm_control) StderrLine: {'line': b'      |               \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.825606] (arm_control) StderrLine: {'line': b'\x1b[01m\x1b[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:132:15:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kj3_data\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[1.825641] (arm_control) StderrLine: {'line': b'  132 |         float \x1b[01;35m\x1b[Kj3_data\x1b[m\x1b[K = 0.0;\n'}
+[1.825676] (arm_control) StderrLine: {'line': b'      |               \x1b[01;35m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[1.904443] (-) TimerEvent: {}
+[2.004715] (-) TimerEvent: {}
+[2.104976] (-) TimerEvent: {}
+[2.205226] (-) TimerEvent: {}
+[2.305496] (-) TimerEvent: {}
+[2.405754] (-) TimerEvent: {}
+[2.506037] (-) TimerEvent: {}
+[2.606337] (-) TimerEvent: {}
+[2.706627] (-) TimerEvent: {}
+[2.806888] (-) TimerEvent: {}
+[2.907152] (-) TimerEvent: {}
+[3.007441] (-) TimerEvent: {}
+[3.107745] (-) TimerEvent: {}
+[3.208034] (-) TimerEvent: {}
+[3.308318] (-) TimerEvent: {}
+[3.408602] (-) TimerEvent: {}
+[3.508899] (-) TimerEvent: {}
+[3.609194] (-) TimerEvent: {}
+[3.709459] (-) TimerEvent: {}
+[3.809717] (-) TimerEvent: {}
+[3.909979] (-) TimerEvent: {}
+[4.010265] (-) TimerEvent: {}
+[4.063841] (arm_control) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/arm_endeffector.dir/build.make:76\xef\xbc\x9aCMakeFiles/arm_endeffector.dir/src/arm_endeffector.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[4.064041] (arm_control) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:473\xef\xbc\x9aCMakeFiles/arm_endeffector.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[4.064135] (arm_control) StderrLine: {'line': b'gmake[1]: *** \xe6\xad\xa3\xe5\x9c\xa8\xe7\xad\x89\xe5\xbe\x85\xe6\x9c\xaa\xe5\xae\x8c\xe6\x88\x90\xe7\x9a\x84\xe4\xbb\xbb\xe5\x8a\xa1....\n'}
+[4.110350] (-) TimerEvent: {}
+[4.210594] (-) TimerEvent: {}
+[4.310851] (-) TimerEvent: {}
+[4.411085] (-) TimerEvent: {}
+[4.511328] (-) TimerEvent: {}
+[4.611569] (-) TimerEvent: {}
+[4.711818] (-) TimerEvent: {}
+[4.812057] (-) TimerEvent: {}
+[4.912297] (-) TimerEvent: {}
+[5.012533] (-) TimerEvent: {}
+[5.112764] (-) TimerEvent: {}
+[5.212992] (-) TimerEvent: {}
+[5.313223] (-) TimerEvent: {}
+[5.413467] (-) TimerEvent: {}
+[5.513712] (-) TimerEvent: {}
+[5.613944] (-) TimerEvent: {}
+[5.714176] (-) TimerEvent: {}
+[5.814410] (-) TimerEvent: {}
+[5.914646] (-) TimerEvent: {}
+[6.014896] (-) TimerEvent: {}
+[6.032174] (arm_control) StdoutLine: {'line': b'[ 92%] \x1b[32m\x1b[1mLinking CXX executable arm_constyle4\x1b[0m\n'}
+[6.114986] (-) TimerEvent: {}
+[6.215236] (-) TimerEvent: {}
+[6.314246] (arm_control) StdoutLine: {'line': b'[ 92%] Built target arm_constyle4\n'}
+[6.315296] (-) TimerEvent: {}
+[6.415497] (-) TimerEvent: {}
+[6.515747] (-) TimerEvent: {}
+[6.615984] (-) TimerEvent: {}
+[6.716194] (-) TimerEvent: {}
+[6.816430] (-) TimerEvent: {}
+[6.916673] (-) TimerEvent: {}
+[7.016919] (-) TimerEvent: {}
+[7.117161] (-) TimerEvent: {}
+[7.217401] (-) TimerEvent: {}
+[7.317633] (-) TimerEvent: {}
+[7.417866] (-) TimerEvent: {}
+[7.518094] (-) TimerEvent: {}
+[7.618328] (-) TimerEvent: {}
+[7.718567] (-) TimerEvent: {}
+[7.818839] (-) TimerEvent: {}
+[7.919143] (-) TimerEvent: {}
+[8.019424] (-) TimerEvent: {}
+[8.034179] (arm_control) StdoutLine: {'line': b'[ 96%] \x1b[32m\x1b[1mLinking CXX executable arm_kinematic_v2\x1b[0m\n'}
+[8.119515] (-) TimerEvent: {}
+[8.219754] (-) TimerEvent: {}
+[8.319999] (-) TimerEvent: {}
+[8.349009] (arm_control) StdoutLine: {'line': b'[ 96%] Built target arm_kinematic_v2\n'}
+[8.350147] (arm_control) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[8.352065] (arm_control) CommandEnded: {'returncode': 2}
+[8.365003] (arm_control) JobEnded: {'identifier': 'arm_control', 'rc': 2}
+[8.375564] (-) EventReactorShutdown: {}

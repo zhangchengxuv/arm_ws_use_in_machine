@@ -12,6 +12,7 @@
 /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles/arm_constyle4.dir
 /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles/nazzle_valves.dir
 /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles/big_valves.dir
+/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles/arm_endeffector.dir
 /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles/test.dir
 /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles/edit_cache.dir
 /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles/rebuild_cache.dir

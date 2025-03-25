@@ -75,6 +75,7 @@ all: CMakeFiles/arm_constyle3.dir/all
 all: CMakeFiles/arm_constyle4.dir/all
 all: CMakeFiles/nazzle_valves.dir/all
 all: CMakeFiles/big_valves.dir/all
+all: CMakeFiles/arm_endeffector.dir/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
@@ -96,6 +97,7 @@ clean: CMakeFiles/arm_constyle3.dir/clean
 clean: CMakeFiles/arm_constyle4.dir/clean
 clean: CMakeFiles/nazzle_valves.dir/clean
 clean: CMakeFiles/big_valves.dir/clean
+clean: CMakeFiles/arm_endeffector.dir/clean
 .PHONY : clean
 
 #=============================================================================
@@ -157,7 +159,7 @@ CMakeFiles/arm_control_uninstall.dir/clean:
 CMakeFiles/arm_joint.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/arm_joint.dir/build.make CMakeFiles/arm_joint.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/arm_joint.dir/build.make CMakeFiles/arm_joint.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles --progress-num=13,14 "Built target arm_joint"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles --progress-num=15,16 "Built target arm_joint"
 .PHONY : CMakeFiles/arm_joint.dir/all
 
 # Build rule for subdir invocation for target.
@@ -235,7 +237,7 @@ CMakeFiles/arm_encoder.dir/clean:
 CMakeFiles/test_1.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_1.dir/build.make CMakeFiles/test_1.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_1.dir/build.make CMakeFiles/test_1.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles --progress-num=23,24 "Built target test_1"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles --progress-num=25,26 "Built target test_1"
 .PHONY : CMakeFiles/test_1.dir/all
 
 # Build rule for subdir invocation for target.
@@ -261,7 +263,7 @@ CMakeFiles/test_1.dir/clean:
 CMakeFiles/arm_kinematic.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/arm_kinematic.dir/build.make CMakeFiles/arm_kinematic.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/arm_kinematic.dir/build.make CMakeFiles/arm_kinematic.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles --progress-num=15,16 "Built target arm_kinematic"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles --progress-num=17,18 "Built target arm_kinematic"
 .PHONY : CMakeFiles/arm_kinematic.dir/all
 
 # Build rule for subdir invocation for target.
@@ -287,7 +289,7 @@ CMakeFiles/arm_kinematic.dir/clean:
 CMakeFiles/arm_kinematic_v2.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/arm_kinematic_v2.dir/build.make CMakeFiles/arm_kinematic_v2.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/arm_kinematic_v2.dir/build.make CMakeFiles/arm_kinematic_v2.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles --progress-num=17,18 "Built target arm_kinematic_v2"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles --progress-num=19,20 "Built target arm_kinematic_v2"
 .PHONY : CMakeFiles/arm_kinematic_v2.dir/all
 
 # Build rule for subdir invocation for target.
@@ -417,7 +419,7 @@ CMakeFiles/arm_constyle4.dir/clean:
 CMakeFiles/nazzle_valves.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/nazzle_valves.dir/build.make CMakeFiles/nazzle_valves.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/nazzle_valves.dir/build.make CMakeFiles/nazzle_valves.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles --progress-num=21,22 "Built target nazzle_valves"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles --progress-num=23,24 "Built target nazzle_valves"
 .PHONY : CMakeFiles/nazzle_valves.dir/all
 
 # Build rule for subdir invocation for target.
@@ -443,7 +445,7 @@ CMakeFiles/nazzle_valves.dir/clean:
 CMakeFiles/big_valves.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/big_valves.dir/build.make CMakeFiles/big_valves.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/big_valves.dir/build.make CMakeFiles/big_valves.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles --progress-num=19,20 "Built target big_valves"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles --progress-num=21,22 "Built target big_valves"
 .PHONY : CMakeFiles/big_valves.dir/all
 
 # Build rule for subdir invocation for target.
@@ -461,6 +463,32 @@ big_valves: CMakeFiles/big_valves.dir/rule
 CMakeFiles/big_valves.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/big_valves.dir/build.make CMakeFiles/big_valves.dir/clean
 .PHONY : CMakeFiles/big_valves.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/arm_endeffector.dir
+
+# All Build rule for target.
+CMakeFiles/arm_endeffector.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/arm_endeffector.dir/build.make CMakeFiles/arm_endeffector.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/arm_endeffector.dir/build.make CMakeFiles/arm_endeffector.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles --progress-num=13,14 "Built target arm_endeffector"
+.PHONY : CMakeFiles/arm_endeffector.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/arm_endeffector.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/arm_endeffector.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control/CMakeFiles 0
+.PHONY : CMakeFiles/arm_endeffector.dir/rule
+
+# Convenience name for target.
+arm_endeffector: CMakeFiles/arm_endeffector.dir/rule
+.PHONY : arm_endeffector
+
+# clean rule for target.
+CMakeFiles/arm_endeffector.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/arm_endeffector.dir/build.make CMakeFiles/arm_endeffector.dir/clean
+.PHONY : CMakeFiles/arm_endeffector.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

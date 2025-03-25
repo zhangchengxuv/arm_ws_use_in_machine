@@ -1,0 +1,14 @@
+[35m[1mConsolidate compiler generated dependencies of target arm_joint[0m
+[ 15%] Built target arm_encoder
+[ 15%] Built target arm_kinematic
+[ 26%] Built target test_1
+[ 34%] Built target arm_adc
+[ 38%] Built target arm_constyle
+[ 46%] Built target arm_kinematic_v2
+[ 53%] Built target arm_constyle2
+[ 61%] Built target arm_constyle3
+[ 69%] Built target arm_constyle4
+[ 76%] Built target big_valves
+[ 84%] Built target nazzle_valves
+[ 88%] [32mBuilding CXX object CMakeFiles/arm_joint.dir/src/arm_joint.cpp.o[0m
+[ 96%] Built target arm_endeffector

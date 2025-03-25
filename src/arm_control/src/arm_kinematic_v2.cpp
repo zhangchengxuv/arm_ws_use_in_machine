@@ -2,6 +2,7 @@
 #include "rclcpp/rclcpp.hpp"
 #include "std_msgs/msg/int32.hpp"
 #include "std_msgs/msg/float64.hpp"
+#include <std_msgs/msg/float32_multi_array.hpp>
 #include <cmath>
 #include <iostream>
 
@@ -175,8 +176,11 @@ public:
         j2_pub = this->create_publisher<std_msgs::msg::Float64>("joint2_gp", 5);
         j3_pub = this->create_publisher<std_msgs::msg::Float64>("joint3_gp", 5);
 
+        // 发布三关节角度
+        all_joint_pub = this->create_publisher<std_msgs::msg::Float32MultiArray>("all_joint_angle", 5);
+
         // 创建定时器，用于逐步更新关节数据
-        timer = this->create_wall_timer(std::chrono::milliseconds(100), std::bind(&Arm_ik::update_joint_data, this), updata_group);
+        // timer = this->create_wall_timer(std::chrono::milliseconds(100), std::bind(&Arm_ik::update_joint_data, this), updata_group);
     }
     // 逆解计算
     void calculate_IK()
@@ -246,9 +250,7 @@ public:
     void calculate_FK()
     {
         // ROS2发布正解数据定义
-        auto joint1_j = std_msgs::msg::Float64();
-        auto joint2_j = std_msgs::msg::Float64();
-        auto joint3_j = std_msgs::msg::Float64();
+        auto joint_angle = std_msgs::msg::Float32MultiArray();
 
         float p1 = 781.0;
         float p2 = 557.0;
@@ -301,6 +303,11 @@ public:
             j1_updated = false;
             j2_updated = false;
             j3_updated = false;
+            // 发布三个关节角度
+            joint_angle.data[0] = j1_data;
+            joint_angle.data[1] = theta2_F;
+            joint_angle.data[2] = theta3_F;
+            all_joint_pub->publish(joint_angle);
         }
     }
 
@@ -325,6 +332,9 @@ private:
     rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr joint2_sub;
     rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr joint3_sub;
 
+    // 三关节的角度
+    rclcpp::Publisher<std_msgs::msg::Float32MultiArray>::SharedPtr all_joint_pub;
+
     // 声明多线程回调组
     rclcpp::CallbackGroup::SharedPtr callback_group_x;
     rclcpp::CallbackGroup::SharedPtr callback_group_y;
@@ -335,7 +345,7 @@ private:
     rclcpp::CallbackGroup::SharedPtr updata_group;
 
     //
-    rclcpp::TimerBase::SharedPtr timer;
+    // rclcpp::TimerBase::SharedPtr timer;
 
     // 逆解求得的角度
     float theta1_I, theta2_I, theta3_I;
@@ -404,27 +414,28 @@ private:
         calculate_FK();
     }
 
-    void update_joint_data()
-    {
-        // joint1_p.data = temp1;
-        // j1_pub->publish(joint1_p);
-        // // std::cout<<"temp1"<<temp1<<"\n";
-        // joint2_p.data = temp2;
-        // j2_pub->publish(joint2_p);
-        // std::cout << "temp2" << temp2 << "\n";
-        // joint2_p.data = temp2;
-        // j2_pub->publish(joint2_p);
-        // // std::cout << "temp3" << temp3 << "\n";
-    }
+    // void update_joint_data()
+    // {
+    //     // joint1_p.data = temp1;
+    //     // j1_pub->publish(joint1_p);
+    //     // // std::cout<<"temp1"<<temp1<<"\n";
+    //     // joint2_p.data = temp2;
+    //     // j2_pub->publish(joint2_p);
+    //     // std::cout << "temp2" << temp2 << "\n";
+    //     // joint2_p.data = temp2;
+    //     // j2_pub->publish(joint2_p);
+    //     // // std::cout << "temp3" << temp3 << "\n";
+    // }
 };
 
 int main(int argc, char const *argv[])
 {
     // 2.初始化ROS2客户端；
     rclcpp::init(argc, argv);
-    rclcpp::executors::MultiThreadedExecutor executor(rclcpp::ExecutorOptions(), 6, true);
-    // 4.调用spain函数，并传入节点对象指针；
     auto node = std::make_shared<Arm_ik>();
+    // rclcpp::executors::MultiThreadedExecutor executor(rclcpp::ExecutorOptions(), 6, true);
+    rclcpp::executors::MultiThreadedExecutor executor;
+    // 4.调用spain函数，并传入节点对象指针；
     executor.add_node(node);
     executor.spin();
     // 5.资源释放

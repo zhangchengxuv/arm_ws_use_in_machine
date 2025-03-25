@@ -17,6 +17,7 @@
 #include "rclcpp/rclcpp.hpp"
 #include "std_msgs/msg/float64.hpp"
 #include <std_msgs/msg/float32_multi_array.hpp>
+#include <std_msgs/msg/int32.hpp>
 #include <iostream>
 #include <cmath> // 包含三角函数和常量
 #include <mutex>
@@ -53,7 +54,7 @@ public:
         sub_merged_pose_ = this->create_subscription<std_msgs::msg::Float32MultiArray>(
             "merged_pose_topic", 10,
             std::bind(&Arm_Constyle::merged_pose_callback, this, std::placeholders::_1));
-
+        state_pub = this->create_publisher<std_msgs::msg::Int32>("joint_state", 5);
         // --向逆解程序发布坐标
         tar_x = this->create_publisher<std_msgs::msg::Float64>("x_goat", 5);
         tar_y = this->create_publisher<std_msgs::msg::Float64>("y_goat", 5);
@@ -61,7 +62,7 @@ public:
     }
 
 private:
-        ArmState current_state;
+    ArmState current_state;
     std::mutex data_mutex_;
     // 正解得到的实时坐标值
     float real_time_x = 0.0f;
@@ -72,6 +73,8 @@ private:
     rclcpp::Publisher<std_msgs::msg::Float64>::SharedPtr tar_x;
     rclcpp::Publisher<std_msgs::msg::Float64>::SharedPtr tar_y;
     rclcpp::Publisher<std_msgs::msg::Float64>::SharedPtr tar_z;
+    // 末端姿态确认
+    rclcpp::Publisher<std_msgs::msg::Int32>::SharedPtr state_pub;
     // 订阅实时位置
     rclcpp::Subscription<std_msgs::msg::Float32MultiArray>::SharedPtr sub_merged_pose_;
 
@@ -128,6 +131,7 @@ private:
         auto tarv_y = std_msgs::msg::Float64();
         auto tarv_z = std_msgs::msg::Float64();
 
+        auto joint_state = std_msgs::msg::Int32();
         switch (current_state)
         {
         // 初始位置
@@ -152,10 +156,12 @@ private:
             tarv_x.data = target_x;
             tarv_y.data = target_y;
             tarv_z.data = target_z;
-
             tar_x->publish(tarv_x);
             tar_y->publish(tarv_y);
             tar_z->publish(tarv_z);
+            // 末端关节状态
+            joint_state.data = 1;
+            state_pub->publish(joint_state);
 
             if (std::abs(current_x - target_x) < 10 &&
                 std::abs(current_y - target_y) < 10 &&
@@ -189,7 +195,9 @@ private:
             tar_x->publish(tarv_x);
             tar_y->publish(tarv_y);
             tar_z->publish(tarv_z);
-
+            // 末端关节状态
+            joint_state.data = 0;
+            state_pub->publish(joint_state);
             // 仅需判断高度是否到达
             if (std::abs(target_z - current_z) < 10) // 到达右上或左上
             {
@@ -223,6 +231,9 @@ private:
             tar_x->publish(tarv_x);
             tar_y->publish(tarv_y);
             tar_z->publish(tarv_z);
+            // 末端关节状态
+            joint_state.data = 1;
+            state_pub->publish(joint_state);
 
             if (std::abs(target_x - current_x) < 10)
             {

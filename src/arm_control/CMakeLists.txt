@@ -30,6 +30,9 @@ add_executable(arm_constyle4 src/arm_constyle4.cpp)
 
 add_executable(nazzle_valves src/nazzle_valves.cpp)
 add_executable(big_valves src/big_valves.cpp)
+add_executable(arm_endeffector src/arm_endeffector.cpp)
+
+
 
 
 
@@ -125,6 +128,12 @@ ament_target_dependencies(
 )
 
 ament_target_dependencies(
+  arm_endeffector
+  "rclcpp"
+  "std_msgs"
+)
+
+ament_target_dependencies(
   big_valves
   "rclcpp"
   "std_msgs"
@@ -149,6 +158,7 @@ install(TARGETS
   arm_constyle4
   nazzle_valves
   big_valves
+  arm_endeffector
   DESTINATION lib/${PROJECT_NAME})
 
 if(BUILD_test_1ING)

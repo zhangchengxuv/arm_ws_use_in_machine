@@ -1,0 +1,62 @@
+[0.007s] Invoking command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12
+[0.049s] [35m[1mConsolidate compiler generated dependencies of target arm_joint[0m
+[0.063s] [  3%] [32mBuilding CXX object CMakeFiles/arm_kinematic_v2.dir/src/arm_kinematic_v2.cpp.o[0m
+[0.063s] [ 11%] Built target arm_constyle2
+[0.064s] [ 23%] Built target arm_kinematic
+[0.064s] [ 26%] Built target arm_constyle3
+[0.064s] [ 30%] [32mBuilding CXX object CMakeFiles/arm_constyle4.dir/src/arm_constyle4.cpp.o[0m
+[0.067s] [ 38%] Built target arm_encoder
+[0.069s] [ 46%] Built target nazzle_valves
+[0.072s] [ 53%] Built target arm_adc
+[0.072s] [ 61%] Built target test_1
+[0.072s] [ 76%] Built target big_valves
+[0.072s] [ 69%] Built target arm_constyle
+[0.072s] [ 84%] Built target arm_joint
+[0.089s] [ 88%] [32mBuilding CXX object CMakeFiles/arm_endeffector.dir/src/arm_endeffector.cpp.o[0m
+[1.743s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_endeffector.cpp:[m[K In member function ‘[01m[Kvoid Endeffector::jointangle_cb(std_msgs::msg::Float32MultiArray_<std::allocator<void> >::SharedPtr)[m[K’:
+[1.743s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_endeffector.cpp:64:19:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kfloat theta1[m[K’
+[1.743s]    64 |             float [01;31m[Ktheta1[m[K;
+[1.743s]       |                   [01;31m[K^~~~~~[m[K
+[1.743s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_endeffector.cpp:51:19:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat theta1[m[K’ previously declared here
+[1.743s]    51 |             float [01;36m[Ktheta1[m[K;
+[1.743s]       |                   [01;36m[K^~~~~~[m[K
+[1.743s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_endeffector.cpp:65:19:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kfloat theta2[m[K’
+[1.743s]    65 |             float [01;31m[Ktheta2[m[K;
+[1.743s]       |                   [01;31m[K^~~~~~[m[K
+[1.743s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_endeffector.cpp:52:19:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat theta2[m[K’ previously declared here
+[1.743s]    52 |             float [01;36m[Ktheta2[m[K;
+[1.743s]       |                   [01;36m[K^~~~~~[m[K
+[1.744s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_endeffector.cpp:66:19:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kfloat angle[m[K’
+[1.744s]    66 |             float [01;31m[Kangle[m[K;
+[1.744s]       |                   [01;31m[K^~~~~[m[K
+[1.744s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_endeffector.cpp:53:19:[m[K [01;36m[Knote: [m[K‘[01m[Kfloat angle[m[K’ previously declared here
+[1.744s]    53 |             float [01;36m[Kangle[m[K;
+[1.744s]       |                   [01;36m[K^~~~~[m[K
+[1.825s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:[m[K In constructor ‘[01m[KArm_ik::Arm_ik()[m[K’:
+[1.825s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:127:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kx_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.825s]   127 |         float [01;35m[Kx_data[m[K = 0.0;
+[1.825s]       |               [01;35m[K^~~~~~[m[K
+[1.825s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:128:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ky_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.825s]   128 |         float [01;35m[Ky_data[m[K = 0.0;
+[1.825s]       |               [01;35m[K^~~~~~[m[K
+[1.825s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:129:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kz_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.825s]   129 |         float [01;35m[Kz_data[m[K = 0.0;
+[1.825s]       |               [01;35m[K^~~~~~[m[K
+[1.825s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:130:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj1_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.825s]   130 |         float [01;35m[Kj1_data[m[K = 0.0;
+[1.825s]       |               [01;35m[K^~~~~~~[m[K
+[1.825s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:131:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj2_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.825s]   131 |         float [01;35m[Kj2_data[m[K = 0.0;
+[1.825s]       |               [01;35m[K^~~~~~~[m[K
+[1.825s] [01m[K/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/src/arm_control/src/arm_kinematic_v2.cpp:132:15:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kj3_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.825s]   132 |         float [01;35m[Kj3_data[m[K = 0.0;
+[1.825s]       |               [01;35m[K^~~~~~~[m[K
+[4.064s] gmake[2]: *** [CMakeFiles/arm_endeffector.dir/build.make:76：CMakeFiles/arm_endeffector.dir/src/arm_endeffector.cpp.o] 错误 1
+[4.064s] gmake[1]: *** [CMakeFiles/Makefile2:473：CMakeFiles/arm_endeffector.dir/all] 错误 2
+[4.064s] gmake[1]: *** 正在等待未完成的任务....
+[6.032s] [ 92%] [32m[1mLinking CXX executable arm_constyle4[0m
+[6.314s] [ 92%] Built target arm_constyle4
+[8.034s] [ 96%] [32m[1mLinking CXX executable arm_kinematic_v2[0m
+[8.349s] [ 96%] Built target arm_kinematic_v2
+[8.350s] gmake: *** [Makefile:146：all] 错误 2
+[8.352s] Invoked command in '/home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/zhangchenxu/Documents/00_Project/arm_ws_use_in_machine/build/arm_control -- -j12 -l12

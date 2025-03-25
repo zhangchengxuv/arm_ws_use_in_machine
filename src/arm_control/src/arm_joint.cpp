@@ -16,10 +16,12 @@ uint32_t ext_id = 0x0c0ac2c3;
 int joint1gp;
 int joint2gp;
 int joint3gp;
+int joint4gp;
 
 int flag_joint1 = 0;
 int flag_joint2 = 0;
 int flag_joint3 = 0;
+int flag_joint4 = 0;
 
 // float joint2p;
 // PID控制参数
@@ -29,6 +31,8 @@ float Kp2_1; // 上升 // 比例系数
 float Kp2_2; // 下降
 float Kp3_1; // 上升 // 比例系数
 float Kp3_2; // 下降
+float Kp4_1; // 上升 // 比例系数
+float Kp4_2; // 下降
 
 // 3.自定义节点类；
 class Arm_Control : public rclcpp::Node
@@ -45,6 +49,8 @@ public:
     callback_group_5 = this->create_callback_group(rclcpp::CallbackGroupType::MutuallyExclusive);
     callback_group_6 = this->create_callback_group(rclcpp::CallbackGroupType::MutuallyExclusive);
     callback_group_7 = this->create_callback_group(rclcpp::CallbackGroupType::MutuallyExclusive);
+    callback_group_8 = this->create_callback_group(rclcpp::CallbackGroupType::MutuallyExclusive);
+    callback_group_9 = this->create_callback_group(rclcpp::CallbackGroupType::MutuallyExclusive);
 
     // 创建订阅选项，并设置回调组
     rclcpp::SubscriptionOptions options_0;
@@ -63,6 +69,10 @@ public:
     options_6.callback_group = callback_group_6;
     rclcpp::SubscriptionOptions options_7;
     options_7.callback_group = callback_group_7;
+    rclcpp::SubscriptionOptions options_8;
+    options_8.callback_group = callback_group_8;
+    rclcpp::SubscriptionOptions options_9;
+    options_9.callback_group = callback_group_9;
 
     // 创建订阅方
     this->action_sub_ = this->create_subscription<std_msgs::msg::Int32>("arm_action", 5, std::bind(&Arm_Control::actionCallback, this, std::placeholders::_1), options_1);
@@ -70,10 +80,13 @@ public:
     this->joint1p_sub_ = this->create_subscription<std_msgs::msg::Int32>("joint1_p", 5, std::bind(&Arm_Control::control_joint1cb, this, std::placeholders::_1), options_4);
     this->joint2p_sub_ = this->create_subscription<std_msgs::msg::Float64>("joint2_p", 5, std::bind(&Arm_Control::control_joint2cb, this, std::placeholders::_1), options_2);
     this->joint3p_sub_ = this->create_subscription<std_msgs::msg::Float64>("joint3_p", 5, std::bind(&Arm_Control::control_joint3cb, this, std::placeholders::_1), options_6);
+    this->joint4p_sub_ = this->create_subscription<std_msgs::msg::Int32>("joint4_p", 5, std::bind(&Arm_Control::control_joint4cb, this, std::placeholders::_1), options_8);
+
     // 订阅来自qt的消息 或 arm_constyle
     this->joint1gp_sub_ = this->create_subscription<std_msgs::msg::Float64>("joint1_gp", 5, std::bind(&Arm_Control::joint1gb_cb, this, std::placeholders::_1), options_5);
     this->joint2gp_sub_ = this->create_subscription<std_msgs::msg::Float64>("joint2_gp", 5, std::bind(&Arm_Control::joint2gb_cb, this, std::placeholders::_1), options_3);
     this->joint3gp_sub_ = this->create_subscription<std_msgs::msg::Float64>("joint3_gp", 5, std::bind(&Arm_Control::joint3gb_cb, this, std::placeholders::_1), options_7);
+    this->joint4gp_sub_ = this->create_subscription<std_msgs::msg::Float64>("joint4_gp", 5, std::bind(&Arm_Control::joint4gb_cb, this, std::placeholders::_1), options_9);
 
     sendtimer_ = this->create_wall_timer(0.02s, std::bind(&Arm_Control::sendresult, this), callback_group_0);
   }
@@ -87,11 +100,15 @@ private:
   rclcpp::Subscription<std_msgs::msg::Int32>::SharedPtr joint1p_sub_;
   rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr joint2p_sub_;
   rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr joint3p_sub_;
+  rclcpp::Subscription<std_msgs::msg::Int32>::SharedPtr joint4p_sub_;
+
 
   // 来自qt的消息
   rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr joint1gp_sub_;
   rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr joint2gp_sub_;
   rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr joint3gp_sub_;
+  rclcpp::Subscription<std_msgs::msg::Float64>::SharedPtr joint4gp_sub_;
+
 
   // 声明回调组
   rclcpp::CallbackGroup::SharedPtr callback_group_0;
@@ -102,6 +119,8 @@ private:
   rclcpp::CallbackGroup::SharedPtr callback_group_5;
   rclcpp::CallbackGroup::SharedPtr callback_group_6;
   rclcpp::CallbackGroup::SharedPtr callback_group_7;
+  rclcpp::CallbackGroup::SharedPtr callback_group_8;
+  rclcpp::CallbackGroup::SharedPtr callback_group_9;
 
   // ---------回调函数---------
   void control_joint1cb(const std_msgs::msg::Int32::SharedPtr joint1p_msg)
@@ -259,6 +278,36 @@ private:
     }
   }
 
+  void control_joint4cb(const std_msgs::msg::Int32::SharedPtr joint4p_msg)
+  {
+    // RCLCPP_INFO(this->get_logger(), "JOINT1 CINTROL");
+    int joint4p = joint4p_msg->data;
+    // RCLCPP_INFO(this->get_logger(), "编码器1中获取的JOINT1位置消息joint1p_msg:%d", joint1p);
+    usleep(100000);
+    if (flag_joint4 == 1)
+    {
+
+      if (joint4gp - joint4p > 1)
+      {
+        // 向编码器数值增大的方向
+        joint_move4[3] = joint4_r[3];
+      }
+      else if (joint4gp - joint4p < -1)
+      {
+        // 向编码器数值增减少的方向
+        joint_move4[3] = joint4_f[3];
+      }
+      else
+      {
+        // 停止
+        RCLCPP_INFO(this->get_logger(), "停止");
+        joint_move4[3] = joint_stop[3];
+        usleep(100000);
+        flag_joint4 = 0;
+      }
+    }
+  }
+
   // QT中下发的JOINT位置消息
   void joint1gb_cb(const std_msgs::msg::Float64::SharedPtr joint1gp_msg)
   {
@@ -278,6 +327,12 @@ private:
     flag_joint3 = 1;
     // RCLCPP_INFO(this->get_logger(), "joint2gp:%d",joint2gp);
   }
+  void joint4gb_cb(const std_msgs::msg::Float64::SharedPtr joint4gp_msg)
+  {
+    joint4gp = joint4gp_msg->data;
+    flag_joint4 = 1;
+    // RCLCPP_INFO(this->get_logger(), "joint2gp:%d",joint2gp);
+  }
 
   // 统一发送最终结果
   void sendresult()
@@ -288,6 +343,8 @@ private:
     joint_move[1] = joint_move2[1];
     // 三号关节
     joint_move[2] = joint_move3[2];
+    // 四号关节
+    joint_move[3] = joint_move4[3];
 
     int w;
     printf("\n 综合消息为：");
@@ -380,7 +437,8 @@ int main(int argc, char const *argv[])
 {
   // 2.初始化ROS2客户端；
   rclcpp::init(argc, argv);
-  rclcpp::executors::MultiThreadedExecutor executor(rclcpp::ExecutorOptions(), 20, true);
+  // rclcpp::executors::MultiThreadedExecutor executor(rclcpp::ExecutorOptions(), 20, true);
+  rclcpp::executors::MultiThreadedExecutor executor;
   // 初始化CAN0接口
   can0_socket = init_can("can0");
   if (can0_socket < 0)
