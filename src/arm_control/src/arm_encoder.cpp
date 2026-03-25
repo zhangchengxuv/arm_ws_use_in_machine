@@ -35,7 +35,7 @@ public:
         SendData(can_socket, encoder_id, false, get_data, 2);
 
         joint1_pub = this->create_publisher<std_msgs::msg::Int32>("joint1_p", 5);
-        joint1_pub = this->create_publisher<std_msgs::msg::Int32>("joint4_p", 5);
+        joint4_pub = this->create_publisher<std_msgs::msg::Int32>("joint4_p", 5);
 
         ret = pthread_create(&threadid, NULL, &Arm_Encoder::receive_func, this);
     }

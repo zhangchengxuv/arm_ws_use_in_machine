@@ -432,9 +432,9 @@ int main(int argc, char const *argv[])
 {
     // 2.初始化ROS2客户端；
     rclcpp::init(argc, argv);
+    rclcpp::executors::MultiThreadedExecutor executor;
     auto node = std::make_shared<Arm_ik>();
     // rclcpp::executors::MultiThreadedExecutor executor(rclcpp::ExecutorOptions(), 6, true);
-    rclcpp::executors::MultiThreadedExecutor executor;
     // 4.调用spain函数，并传入节点对象指针；
     executor.add_node(node);
     executor.spin();

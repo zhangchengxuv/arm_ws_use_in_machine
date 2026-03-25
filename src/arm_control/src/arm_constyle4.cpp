@@ -148,11 +148,12 @@ private:
                 target_x = x_left;
             }
             // 发布目标
-            target_z = 0;
+
             if (target_x == 0)
             {
                 return;
             }
+            target_z = 0; // 起始位置
             tarv_x.data = target_x;
             tarv_y.data = target_y;
             tarv_z.data = target_z;
